@@ -266,3 +266,66 @@ do $$ begin alter publication supabase_realtime add table public.challenge_membe
 exception when duplicate_object then null; when undefined_object then null; end $$;
 do $$ begin alter publication supabase_realtime add table public.profiles;
 exception when duplicate_object then null; when undefined_object then null; end $$;
+
+
+-- Keep the membership helper outside the exposed Data API schema.
+create schema if not exists private;
+revoke all on schema private from public, anon;
+grant usage on schema private to authenticated;
+create or replace function private.is_challenge_member(p_id uuid)
+returns boolean language sql stable security definer set search_path=public
+as $$ select exists(select 1 from public.challenge_members where challenge_id=p_id and user_id=auth.uid()); $$;
+revoke all on function private.is_challenge_member(uuid) from public, anon;
+grant execute on function private.is_challenge_member(uuid) to authenticated;
+drop policy if exists "members read challenge" on public.challenges;
+create policy "members read challenge" on public.challenges for select to authenticated using(private.is_challenge_member(id));
+drop policy if exists "members see room" on public.challenge_members;
+create policy "members see room" on public.challenge_members for select to authenticated using(private.is_challenge_member(challenge_id));
+drop policy if exists "room progress visible" on public.topic_progress;
+create policy "room progress visible" on public.topic_progress for select to authenticated using(private.is_challenge_member(challenge_id));
+drop policy if exists "room reports visible" on public.reports;
+create policy "room reports visible" on public.reports for select to authenticated using(private.is_challenge_member(challenge_id));
+drop policy if exists "room tests visible" on public.test_attempts;
+create policy "room tests visible" on public.test_attempts for select to authenticated using(private.is_challenge_member(challenge_id));
+create or replace function public.submit_topic_report(p_challenge uuid,p_topic text,p_body text,p_duration_minutes integer default 0)
+returns void language plpgsql security definer set search_path=public
+as $$
+declare v_order integer; v_first integer;
+begin
+ if auth.uid() is null or not private.is_challenge_member(p_challenge) then raise exception 'Odaya erişim yok'; end if;
+ if char_length(trim(p_body))<1 or char_length(p_body)>5000 then raise exception 'Rapor 1-5000 karakter olmalı'; end if;
+ if p_duration_minutes<0 or p_duration_minutes>1440 then raise exception 'Süre geçersiz'; end if;
+ select sort_order into v_order from public.topic_catalog where topic_id=p_topic;
+ if v_order is null then raise exception 'Konu bulunamadı'; end if;
+ select min(c.sort_order) into v_first from public.topic_catalog c
+ where not exists(select 1 from public.topic_progress p where p.challenge_id=p_challenge and p.user_id=auth.uid() and p.topic_id=c.topic_id and p.is_completed);
+ if v_first is distinct from v_order then raise exception 'Konuları sırayla tamamlamalısın. Önce sıradaki konuyu bitir.'; end if;
+ insert into public.topic_progress(challenge_id,user_id,topic_id,is_completed,completed_at)
+ values(p_challenge,auth.uid(),p_topic,true,now())
+ on conflict(challenge_id,user_id,topic_id) do update set is_completed=true,completed_at=coalesce(public.topic_progress.completed_at,now());
+ insert into public.reports(challenge_id,user_id,topic_id,body,duration_minutes)
+ values(p_challenge,auth.uid(),p_topic,trim(p_body),p_duration_minutes);
+end; $$;
+create or replace function public.record_test_attempt(p_challenge uuid,p_topic text,p_test_id text)
+returns boolean language plpgsql security definer set search_path=public
+as $$
+declare v_order integer; v_first integer; v_rows integer;
+begin
+ if auth.uid() is null or not private.is_challenge_member(p_challenge) then raise exception 'Odaya erişim yok'; end if;
+ select c.sort_order into v_order from public.topic_catalog c join public.test_catalog t on t.topic_id=c.topic_id
+ where c.topic_id=p_topic and t.test_id=p_test_id;
+ if v_order is null then raise exception 'Bu konu için kayıtlı test bulunamadı'; end if;
+ select min(c.sort_order) into v_first from public.topic_catalog c
+ where not exists(select 1 from public.topic_progress p where p.challenge_id=p_challenge and p.user_id=auth.uid() and p.topic_id=c.topic_id and p.is_completed);
+ if v_order>coalesce(v_first,v_order) then raise exception 'Önce sıradaki konuyu açmalısın.'; end if;
+ insert into public.test_attempts(challenge_id,user_id,topic_id,test_id)
+ values(p_challenge,auth.uid(),p_topic,p_test_id)
+ on conflict(challenge_id,user_id,test_id) do nothing;
+ get diagnostics v_rows = row_count;
+ return v_rows=1;
+end; $$;
+revoke all on function public.submit_topic_report(uuid,text,text,integer) from public, anon;
+revoke all on function public.record_test_attempt(uuid,text,text) from public, anon;
+grant execute on function public.submit_topic_report(uuid,text,text,integer) to authenticated;
+grant execute on function public.record_test_attempt(uuid,text,text) to authenticated;
+drop function if exists public.is_challenge_member(uuid);
