@@ -110,9 +110,9 @@ begin
 end; $$;
 
 create or replace function public.record_test_attempt(p_challenge uuid,p_topic text,p_test_id text)
-returns void language plpgsql security definer set search_path=public
-as $$
-declare v_order integer; v_first integer;
+returns boolean language plpgsql security definer set search_path=public
+as $
+declare v_order integer; v_first integer; v_rows integer;
 begin
  if auth.uid() is null or not public.is_challenge_member(p_challenge) then raise exception 'Odaya erişim yok'; end if;
  select sort_order into v_order from public.topic_catalog where topic_id=p_topic;
@@ -123,7 +123,9 @@ begin
  insert into public.test_attempts(challenge_id,user_id,topic_id,test_id)
  values(p_challenge,auth.uid(),p_topic,p_test_id)
  on conflict(challenge_id,user_id,test_id) do nothing;
-end; $$;
+ get diagnostics v_rows = row_count;
+ return v_rows=1;
+end; $;
 
 alter table public.profiles enable row level security;
 alter table public.challenges enable row level security;
@@ -172,3 +174,12 @@ exception when duplicate_object then null; when undefined_object then null; end 
 do $$ begin
  alter publication supabase_realtime add table public.test_attempts;
 exception when duplicate_object then null; when undefined_object then null; end $$;
+
+-- Avatar image storage (public read, per-user write).
+insert into storage.buckets(id,name,public,file_size_limit,allowed_mime_types) values('avatars','avatars',true,2097152,array['image/png','image/jpeg','image/webp']) on conflict(id) do update set public=true,file_size_limit=2097152,allowed_mime_types=array['image/png','image/jpeg','image/webp'];
+drop policy if exists "avatar files public read" on storage.objects;
+create policy "avatar files public read" on storage.objects for select using(bucket_id='avatars');
+drop policy if exists "users upload own avatar" on storage.objects;
+create policy "users upload own avatar" on storage.objects for insert to authenticated with check(bucket_id='avatars' and (storage.foldername(name))[1]=auth.uid()::text);
+drop policy if exists "users update own avatar" on storage.objects;
+create policy "users update own avatar" on storage.objects for update to authenticated using(bucket_id='avatars' and (storage.foldername(name))[1]=auth.uid()::text) with check(bucket_id='avatars' and (storage.foldername(name))[1]=auth.uid()::text);
