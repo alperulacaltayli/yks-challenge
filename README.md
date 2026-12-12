@@ -31,3 +31,6 @@ https://alperulacaltayli.github.io/yks-challenge/
 
 ## Sınırlar
 Bu depo statik GitHub Pages üzerinde çalışır; çok kullanıcılı veriler Supabase'te tutulur. Supabase projesi ve anahtarları tanımlanmadan oda/hesap sistemi çalışmaz. Anonim profiller tarayıcı oturumuna bağlıdır; oturum silinirse hesap kurtarma yoktur. Bu sürüm profil kartı/rapor ekranıdır, canlı kamera veya sesli Zoom görüşmesi değildir.
+
+
+Güncel sürüm: çok katılımcılı profil/oda arayüzü, Supabase senkronizasyonu, ayrı konu-test puanları ve grup analiz ekranı.
