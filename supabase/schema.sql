@@ -183,3 +183,86 @@ drop policy if exists "users upload own avatar" on storage.objects;
 create policy "users upload own avatar" on storage.objects for insert to authenticated with check(bucket_id='avatars' and (storage.foldername(name))[1]=auth.uid()::text);
 drop policy if exists "users update own avatar" on storage.objects;
 create policy "users update own avatar" on storage.objects for update to authenticated using(bucket_id='avatars' and (storage.foldername(name))[1]=auth.uid()::text) with check(bucket_id='avatars' and (storage.foldername(name))[1]=auth.uid()::text);
+
+
+-- Test catalog: only server-registered PDFs can award test points.
+create table if not exists public.test_catalog(
+ test_id text primary key,
+ topic_id text not null references public.topic_catalog(topic_id) on delete cascade,
+ title text not null,
+ provider text,
+ pdf_path text not null,
+ answer_key_path text,
+ created_at timestamptz not null default now()
+);
+alter table public.test_catalog enable row level security;
+drop policy if exists "test catalog readable" on public.test_catalog;
+create policy "test catalog readable" on public.test_catalog for select to authenticated using(true);
+grant select on public.test_catalog to authenticated;
+do $$ begin
+ alter table public.test_attempts
+ add constraint test_attempts_test_id_fkey foreign key(test_id) references public.test_catalog(test_id);
+exception when duplicate_object then null; end $$;
+
+create or replace function public.record_test_attempt(p_challenge uuid,p_topic text,p_test_id text)
+returns boolean language plpgsql security definer set search_path=public
+as $$
+declare v_order integer; v_first integer; v_rows integer;
+begin
+ if auth.uid() is null or not public.is_challenge_member(p_challenge) then raise exception 'Odaya erişim yok'; end if;
+ select c.sort_order into v_order
+ from public.topic_catalog c join public.test_catalog t on t.topic_id=c.topic_id
+ where c.topic_id=p_topic and t.test_id=p_test_id;
+ if v_order is null then raise exception 'Bu konu için kayıtlı test bulunamadı'; end if;
+ select min(c.sort_order) into v_first from public.topic_catalog c
+ where not exists(select 1 from public.topic_progress p where p.challenge_id=p_challenge and p.user_id=auth.uid() and p.topic_id=c.topic_id and p.is_completed);
+ if v_order>coalesce(v_first,v_order) then raise exception 'Önce sıradaki konuyu açmalısın.'; end if;
+ insert into public.test_attempts(challenge_id,user_id,topic_id,test_id)
+ values(p_challenge,auth.uid(),p_topic,p_test_id)
+ on conflict(challenge_id,user_id,test_id) do nothing;
+ get diagnostics v_rows = row_count;
+ return v_rows=1;
+end; $$;
+
+-- Keep auth checks efficient in profile row-level security policies.
+drop policy if exists "profile room members read" on public.profiles;
+create policy "profile room members read" on public.profiles for select to authenticated using(
+ (id=(select auth.uid())) or exists(
+   select 1 from public.challenge_members mine
+   join public.challenge_members theirs on mine.challenge_id=theirs.challenge_id
+   where mine.user_id=(select auth.uid()) and theirs.user_id=profiles.id
+ )
+);
+drop policy if exists "profile owner insert" on public.profiles;
+create policy "profile owner insert" on public.profiles for insert to authenticated with check(id=(select auth.uid()));
+drop policy if exists "profile owner update" on public.profiles;
+create policy "profile owner update" on public.profiles for update to authenticated using(id=(select auth.uid())) with check(id=(select auth.uid()));
+
+-- Make all application RPCs callable only by authenticated sessions.
+revoke all on function public.is_challenge_member(uuid) from public, anon;
+revoke all on function public.create_challenge(text) from public, anon;
+revoke all on function public.join_challenge(text) from public, anon;
+revoke all on function public.submit_topic_report(uuid,text,text,integer) from public, anon;
+revoke all on function public.record_test_attempt(uuid,text,text) from public, anon;
+grant execute on function public.is_challenge_member(uuid) to authenticated;
+grant execute on function public.create_challenge(text) to authenticated;
+grant execute on function public.join_challenge(text) to authenticated;
+grant execute on function public.submit_topic_report(uuid,text,text,integer) to authenticated;
+grant execute on function public.record_test_attempt(uuid,text,text) to authenticated;
+do $$ begin
+ if to_regprocedure('public.rls_auto_enable()') is not null then
+  execute 'revoke all on function public.rls_auto_enable() from public, anon, authenticated';
+ end if;
+end $$;
+
+-- Enable live updates for all data the client subscribes to.
+do $$ begin alter publication supabase_realtime add table public.topic_progress;
+exception when duplicate_object then null; when undefined_object then null; end $$;
+do $$ begin alter publication supabase_realtime add table public.reports;
+exception when duplicate_object then null; when undefined_object then null; end $$;
+do $$ begin alter publication supabase_realtime add table public.test_attempts;
+exception when duplicate_object then null; when undefined_object then null; end $$;
+do $$ begin alter publication supabase_realtime add table public.challenge_members;
+exception when duplicate_object then null; when undefined_object then null; end $$;
+do $$ begin alter publication supabase_realtime add table public.profiles;
+exception when duplicate_object then null; when undefined_object then null; end $$;
