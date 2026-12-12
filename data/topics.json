@@ -16,7 +16,7 @@
       "duration": "3 saat",
       "target": "verilen bir sayının hangi sayı kümesine ait olduğunu belirler; işlem önceliğine uygun aritmetik hesap yapar",
       "date": "2026-12-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812593a7ee0152e5f0ca"
+      "tests": []
     },
     {
       "id": "TYT-GEO-001",
@@ -29,7 +29,7 @@
       "duration": "2 saat",
       "target": "temel geometrik kavramları ve sembolleri kullanır",
       "date": "2026-12-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381de8933fde3733ddda4"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-001",
@@ -42,7 +42,7 @@
       "duration": "2 saat",
       "target": "bir olayın hangi fizik dalıyla ilgili olduğunu söyler",
       "date": "2026-12-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811fa9f2ed490c15af37"
+      "tests": []
     },
     {
       "id": "TYT-KIM-001",
@@ -55,7 +55,7 @@
       "duration": "2 saat",
       "target": "bir çalışma alanının hangi kimya dalına girdiğini söyler",
       "date": "2026-12-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c09855ca96197543f4"
+      "tests": []
     },
     {
       "id": "TYT-BIY-001",
@@ -68,7 +68,7 @@
       "duration": "2 saat",
       "target": "bir biyolojik araştırmanın değişkenlerini belirler",
       "date": "2026-12-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817fb220e030f5790982"
+      "tests": []
     },
     {
       "id": "TYT-MAT-002",
@@ -81,7 +81,7 @@
       "duration": "4 saat",
       "target": "iki basamaklı bir sayıyı 10a+b biçiminde yazar; basamak değiştirme sorularında denklem kurar",
       "date": "2026-12-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38190a17fdff00716283e"
+      "tests": []
     },
     {
       "id": "TYT-GEO-002",
@@ -94,7 +94,7 @@
       "duration": "3 saat",
       "target": "şekil üzerinde bilinmeyen açıyı hesaplar",
       "date": "2026-12-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381118e6edcf0d815244d"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-002",
@@ -107,7 +107,7 @@
       "duration": "3 saat",
       "target": "fiziksel büyüklükleri SI birimleriyle ifade eder",
       "date": "2026-12-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3813da32de1b70a22ad79"
+      "tests": []
     },
     {
       "id": "TYT-KIM-002",
@@ -120,7 +120,7 @@
       "duration": "3 saat",
       "target": "laboratuvar sembollerini tanır ve güvenli çalışma kurallarını açıklar",
       "date": "2026-12-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819b8a30e66748909ca6"
+      "tests": []
     },
     {
       "id": "TYT-BIY-002",
@@ -133,7 +133,7 @@
       "duration": "3 saat",
       "target": "bir varlığın canlı olup olmadığını ortak özelliklerle gerekçelendirir",
       "date": "2026-12-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b3a0e8cb6a80467a3c"
+      "tests": []
     },
     {
       "id": "TYT-MAT-003",
@@ -146,7 +146,7 @@
       "duration": "5 saat",
       "target": "bir sayının verilen bölenlerle bölümünden kalanı bulur; bölünebilme kurallarıyla bilinmeyen rakamı belirler",
       "date": "2026-12-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812e874dceacb2e4c083"
+      "tests": []
     },
     {
       "id": "TYT-GEO-003",
@@ -159,7 +159,7 @@
       "duration": "3 saat",
       "target": "paralel iki doğrunun keseniyle oluşan açıları hesaplar",
       "date": "2026-12-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381df9102e75b9ac35ccf"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-003",
@@ -172,7 +172,7 @@
       "duration": "3 saat",
       "target": "maddeleri ayırt edici özelliklerine göre karşılaştırır",
       "date": "2026-12-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38115b851d4544aa2f337"
+      "tests": []
     },
     {
       "id": "TYT-KIM-003",
@@ -185,7 +185,7 @@
       "duration": "2 saat",
       "target": "bir deney taslağını bilimsel yöntem basamaklarıyla açıklar",
       "date": "2026-12-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d491baed28ec5b1777"
+      "tests": []
     },
     {
       "id": "TYT-MAT-004",
@@ -198,7 +198,7 @@
       "duration": "4 saat",
       "target": "iki sayının EBOB ve EKOK değerlerini hesaplar; paylaştırma ve birleştirme problemlerini çözer",
       "date": "2026-12-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817da655e988e9a4e9af"
+      "tests": []
     },
     {
       "id": "TYT-GEO-004",
@@ -211,7 +211,7 @@
       "duration": "3 saat",
       "target": "üçgende bilinmeyen açıyı bulur",
       "date": "2026-12-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818baaa0f0cfe9f371b7"
+      "tests": []
     },
     {
       "id": "TYT-KIM-004",
@@ -224,7 +224,7 @@
       "duration": "4 saat",
       "target": "atom modellerinin tarihsel gelişimini ve sınırlılıklarını açıklar",
       "date": "2026-12-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d8918ed7acd6fbb5e2"
+      "tests": []
     },
     {
       "id": "TYT-MAT-005",
@@ -237,7 +237,7 @@
       "duration": "3 saat",
       "target": "rasyonel sayılarla işlem yapar; devirli ondalık sayıyı kesir olarak yazar",
       "date": "2026-12-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817dbe6fc2b0fe66100b"
+      "tests": []
     },
     {
       "id": "TYT-GEO-005",
@@ -250,7 +250,7 @@
       "duration": "3 saat",
       "target": "verilen kenarlarla üçgen çizilip çizilemeyeceğini belirler",
       "date": "2026-12-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c1b8f1cd876e684e86"
+      "tests": []
     },
     {
       "id": "TYT-MAT-006",
@@ -263,7 +263,7 @@
       "duration": "4 saat",
       "target": "üslü ifadelerle işlem yapar; üslü denklemlerde tabanı eşitleyerek çözer",
       "date": "2026-12-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38119bc0dd41cbe05a69f"
+      "tests": []
     },
     {
       "id": "TYT-GEO-006",
@@ -276,7 +276,7 @@
       "duration": "4 saat",
       "target": "üçgenin alanını farklı verilerle hesaplar",
       "date": "2026-12-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817bafe1ef52af06e14d"
+      "tests": []
     },
     {
       "id": "TYT-MAT-007",
@@ -289,7 +289,7 @@
       "duration": "4 saat",
       "target": "köklü ifadeleri toplar ve çarpar; eşlenikle paydayı rasyonelleştirir",
       "date": "2026-12-31",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812e88e1f2cf3a833a6c"
+      "tests": []
     },
     {
       "id": "TYT-GEO-007",
@@ -302,7 +302,7 @@
       "duration": "5 saat",
       "target": "benzerlik yardımıyla bilinmeyen uzunluğu bulur",
       "date": "2027-01-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810caa59c9ca0bbce146"
+      "tests": []
     },
     {
       "id": "TYT-KIM-005",
@@ -315,7 +315,7 @@
       "duration": "4 saat",
       "target": "bir atom veya iyonun proton, nötron, elektron sayısını bulur",
       "date": "2027-01-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381168ea2fbe70e444ca6"
+      "tests": []
     },
     {
       "id": "TYT-MAT-008",
@@ -328,7 +328,7 @@
       "duration": "3 saat",
       "target": "köklü denklemleri çözer ve sağlamasını yapar; üslü ifadeleri karşılaştırır",
       "date": "2027-01-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810da1a3c98f60be9245"
+      "tests": []
     },
     {
       "id": "TYT-GEO-008",
@@ -341,7 +341,7 @@
       "duration": "3 saat",
       "target": "üçgenlerin eş olup olmadığını belirler",
       "date": "2027-01-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818aae77dd53ef4561a0"
+      "tests": []
     },
     {
       "id": "TYT-KIM-006",
@@ -354,7 +354,7 @@
       "duration": "4 saat",
       "target": "elektron diziliminden elementin grup ve periyodunu bulur",
       "date": "2027-01-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3813dbd36ee4abb08957f"
+      "tests": []
     },
     {
       "id": "TYT-MAT-009",
@@ -367,7 +367,7 @@
       "duration": "2 saat",
       "target": "çok büyük ve çok küçük sayıları bilimsel gösterimle yazar",
       "date": "2027-01-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38195a30beccab3fca580"
+      "tests": []
     },
     {
       "id": "TYT-GEO-009",
@@ -380,7 +380,7 @@
       "duration": "3 saat",
       "target": "n kenarlı çokgenin açı ve köşegen sayısını bulur",
       "date": "2027-01-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38101ac62f1d4fbd93c2b"
+      "tests": []
     },
     {
       "id": "TYT-KIM-007",
@@ -393,7 +393,7 @@
       "duration": "4 saat",
       "target": "atom yarıçapı ve iyonlaşma enerjisinin değişimini gerekçelendirir",
       "date": "2027-01-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38152a37ece0bba9a96c5"
+      "tests": []
     },
     {
       "id": "TYT-MAT-010",
@@ -406,7 +406,7 @@
       "duration": "3 saat",
       "target": "verilen ifadeyi özdeşlik yardımıyla açıp sadeleştirir",
       "date": "2027-01-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e6a5fbea2a3a2ff06f"
+      "tests": []
     },
     {
       "id": "TYT-GEO-010",
@@ -419,7 +419,7 @@
       "duration": "4 saat",
       "target": "dörtgenlerin açı ve kenar özelliklerini kullanır",
       "date": "2027-01-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38128a195e43bf2d8a89c"
+      "tests": []
     },
     {
       "id": "TYT-MAT-011",
@@ -432,7 +432,7 @@
       "duration": "4 saat",
       "target": "polinom biçimindeki ifadeyi çarpanlarına ayırır",
       "date": "2027-01-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c28afbf17e39eec40e"
+      "tests": []
     },
     {
       "id": "TYT-GEO-011",
@@ -445,7 +445,7 @@
       "duration": "5 saat",
       "target": "özel dörtgenlerin alanını ve köşegen özelliklerini kullanır",
       "date": "2027-01-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38128b443f226b0a81202"
+      "tests": []
     },
     {
       "id": "TYT-MAT-012",
@@ -458,7 +458,7 @@
       "duration": "2 saat",
       "target": "pay ve paydası çarpanlarına ayrılabilen kesirleri sadeleştirir",
       "date": "2027-01-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bfa393e976428536d7"
+      "tests": []
     },
     {
       "id": "TYT-GEO-012",
@@ -471,7 +471,7 @@
       "duration": "4 saat",
       "target": "çemberde bilinmeyen açıyı bulur",
       "date": "2027-01-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815e8ea6faf450395e6a"
+      "tests": []
     },
     {
       "id": "TYT-MAT-013",
@@ -484,7 +484,7 @@
       "duration": "3 saat",
       "target": "birinci dereceden denklemi çözer; sözel ifadeyi denkleme dönüştürür",
       "date": "2027-01-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381468159ed16bdd0a012"
+      "tests": []
     },
     {
       "id": "TYT-GEO-013",
@@ -497,7 +497,7 @@
       "duration": "4 saat",
       "target": "çemberde kiriş ve teğet uzunluklarını hesaplar",
       "date": "2027-01-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817488bde1b776513df1"
+      "tests": []
     },
     {
       "id": "TYT-MAT-014",
@@ -510,7 +510,7 @@
       "duration": "4 saat",
       "target": "iki bilinmeyenli sistemi çözer; sistemin çözümünü geometrik olarak yorumlar",
       "date": "2027-01-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38105ab0af693819a6cca"
+      "tests": []
     },
     {
       "id": "TYT-GEO-014",
@@ -523,7 +523,7 @@
       "duration": "3 saat",
       "target": "daire, dilim ve halka alanlarını hesaplar",
       "date": "2027-01-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381469fb5e14eabe593e0"
+      "tests": []
     },
     {
       "id": "TYT-MAT-015",
@@ -536,7 +536,7 @@
       "duration": "3 saat",
       "target": "mutlak değerli ifadeleri sadeleştirir; mutlak değerli denklemin çözüm kümesini bulur",
       "date": "2027-01-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38152be0ad90c6998e72f"
+      "tests": []
     },
     {
       "id": "TYT-GEO-015",
@@ -549,7 +549,7 @@
       "duration": "3 saat",
       "target": "dik prizmanın hacmini ve yüzey alanını bulur",
       "date": "2027-01-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381ee8595f3b088381f37"
+      "tests": []
     },
     {
       "id": "TYT-MAT-016",
@@ -562,7 +562,7 @@
       "duration": "3 saat",
       "target": "birinci dereceden eşitsizliği çözer; çözüm kümesini aralık olarak yazar",
       "date": "2027-01-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38137b00becc3bc314c7f"
+      "tests": []
     },
     {
       "id": "TYT-GEO-016",
@@ -575,7 +575,7 @@
       "duration": "3 saat",
       "target": "piramidin hacmini hesaplar",
       "date": "2027-01-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b3b3ecc358e0e74ca4"
+      "tests": []
     },
     {
       "id": "TYT-MAT-017",
@@ -588,7 +588,7 @@
       "duration": "2 saat",
       "target": "eşitsizlik çözümünü \\[a,b) gibi aralıkla ifade eder",
       "date": "2027-01-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38173a0cfeb1c207886b2"
+      "tests": []
     },
     {
       "id": "TYT-GEO-017",
@@ -601,7 +601,7 @@
       "duration": "4 saat",
       "target": "silindir, koni ve kürenin hacmini hesaplar",
       "date": "2027-01-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381178e17d5079c905baf"
+      "tests": []
     },
     {
       "id": "TYT-MAT-018",
@@ -614,7 +614,7 @@
       "duration": "3 saat",
       "target": "verilen nicelikler arasında oran kurar; orantı sabitini hesaplar",
       "date": "2027-01-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c997eada815b52a6c0"
+      "tests": []
     },
     {
       "id": "TYT-GEO-018",
@@ -627,7 +627,7 @@
       "duration": "2 saat",
       "target": "verilen noktaları koordinat düzleminde işaretler",
       "date": "2027-01-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38130ba6fc90b8ca2f6a9"
+      "tests": []
     },
     {
       "id": "TYT-MAT-019",
@@ -640,7 +640,7 @@
       "duration": "3 saat",
       "target": "problemin doğru mu ters mi orantı olduğunu ayırt eder",
       "date": "2027-01-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810485d0ed179a7ed151"
+      "tests": []
     },
     {
       "id": "TYT-GEO-019",
@@ -653,7 +653,7 @@
       "duration": "3 saat",
       "target": "iki nokta arası uzaklığı ve orta noktayı bulur",
       "date": "2027-01-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811e92e6e937f4a86ff1"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-004",
@@ -666,7 +666,7 @@
       "duration": "4 saat",
       "target": "düzgün ve düzgünsüz cisimlerin özkütlesini hesaplar",
       "date": "2027-01-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b59fabd22313490e68"
+      "tests": []
     },
     {
       "id": "TYT-MAT-020",
@@ -679,7 +679,7 @@
       "duration": "5 saat",
       "target": "sayı problemlerinde denklem kurup çözer",
       "date": "2027-01-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e994b8f27ad8fb8eba"
+      "tests": []
     },
     {
       "id": "TYT-GEO-020",
@@ -692,7 +692,7 @@
       "duration": "3 saat",
       "target": "doğrunun eğimini ve denklemini bulur",
       "date": "2027-01-31",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38133b9acf03e144303d4"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-005",
@@ -705,7 +705,7 @@
       "duration": "3 saat",
       "target": "su damlası ve kılcallık olaylarını fiziksel olarak açıklar",
       "date": "2027-02-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38156afadc892053ce68f"
+      "tests": []
     },
     {
       "id": "TYT-MAT-021",
@@ -718,7 +718,7 @@
       "duration": "4 saat",
       "target": "bir bütünün kesirlerini adım adım hesaplar",
       "date": "2027-02-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819a8ac1e9415da2f469"
+      "tests": []
     },
     {
       "id": "TYT-GEO-021",
@@ -731,7 +731,7 @@
       "duration": "2 saat",
       "target": "bir şeklin öteleme ve yansıma altındaki görüntüsünü çizer",
       "date": "2027-02-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810184a8e4821745a6b7"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-006",
@@ -744,7 +744,7 @@
       "duration": "3 saat",
       "target": "katı bir cismin zemine uyguladığı basıncı hesaplar",
       "date": "2027-02-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d5a7c1fa7ddc99a972"
+      "tests": []
     },
     {
       "id": "TYT-MAT-022",
@@ -757,7 +757,7 @@
       "duration": "3 saat",
       "target": "geçmiş ve gelecek yaş problemlerini çözer",
       "date": "2027-02-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816cada4d65c67521fe5"
+      "tests": []
     },
     {
       "id": "TYT-GEO-022",
@@ -770,7 +770,7 @@
       "duration": "2 saat",
       "target": "şekli belirtilen açı kadar döndürür",
       "date": "2027-02-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815dbdbbc50dec3f436b"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-007",
@@ -783,7 +783,7 @@
       "duration": "4 saat",
       "target": "sıvı basıncını ve hidrolik kaldırma kuvvetini hesaplar",
       "date": "2027-02-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bbbba4dfbeb45e7122"
+      "tests": []
     },
     {
       "id": "TYT-MAT-023",
@@ -796,7 +796,7 @@
       "duration": "3 saat",
       "target": "birlikte çalışan işçilerin bitirme süresini hesaplar",
       "date": "2027-02-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811c8934cd76d39e6039"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-008",
@@ -809,7 +809,7 @@
       "duration": "4 saat",
       "target": "cismin yüzüp batacağını kaldırma kuvvetiyle açıklar",
       "date": "2027-02-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381ed8226ccff7bf08811"
+      "tests": []
     },
     {
       "id": "TYT-MAT-024",
@@ -822,7 +822,7 @@
       "duration": "5 saat",
       "target": "iki hareketlinin karşılaşma ve yetişme problemlerini çözer",
       "date": "2027-02-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e4bb1efc7b1526a07f"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-009",
@@ -835,7 +835,7 @@
       "duration": "2 saat",
       "target": "ısı alışverişi ile sıcaklık değişimini ayırt eder",
       "date": "2027-02-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38145ab8cf26b052a1de2"
+      "tests": []
     },
     {
       "id": "TYT-MAT-025",
@@ -848,7 +848,7 @@
       "duration": "4 saat",
       "target": "indirim, zam ve kâr-zarar hesaplarını yapar",
       "date": "2027-02-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c3abb7d5e9e64f1e6b"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-010",
@@ -861,7 +861,7 @@
       "duration": "4 saat",
       "target": "karışımın denge sıcaklığını hesaplar",
       "date": "2027-02-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c382d0c0c6e948c5c9"
+      "tests": []
     },
     {
       "id": "TYT-MAT-026",
@@ -874,7 +874,7 @@
       "duration": "3 saat",
       "target": "grafik ve tablodaki verileri kullanarak problem çözer",
       "date": "2027-02-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38191bc76e27cec8d42e3"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-011",
@@ -887,7 +887,7 @@
       "duration": "3 saat",
       "target": "hal değişimi sırasında alınan ısıyı hesaplar",
       "date": "2027-02-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38176a734f8f8d4701fd9"
+      "tests": []
     },
     {
       "id": "TYT-MAT-027",
@@ -900,7 +900,7 @@
       "duration": "5 saat",
       "target": "daha önce görmediği bir problemi mantıksal adımlarla çözer",
       "date": "2027-02-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c5ac8ce188c90cea5d"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-012",
@@ -913,7 +913,7 @@
       "duration": "3 saat",
       "target": "katılarda boyca genleşmeyi hesaplar",
       "date": "2027-02-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381f2aeeac9a71b5ecde4"
+      "tests": []
     },
     {
       "id": "TYT-MAT-028",
@@ -926,7 +926,7 @@
       "duration": "2 saat",
       "target": "bir kümenin alt küme sayısını hesaplar",
       "date": "2027-02-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38166bb79fd7eb10feb88"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-013",
@@ -939,7 +939,7 @@
       "duration": "2 saat",
       "target": "bir hareketlinin yer değiştirmesini bulur",
       "date": "2027-02-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38149b7ebd7318b5e86a3"
+      "tests": []
     },
     {
       "id": "TYT-MAT-029",
@@ -952,7 +952,7 @@
       "duration": "3 saat",
       "target": "kümelerde birleşim, kesişim ve fark işlemlerini yapar",
       "date": "2027-02-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e9a095c03668b96c68"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-014",
@@ -965,7 +965,7 @@
       "duration": "3 saat",
       "target": "sabit hızlı hareketin konum-zaman grafiğini çizer",
       "date": "2027-02-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38145bb8ce7a0ba8ca0a6"
+      "tests": []
     },
     {
       "id": "TYT-MAT-030",
@@ -978,7 +978,7 @@
       "duration": "3 saat",
       "target": "iki veya üç küme içeren sözel problemleri çözer",
       "date": "2027-02-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38178a674d36f27d9cf7c"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-015",
@@ -991,7 +991,7 @@
       "duration": "5 saat",
       "target": "ivmeli hareketin hız ve konumunu hesaplar",
       "date": "2027-02-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38150b64cfc41892178f7"
+      "tests": []
     },
     {
       "id": "TYT-MAT-031",
@@ -1004,7 +1004,7 @@
       "duration": "4 saat",
       "target": "bir bağıntının fonksiyon olup olmadığını belirler; f(a) değerini hesaplar",
       "date": "2027-02-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814998d0c43cae4c51e9"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-016",
@@ -1017,7 +1017,7 @@
       "duration": "3 saat",
       "target": "aynı noktaya etki eden kuvvetlerin bileşkesini bulur",
       "date": "2027-02-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381ecaf86c12e7b669936"
+      "tests": []
     },
     {
       "id": "TYT-MAT-032",
@@ -1030,7 +1030,7 @@
       "duration": "4 saat",
       "target": "doğrusal fonksiyonun grafiğini çizer",
       "date": "2027-02-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381389420fa0ab21212e8"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-017",
@@ -1043,7 +1043,7 @@
       "duration": "5 saat",
       "target": "cisimlerin ivmesini Newton yasalarıyla hesaplar",
       "date": "2027-02-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812788a8fb55f5bd9a27"
+      "tests": []
     },
     {
       "id": "TYT-MAT-033",
@@ -1056,7 +1056,7 @@
       "duration": "4 saat",
       "target": "bileşke fonksiyonun kuralını yazar; bire bir örten fonksiyonun tersini bulur",
       "date": "2027-02-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bf8c0cc4097e9f1441"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-018",
@@ -1069,7 +1069,7 @@
       "duration": "3 saat",
       "target": "sürtünmeli yüzeyde cismin hareketini analiz eder",
       "date": "2027-03-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817f8650e51e914c72cc"
+      "tests": []
     },
     {
       "id": "TYT-MAT-034",
@@ -1082,7 +1082,7 @@
       "duration": "3 saat",
       "target": "polinomun derecesini ve katsayılarını belirler",
       "date": "2027-03-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bb929bedfdf9955a14"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-019",
@@ -1095,7 +1095,7 @@
       "duration": "3 saat",
       "target": "kuvvetin yaptığı işi ve gücü hesaplar",
       "date": "2027-03-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817bb27dd42350c7fc42"
+      "tests": []
     },
     {
       "id": "TYT-MAT-035",
@@ -1108,7 +1108,7 @@
       "duration": "4 saat",
       "target": "polinomu bir polinoma böler; kalanı kalan teoremiyle bulur",
       "date": "2027-03-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3813a9b0fcdc3c9952a8f"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-020",
@@ -1121,7 +1121,7 @@
       "duration": "3 saat",
       "target": "cismin kinetik ve potansiyel enerjisini hesaplar",
       "date": "2027-03-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38185b1aac0b97f4a5b93"
+      "tests": []
     },
     {
       "id": "TYT-MAT-036",
@@ -1134,7 +1134,7 @@
       "duration": "4 saat",
       "target": "ikinci dereceden denklemi çözer; köklerin varlığını diskriminantla belirler",
       "date": "2027-03-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818ebddfce243ded32b8"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-021",
@@ -1147,7 +1147,7 @@
       "duration": "4 saat",
       "target": "sürtünmesiz sistemde enerji korunumunu uygular",
       "date": "2027-03-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b7a0b5d5345fcaa3aa"
+      "tests": []
     },
     {
       "id": "TYT-MAT-037",
@@ -1160,7 +1160,7 @@
       "duration": "3 saat",
       "target": "diskriminantın işaretine göre kök sayısını söyler",
       "date": "2027-03-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816c9414f7e8f3f9cbd6"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-022",
@@ -1173,7 +1173,7 @@
       "duration": "3 saat",
       "target": "cismin momentumunu ve momentum değişimini hesaplar",
       "date": "2027-03-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38163aa10cff459601d4e"
+      "tests": []
     },
     {
       "id": "TYT-MAT-038",
@@ -1186,7 +1186,7 @@
       "duration": "3 saat",
       "target": "parabolün tepe noktasını ve eksenini bulur",
       "date": "2027-03-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381718bb8e052afd83554"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-023",
@@ -1199,7 +1199,7 @@
       "duration": "4 saat",
       "target": "çarpışma sonrası hızları momentum korunumuyla bulur",
       "date": "2027-03-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d199c0f2ee95fc031a"
+      "tests": []
     },
     {
       "id": "TYT-MAT-039",
@@ -1212,7 +1212,7 @@
       "duration": "2 saat",
       "target": "bağımsız seçimlerde çarpma kuralını uygular",
       "date": "2027-03-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814b88f0fa0308009351"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-024",
@@ -1225,7 +1225,7 @@
       "duration": "4 saat",
       "target": "iki yük arasındaki elektriksel kuvveti hesaplar",
       "date": "2027-03-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38147b9a4fe5e8f286582"
+      "tests": []
     },
     {
       "id": "TYT-MAT-040",
@@ -1238,7 +1238,7 @@
       "duration": "3 saat",
       "target": "verilen nesnelerin farklı sıralanış sayısını hesaplar",
       "date": "2027-03-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38112b1b5eb62024f76ac"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-025",
@@ -1251,7 +1251,7 @@
       "duration": "4 saat",
       "target": "noktasal yükün oluşturduğu alanı ve potansiyeli bulur",
       "date": "2027-03-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815daaeada125f838631"
+      "tests": []
     },
     {
       "id": "TYT-KIM-008",
@@ -1264,7 +1264,7 @@
       "duration": "3 saat",
       "target": "iyonik bileşiğin formülünü ve oluşumunu açıklar",
       "date": "2027-03-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d5b2a9ea74e3ed57fe"
+      "tests": []
     },
     {
       "id": "TYT-MAT-041",
@@ -1277,7 +1277,7 @@
       "duration": "3 saat",
       "target": "sırasız seçim sayısını hesaplar",
       "date": "2027-03-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381049f3ad927e51725e3"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-026",
@@ -1290,7 +1290,7 @@
       "duration": "4 saat",
       "target": "basit bir devrede akımı ve gerilimi hesaplar",
       "date": "2027-03-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381818d7ae891bfb75cfb"
+      "tests": []
     },
     {
       "id": "TYT-KIM-009",
@@ -1303,7 +1303,7 @@
       "duration": "4 saat",
       "target": "molekülün Lewis yapısını çizer ve bağ türünü belirler",
       "date": "2027-03-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38186ab49e07ae5c7dfd9"
+      "tests": []
     },
     {
       "id": "TYT-MAT-042",
@@ -1316,7 +1316,7 @@
       "duration": "4 saat",
       "target": "basit olayların olasılığını hesaplar",
       "date": "2027-03-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381da9eecf147feabb395"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-027",
@@ -1329,7 +1329,7 @@
       "duration": "3 saat",
       "target": "mıknatısların birbirine uyguladığı kuvveti açıklar",
       "date": "2027-03-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e99e9bf9db4038f014"
+      "tests": []
     },
     {
       "id": "TYT-KIM-010",
@@ -1342,7 +1342,7 @@
       "duration": "2 saat",
       "target": "metallerin iletkenlik ve işlenebilirliğini metalik bağla açıklar",
       "date": "2027-03-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b0aff3d80ccfb648ab"
+      "tests": []
     },
     {
       "id": "TYT-MAT-043",
@@ -1355,7 +1355,7 @@
       "duration": "2 saat",
       "target": "veri grubunun ortalama, medyan ve modunu bulur",
       "date": "2027-03-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381428a4fe94b48ba1e5f"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-028",
@@ -1368,7 +1368,7 @@
       "duration": "4 saat",
       "target": "dalganın hızını, frekansını ve dalga boyunu hesaplar",
       "date": "2027-03-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38105a263ee8b352eeee4"
+      "tests": []
     },
     {
       "id": "TYT-KIM-011",
@@ -1381,7 +1381,7 @@
       "duration": "3 saat",
       "target": "kaynama noktası farklarını etkileşim türleriyle açıklar",
       "date": "2027-03-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381888685c31d984b431b"
+      "tests": []
     },
     {
       "id": "TYT-MAT-044",
@@ -1394,7 +1394,7 @@
       "duration": "2 saat",
       "target": "veriyi uygun grafikle gösterir ve yorumlar",
       "date": "2027-03-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816e8d88f7b1638ae83b"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-029",
@@ -1407,7 +1407,7 @@
       "duration": "3 saat",
       "target": "sesin yayılması ve duyulmasını açıklar",
       "date": "2027-03-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38109a450ffa2b3fddad1"
+      "tests": []
     },
     {
       "id": "TYT-KIM-012",
@@ -1420,7 +1420,7 @@
       "duration": "3 saat",
       "target": "maddenin hallerini tanecik hareketiyle karşılaştırır",
       "date": "2027-03-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381ff89ecccf53903cddf"
+      "tests": []
     },
     {
       "id": "TYT-BIY-003",
@@ -1433,7 +1433,7 @@
       "duration": "3 saat",
       "target": "suyun fiziksel-kimyasal özelliklerinin canlılığa katkısını açıklar",
       "date": "2027-03-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381288ef8cdda9be8b86a"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-030",
@@ -1446,7 +1446,7 @@
       "duration": "3 saat",
       "target": "su dalgalarının yansıma ve kırılma davranışını açıklar",
       "date": "2027-03-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815982c0c0109c8dc5de"
+      "tests": []
     },
     {
       "id": "TYT-KIM-013",
@@ -1459,7 +1459,7 @@
       "duration": "3 saat",
       "target": "hal değişimi grafiğini yorumlar",
       "date": "2027-03-31",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814e94bee2c889c4fc5c"
+      "tests": []
     },
     {
       "id": "TYT-BIY-004",
@@ -1472,7 +1472,7 @@
       "duration": "3 saat",
       "target": "karbonhidrat çeşitlerini ve işlevlerini ayırt eder",
       "date": "2027-04-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a286fccc124219b08a"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-031",
@@ -1485,7 +1485,7 @@
       "duration": "4 saat",
       "target": "düzlem aynada görüntünün yerini çizer",
       "date": "2027-04-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381899655fe98e088000e"
+      "tests": []
     },
     {
       "id": "TYT-KIM-014",
@@ -1498,7 +1498,7 @@
       "duration": "3 saat",
       "target": "ideal gazın basınç-hacim-sıcaklık ilişkisini kullanır",
       "date": "2027-04-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811f9b91edcc7cb63f6a"
+      "tests": []
     },
     {
       "id": "TYT-BIY-005",
@@ -1511,7 +1511,7 @@
       "duration": "3 saat",
       "target": "doymuş-doymamış yağ asitlerini karşılaştırır",
       "date": "2027-04-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38109b1e1f30227d7d2e1"
+      "tests": []
     },
     {
       "id": "TYT-FIZ-032",
@@ -1524,7 +1524,7 @@
       "duration": "5 saat",
       "target": "ince kenarlı ve kalın kenarlı mercekte görüntüyü bulur",
       "date": "2027-04-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817baf52f2e1d8464c59"
+      "tests": []
     },
     {
       "id": "TYT-KIM-015",
@@ -1537,7 +1537,7 @@
       "duration": "4 saat",
       "target": "tepkimelerde kütle korunumunu gösterir",
       "date": "2027-04-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b1af45c2326855969b"
+      "tests": []
     },
     {
       "id": "TYT-BIY-006",
@@ -1550,7 +1550,7 @@
       "duration": "4 saat",
       "target": "proteinlerin üç boyutlu yapısının bozulmasını (denatürasyon) açıklar",
       "date": "2027-04-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3813c8f3cf4dc90e3b8e6"
+      "tests": []
     },
     {
       "id": "TYT-KIM-016",
@@ -1563,7 +1563,7 @@
       "duration": "5 saat",
       "target": "madde miktarını mol cinsinden hesaplar",
       "date": "2027-04-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381caa264cd702968f9c4"
+      "tests": []
     },
     {
       "id": "TYT-KIM-017",
@@ -1576,7 +1576,7 @@
       "duration": "4 saat",
       "target": "verilen bir tepkimeyi kütle korunumuna göre denkleştirir",
       "date": "2027-04-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38161a12af676bfcc6ce8"
+      "tests": []
     },
     {
       "id": "TYT-KIM-018",
@@ -1589,7 +1589,7 @@
       "duration": "5 saat",
       "target": "tepkimede harcanan ve oluşan madde miktarını hesaplar",
       "date": "2027-04-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e183e3cadf2a57e0d6"
+      "tests": []
     },
     {
       "id": "TYT-KIM-019",
@@ -1602,7 +1602,7 @@
       "duration": "4 saat",
       "target": "sınırlayıcı bileşeni belirleyip ürün miktarını hesaplar",
       "date": "2027-04-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810291efe23058d65cbb"
+      "tests": []
     },
     {
       "id": "TYT-KIM-020",
@@ -1615,7 +1615,7 @@
       "duration": "3 saat",
       "target": "verilen karışımı türüne göre sınıflandırır",
       "date": "2027-04-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38173900bdd9112f11631"
+      "tests": []
     },
     {
       "id": "TYT-KIM-021",
@@ -1628,7 +1628,7 @@
       "duration": "4 saat",
       "target": "çözeltinin kütlece yüzde ve molar derişimini hesaplar",
       "date": "2027-04-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381129b22fa30392dfaa0"
+      "tests": []
     },
     {
       "id": "TYT-KIM-022",
@@ -1641,7 +1641,7 @@
       "duration": "3 saat",
       "target": "karışımın bileşenlerine göre ayırma yöntemi seçer",
       "date": "2027-04-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814989e1cf9a21a0b4a3"
+      "tests": []
     },
     {
       "id": "TYT-KIM-023",
@@ -1654,7 +1654,7 @@
       "duration": "3 saat",
       "target": "bir maddenin asit mi baz mı olduğunu tanıma göre belirler",
       "date": "2027-04-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381399370df1c42a9cbea"
+      "tests": []
     },
     {
       "id": "TYT-KIM-024",
@@ -1667,7 +1667,7 @@
       "duration": "3 saat",
       "target": "kuvvetli asit/baz çözeltisinin pH'ını hesaplar",
       "date": "2027-04-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381dbb3ffe444b70ee19a"
+      "tests": []
     },
     {
       "id": "TYT-KIM-025",
@@ -1680,7 +1680,7 @@
       "duration": "3 saat",
       "target": "asit ile bazın nötrleşme denklemini yazar",
       "date": "2027-04-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38144a48bedd869edaeee"
+      "tests": []
     },
     {
       "id": "TYT-BIY-007",
@@ -1693,7 +1693,7 @@
       "duration": "4 saat",
       "target": "sıcaklık ve pH'ın enzim etkinliğine etkisini grafikle açıklar",
       "date": "2027-04-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bbb768dfaa1a8c7915"
+      "tests": []
     },
     {
       "id": "TYT-KIM-026",
@@ -1706,7 +1706,7 @@
       "duration": "2 saat",
       "target": "temizlik ürünlerinin kullanımında kimyasal riskleri açıklar",
       "date": "2027-04-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819f9569f32aac4434c9"
+      "tests": []
     },
     {
       "id": "TYT-BIY-008",
@@ -1719,7 +1719,7 @@
       "duration": "3 saat",
       "target": "prokaryot ve ökaryot hücrelerin farklarını listeler",
       "date": "2027-04-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38188ae0fdf74b3d1d0b5"
+      "tests": []
     },
     {
       "id": "TYT-BIY-009",
@@ -1732,7 +1732,7 @@
       "duration": "4 saat",
       "target": "bir maddenin zardan hangi yolla geçtiğini belirler",
       "date": "2027-04-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381f8a428cc6b29cc9945"
+      "tests": []
     },
     {
       "id": "TYT-BIY-010",
@@ -1745,7 +1745,7 @@
       "duration": "5 saat",
       "target": "bir organelin işlevini ve hangi hücrelerde yoğun olduğunu açıklar",
       "date": "2027-04-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818fa184ceb46f7e9269"
+      "tests": []
     },
     {
       "id": "TYT-BIY-011",
@@ -1758,7 +1758,7 @@
       "duration": "3 saat",
       "target": "DNA'nın çekirdekte kromozom olarak paketlenmesini açıklar",
       "date": "2027-04-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816fb3a7e615bacfabfb"
+      "tests": []
     },
     {
       "id": "TYT-BIY-012",
@@ -1771,7 +1771,7 @@
       "duration": "4 saat",
       "target": "mitozun evrelerini ve sonucunu açıklar",
       "date": "2027-04-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381748c5cc8a12b614ba8"
+      "tests": []
     },
     {
       "id": "TYT-BIY-013",
@@ -1784,7 +1784,7 @@
       "duration": "4 saat",
       "target": "crossing-over ve bağımsız dağılımın çeşitliliğe katkısını açıklar",
       "date": "2027-04-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38105b2fcf8bfe2afe5ad"
+      "tests": []
     },
     {
       "id": "TYT-BIY-014",
@@ -1797,7 +1797,7 @@
       "duration": "3 saat",
       "target": "canlı örnekleri üzerinden üreme tipini belirler",
       "date": "2027-04-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a0b66bf32d002d21ca"
+      "tests": []
     },
     {
       "id": "TYT-BIY-015",
@@ -1810,7 +1810,7 @@
       "duration": "4 saat",
       "target": "tek karakter için genotip ve fenotip oranlarını bulur",
       "date": "2027-04-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38152b007cf4ac7281815"
+      "tests": []
     },
     {
       "id": "TYT-BIY-016",
@@ -1823,7 +1823,7 @@
       "duration": "5 saat",
       "target": "dihibrit çaprazlamada fenotip oranlarını hesaplar",
       "date": "2027-04-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b7880fe95ad8171bb5"
+      "tests": []
     },
     {
       "id": "TYT-BIY-017",
@@ -1836,7 +1836,7 @@
       "duration": "4 saat",
       "target": "verilen ebeveynlerin çocuklarının kan grubu olasılıklarını bulur",
       "date": "2027-04-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38130a25fc7cd1d171c6a"
+      "tests": []
     },
     {
       "id": "TYT-BIY-018",
@@ -1849,7 +1849,7 @@
       "duration": "4 saat",
       "target": "soy ağacına bakarak kalıtım modelini belirler",
       "date": "2027-04-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812799d5d210b66b9f28"
+      "tests": []
     },
     {
       "id": "TYT-BIY-019",
@@ -1862,7 +1862,7 @@
       "duration": "3 saat",
       "target": "ekosistemin canlı ve cansız bileşenlerini örneklendirir",
       "date": "2027-05-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815786d7fb8bbfa07679"
+      "tests": []
     },
     {
       "id": "TYT-BIY-020",
@@ -1875,7 +1875,7 @@
       "duration": "4 saat",
       "target": "besin zincirindeki enerji kaybını açıklar",
       "date": "2027-05-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b9a910c47d8f7a8ce9"
+      "tests": []
     },
     {
       "id": "TYT-BIY-021",
@@ -1888,7 +1888,7 @@
       "duration": "3 saat",
       "target": "karbon ve azot döngüsünün canlılar için önemini açıklar",
       "date": "2027-05-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817a9b9ce3e30e3d3f1e"
+      "tests": []
     },
     {
       "id": "TYT-BIY-022",
@@ -1901,7 +1901,7 @@
       "duration": "3 saat",
       "target": "taşıma kapasitesinin popülasyon büyümesine etkisini açıklar",
       "date": "2027-05-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381af812dc5d9af94385c"
+      "tests": []
     },
     {
       "id": "TYT-BIY-023",
@@ -1914,7 +1914,7 @@
       "duration": "2 saat",
       "target": "insan faaliyetlerinin biyoçeşitliliğe etkisini örneklerle açıklar",
       "date": "2027-05-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d4b78bd9fd3ccd8656"
+      "tests": []
     },
     {
       "id": "TYT-BIY-024",
@@ -1927,7 +1927,7 @@
       "duration": "3 saat",
       "target": "bilimsel adlandırma kurallarını uygular",
       "date": "2027-05-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817597f4f917c86d7419"
+      "tests": []
     },
     {
       "id": "TYT-BIY-025",
@@ -1940,7 +1940,7 @@
       "duration": "3 saat",
       "target": "bakteri, arke ve protistlerin temel özelliklerini ayırt eder",
       "date": "2027-05-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a4ba3fc5cdb032b519"
+      "tests": []
     },
     {
       "id": "TYT-BIY-026",
@@ -1953,7 +1953,7 @@
       "duration": "3 saat",
       "target": "mantarların ve bitkilerin sınıflandırılmasını açıklar",
       "date": "2027-05-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815d9810d12d5a180459"
+      "tests": []
     },
     {
       "id": "TYT-BIY-027",
@@ -1966,7 +1966,7 @@
       "duration": "4 saat",
       "target": "virüslerin canlılık tartışmasındaki yerini gerekçelendirir",
       "date": "2027-05-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817aa514df981b423841"
+      "tests": []
     },
     {
       "id": "AYT-GEO-001",
@@ -1979,8 +1979,7 @@
       "duration": "5 saat",
       "target": "çemberde kuvvet bağıntılarıyla uzunluk bulur",
       "date": "2027-05-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d49247f7a5c33f3384",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/001_Cemberde_Kuvvet_Bagintilari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-002",
@@ -1993,8 +1992,7 @@
       "duration": "4 saat",
       "target": "iki çemberin teğetlik koşullarını kullanır",
       "date": "2027-05-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b38a1ce6b3f4d659a1",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/002_Iki_Cemberin_Konumu/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-003",
@@ -2007,8 +2005,7 @@
       "duration": "4 saat",
       "target": "kirişlerin kesişmesiyle oluşan açıları hesaplar",
       "date": "2027-05-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816aa3e6c52205b19c1a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/003_Cemberde_Aci_Ve_Yay_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-004",
@@ -2021,8 +2018,7 @@
       "duration": "3 saat",
       "target": "birleşik daire şekillerinin alanını bulur",
       "date": "2027-05-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d8bd82d9b7718ab908",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/004_Dairede_Alan_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-005",
@@ -2035,8 +2031,7 @@
       "duration": "4 saat",
       "target": "kesik piramit hacmini hesaplar",
       "date": "2027-05-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381438252cfe0450dcefa",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/005_Prizma_Ve_Piramit_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-006",
@@ -2049,8 +2044,7 @@
       "duration": "4 saat",
       "target": "birleşik dönel cisimlerin hacmini bulur",
       "date": "2027-05-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e78c43da6f6d9c1cef",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/006_Silindir_Koni_Ve_Kure_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-007",
@@ -2063,8 +2057,7 @@
       "duration": "3 saat",
       "target": "bir cismin düzlem kesitinin şeklini belirler",
       "date": "2027-05-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816b83eac8494dbf9629",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/007_Kati_Cisimlerde_Kesit/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-008",
@@ -2077,8 +2070,7 @@
       "duration": "4 saat",
       "target": "verilen koşullara uyan doğru denklemini yazar",
       "date": "2027-05-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819d949bd9fd77fc0fa9",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/008_Dogru_Denklemi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-009",
@@ -2091,8 +2083,7 @@
       "duration": "3 saat",
       "target": "iki doğrunun kesişimini ve arasındaki açıyı bulur",
       "date": "2027-05-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38179ad2ff05c214153c5",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/009_Iki_Dogrunun_Kesisimi_Ve_Aci/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-010",
@@ -2105,8 +2096,7 @@
       "duration": "3 saat",
       "target": "bir noktanın doğruya uzaklığını hesaplar",
       "date": "2027-05-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811dafaac74c7175bfd7",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/010_Noktanin_Dogruya_Uzakligi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-011",
@@ -2119,8 +2109,7 @@
       "duration": "4 saat",
       "target": "verilen çemberin merkezini ve yarıçapını bulur",
       "date": "2027-05-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815caba5f689e82e2c60",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/011_Cember_Denklemi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-012",
@@ -2133,8 +2122,7 @@
       "duration": "4 saat",
       "target": "elipsin odaklarını ve eksen uzunluklarını bulur",
       "date": "2027-05-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38170baeecf5b5380ab31",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/012_Elips/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-013",
@@ -2147,8 +2135,7 @@
       "duration": "3 saat",
       "target": "hiperbolün asimptotlarını belirler",
       "date": "2027-05-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381078157e8a56ca63ef1",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/013_Hiperbol/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-014",
@@ -2161,8 +2148,7 @@
       "duration": "3 saat",
       "target": "verilen uzaklık koşuluna uyan noktalar kümesini denklemle ifade eder",
       "date": "2027-05-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818981f8da1a4c689bda",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/014_Geometrik_Yer_Problemleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-015",
@@ -2175,8 +2161,7 @@
       "duration": "3 saat",
       "target": "vektörleri toplar ve skalerle çarpar",
       "date": "2027-05-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381adad2af6038c87117d",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/015_Vektor_Kavrami_Ve_Islemler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-016",
@@ -2189,8 +2174,7 @@
       "duration": "3 saat",
       "target": "iki vektör arasındaki açıyı bulur",
       "date": "2027-05-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819fb908e5edac90c730",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/016_Skaler_Carpim_Ve_Uygulamalar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-017",
@@ -2203,8 +2187,7 @@
       "duration": "3 saat",
       "target": "verilen noktalardan geçen düzlemin denklemini yazar",
       "date": "2027-05-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d69f0ffde060b609e9",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/017_Uzayda_Dogru_Ve_Duzlem/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-018",
@@ -2217,8 +2200,7 @@
       "duration": "3 saat",
       "target": "noktanın düzleme uzaklığını hesaplar",
       "date": "2027-05-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812087e9e644289971c6",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/018_Uzayda_Aci_Ve_Uzaklik/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-019",
@@ -2231,8 +2213,7 @@
       "duration": "3 saat",
       "target": "küp ve dikdörtgenler prizmasında uzunluk hesaplar",
       "date": "2027-05-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816e9dc0fd8665dea9b8",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/019_Uzayda_Kati_Cisim_Problemleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-020",
@@ -2245,8 +2226,7 @@
       "duration": "3 saat",
       "target": "verilen dönüşümün matrisini yazar",
       "date": "2027-05-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810eacf2d4f3b9bc19fa",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/020_Donusum_Matrisleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-021",
@@ -2259,8 +2239,7 @@
       "duration": "3 saat",
       "target": "homoteti ve bileşik dönüşümlerin görüntüsünü bulur",
       "date": "2027-05-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818f9809cb85cd53600d",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/021_Homoteti_Ve_Bilesik_Donusumler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-022",
@@ -2273,8 +2252,7 @@
       "duration": "4 saat",
       "target": "kenar ve açıları trigonometriyle hesaplar",
       "date": "2027-05-31",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381278df5e8be037f2931",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/022_Ucgende_Trigonometrik_Bagintilar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-001",
@@ -2287,8 +2265,7 @@
       "duration": "4 saat",
       "target": "kök ve kesir içeren fonksiyonların tanım kümesini bulur",
       "date": "2027-06-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bfa8abcd9e7bc112f7",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/001_Fonksiyonlarda_Tanim_Ve_Goruntu_Kumeleri_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-023",
@@ -2301,8 +2278,7 @@
       "duration": "3 saat",
       "target": "şekil üzerinde alan oranlarını kullanır",
       "date": "2027-06-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811fba54ccae05b9e26c",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/023_Ucgende_Alan_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-002",
@@ -2315,8 +2291,7 @@
       "duration": "5 saat",
       "target": "karmaşık bileşke fonksiyonların tersini bulur",
       "date": "2027-06-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816d8f16f2a49aef1f4b",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/002_Bileske_Ve_Ters_Fonksiyon_Uygulamalari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-GEO-024",
@@ -2329,8 +2304,7 @@
       "duration": "3 saat",
       "target": "düzgün çokgenin çevrel çember yarıçapını bulur",
       "date": "2027-06-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c1b4cee47a7f80419b",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/GEOMETRI/024_Duzgun_Cokgenler_Ve_Cevrel_Cember/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-003",
@@ -2343,8 +2317,7 @@
       "duration": "3 saat",
       "target": "temel fonksiyon grafiğinden dönüşümle yeni grafik çizer",
       "date": "2027-06-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381278bb2ff11e8fb5d71",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/003_Grafik_Donusumleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-004",
@@ -2357,8 +2330,7 @@
       "duration": "3 saat",
       "target": "parçalı fonksiyonun belirtilen aralıktaki değerini hesaplar",
       "date": "2027-06-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bb9037d9a7d821d36e",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/004_Ozel_Fonksiyonlar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-005",
@@ -2371,8 +2343,7 @@
       "duration": "4 saat",
       "target": "yüksek dereceli polinomu böler",
       "date": "2027-06-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381228052f5e2e0d0a6fa",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/005_Polinomlarda_Bolme_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-006",
@@ -2385,8 +2356,7 @@
       "duration": "3 saat",
       "target": "bölmeden kalanı hesaplar",
       "date": "2027-06-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381309f7dfec42c6631b7",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/006_Kalan_Ve_Carpan_Teoremleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-007",
@@ -2399,8 +2369,7 @@
       "duration": "3 saat",
       "target": "polinomun köklerini ve işaretini grafikle ilişkilendirir",
       "date": "2027-06-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811db218f30cbb632700",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/007_Polinom_Denklemleri_Ve_Grafikler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-008",
@@ -2413,8 +2382,7 @@
       "duration": "3 saat",
       "target": "verilen köklerden denklem kurar",
       "date": "2027-06-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814f827ce9665f4c2fbd",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/008_Kok_Katsayi_Iliskileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-009",
@@ -2427,8 +2395,7 @@
       "duration": "4 saat",
       "target": "ikinci derece eşitsizliği işaret tablosuyla çözer",
       "date": "2027-06-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381ce80e7f2bae025e2ca",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/009_Ikinci_Derece_Esitsizlikler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-010",
@@ -2441,8 +2408,7 @@
       "duration": "3 saat",
       "target": "maksimum-minimum değer problemlerini çözer",
       "date": "2027-06-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814db447cd18505177c7",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/010_Parabol_Uygulamalari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-011",
@@ -2455,8 +2421,7 @@
       "duration": "4 saat",
       "target": "açıları radyana çevirir; birim çemberde trigonometrik değerleri belirler",
       "date": "2027-06-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3813e8e02cddfa468d856",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/011_Aci_Olcu_Birimleri_Ve_Birim_Cember/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-012",
@@ -2469,8 +2434,7 @@
       "duration": "5 saat",
       "target": "trigonometrik ifadeleri sadeleştirir",
       "date": "2027-06-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38125b3d0f935edace2d2",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/012_Trigonometrik_Fonksiyonlar_Ve_Ozdeslikler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-013",
@@ -2483,8 +2447,7 @@
       "duration": "5 saat",
       "target": "toplam-fark ve yarım açı formüllerini uygular",
       "date": "2027-06-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b3b56eeb073c76e4c0",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/013_Toplam_Fark_Ve_Yarim_Aci_Formulleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-001",
@@ -2497,8 +2460,7 @@
       "duration": "4 saat",
       "target": "kuvvetleri bileşenlerine ayırıp bileşkeyi hesaplar",
       "date": "2027-06-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e495c0e8dee1576997",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/001_Vektorlerde_Toplama_Ve_Bilesenler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-014",
@@ -2511,8 +2473,7 @@
       "duration": "5 saat",
       "target": "trigonometrik denklemin genel çözüm kümesini bulur; üçgende bilinmeyen kenarı hesaplar",
       "date": "2027-06-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381f0988df4a370569b02",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/014_Trigonometrik_Denklemler_Ve_Ucgende_Trigonometri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-002",
@@ -2525,8 +2486,7 @@
       "duration": "3 saat",
       "target": "üç kuvvetin etkisindeki cismin dengesini çözer",
       "date": "2027-06-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811b883fc8ca822faca0",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/002_Vektorlerde_Denge/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-015",
@@ -2539,8 +2499,7 @@
       "duration": "4 saat",
       "target": "logaritmik ifadeleri sadeleştirir",
       "date": "2027-06-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810e95eed914013c56d2",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/015_Logaritma_Tanimi_Ve_Ozellikleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-016",
@@ -2553,8 +2512,7 @@
       "duration": "3 saat",
       "target": "üstel ve logaritmik denklemleri çözer",
       "date": "2027-06-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381918925d6521b757517",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/016_Logaritmik_Denklemler_Ve_Uygulamalar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-017",
@@ -2567,8 +2525,7 @@
       "duration": "3 saat",
       "target": "verilen dizinin ilk terimlerini hesaplar",
       "date": "2027-06-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381eb87aae5c809931d80",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/017_Dizi_Kavrami_Ve_Genel_Terim/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-018",
@@ -2581,8 +2538,7 @@
       "duration": "3 saat",
       "target": "aritmetik dizinin istenen terimini ve ilk n terim toplamını bulur",
       "date": "2027-06-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819a88b9fac94ff5773d",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/018_Aritmetik_Dizi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-019",
@@ -2595,8 +2551,7 @@
       "duration": "3 saat",
       "target": "geometrik dizinin istenen terimini ve toplamını bulur",
       "date": "2027-06-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38104aba1d07acd3d0cd5",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/019_Geometrik_Dizi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-020",
@@ -2609,8 +2564,7 @@
       "duration": "3 saat",
       "target": "verilen toplamı hesaplar",
       "date": "2027-06-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3813bb340eef9c3ef4fbb",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/020_Toplam_Sembolu/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-021",
@@ -2623,8 +2577,7 @@
       "duration": "3 saat",
       "target": "çarpım sembolünü ve basit serileri hesaplar",
       "date": "2027-06-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381abb42fc5a89fb3484b",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/021_Carpim_Sembolu_Ve_Seriler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-022",
@@ -2637,8 +2590,7 @@
       "duration": "5 saat",
       "target": "bir fonksiyonun belirtilen noktadaki limitini bulur",
       "date": "2027-06-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381098c80ce5e918347e0",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/022_Limit_Kavrami_Ve_Ozellikleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-023",
@@ -2651,8 +2603,7 @@
       "duration": "5 saat",
       "target": "belirsizlik içeren limitleri hesaplar",
       "date": "2027-06-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381deb92afc6c0bf38aa1",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/023_Belirsizlikler_Ve_Limit_Alma/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-024",
@@ -2665,8 +2616,7 @@
       "duration": "3 saat",
       "target": "fonksiyonun bir noktada sürekli olup olmadığını belirler",
       "date": "2027-06-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38185b667d6e354651b85",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/024_Sureklilik/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-025",
@@ -2679,8 +2629,7 @@
       "duration": "5 saat",
       "target": "polinom ve temel fonksiyonların türevini alır",
       "date": "2027-06-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c6a92fcd99fcd6fe27",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/025_Turev_Tanimi_Ve_Temel_Kurallar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-026",
@@ -2693,8 +2642,7 @@
       "duration": "4 saat",
       "target": "bileşke fonksiyonların türevini alır",
       "date": "2027-06-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381548d75e0e866be666d",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/026_Zincir_Kurali_Ve_Bileske_Turevi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-003",
@@ -2707,8 +2655,7 @@
       "duration": "5 saat",
       "target": "bir boyutlu karmaşık hareket problemlerini çözer",
       "date": "2027-07-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d68711c8914124d0f0",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/003_Bir_Boyutta_Ivmeli_Hareket_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-027",
@@ -2721,8 +2668,7 @@
       "duration": "3 saat",
       "target": "bir noktadaki teğet doğrusunun denklemini yazar",
       "date": "2027-07-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810f95ffd16ebd76c8ae",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/027_Turevin_Geometrik_Yorumu_Ve_Teget/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-004",
@@ -2735,8 +2681,7 @@
       "duration": "5 saat",
       "target": "eğik atışta menzil ve maksimum yüksekliği hesaplar",
       "date": "2027-07-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817b8e24d78db9f3ce0f",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/004_Iki_Boyutta_Hareket_Ve_Atislar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-028",
@@ -2749,8 +2694,7 @@
       "duration": "5 saat",
       "target": "fonksiyonun ekstremum noktalarını bulur ve grafiğini çizer",
       "date": "2027-07-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817db6c0f30769ef96e0",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/028_Ekstremum_Ve_Grafik_Cizimi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-005",
@@ -2763,8 +2707,7 @@
       "duration": "5 saat",
       "target": "eğik düzlemde ve makara sisteminde ivmeyi bulur",
       "date": "2027-07-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38153904bc73975e4579c",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/005_Newton_Yasalari_Ve_Egik_Duzlem/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-029",
@@ -2777,8 +2720,7 @@
       "duration": "4 saat",
       "target": "maksimum-minimum ve hız problemlerini türevle çözer",
       "date": "2027-07-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818082bcdeb33756e3d2",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/029_Turev_Uygulamalari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-006",
@@ -2791,8 +2733,7 @@
       "duration": "4 saat",
       "target": "dairesel hareket yapan cismin merkezcil kuvvetini bulur",
       "date": "2027-07-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815eb04af031f318269d",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/006_Dairesel_Hareket/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-030",
@@ -2805,8 +2746,7 @@
       "duration": "4 saat",
       "target": "temel fonksiyonların belirsiz integralini alır",
       "date": "2027-07-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819c9d03c3d1e6017a6e",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/030_Belirsiz_Integral_Ve_Temel_Kurallar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-031",
@@ -2819,8 +2759,7 @@
       "duration": "4 saat",
       "target": "değişken değiştirerek integral alır",
       "date": "2027-07-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38182aa1df900297a5e8e",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/031_Degisken_Degistirme/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-032",
@@ -2833,8 +2772,7 @@
       "duration": "5 saat",
       "target": "belirli integralle alan hesaplar",
       "date": "2027-07-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bbbcd3cfdd4d62799f",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/032_Belirli_Integral_Ve_Alan/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-033",
@@ -2847,8 +2785,7 @@
       "duration": "3 saat",
       "target": "dönel cisim hacmi ve ortalama değer hesaplar",
       "date": "2027-07-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a6ae38ee511e10e564",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/033_Integral_Uygulamalari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-007",
@@ -2861,8 +2798,7 @@
       "duration": "4 saat",
       "target": "net iş ile kinetik enerji değişimini ilişkilendirir",
       "date": "2027-07-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38143b0f1dde8dc031099",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/007_Is_Enerji_Teoremi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-034",
@@ -2875,8 +2811,7 @@
       "duration": "4 saat",
       "target": "koşullu olasılık problemlerini çözer",
       "date": "2027-07-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814bbc65cf875f323302",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/034_Kosullu_Olasilik_Ve_Bagimsizlik/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-008",
@@ -2889,8 +2824,7 @@
       "duration": "3 saat",
       "target": "yayın depoladığı enerjiyi hesaplar",
       "date": "2027-07-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3810bbe97c9cecb5c76e5",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/008_Yay_Ve_Esneklik_Enerjisi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-001",
@@ -2903,8 +2837,7 @@
       "duration": "4 saat",
       "target": "bir nöronda aksiyon potansiyelinin oluşumunu açıklar",
       "date": "2027-07-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a98305e1ef4f4039e4",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/001_Noron_Yapisi_Ve_Impuls_Iletimi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-MAT-035",
@@ -2917,8 +2850,7 @@
       "duration": "4 saat",
       "target": "binom dağılımıyla olasılık hesaplar",
       "date": "2027-07-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381389096ec97f088b3fa",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/MATEMATIK/035_Binom_Olasilik_Ve_Beklenen_Deger/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-009",
@@ -2931,8 +2863,7 @@
       "duration": "4 saat",
       "target": "patlama sonrası parçacıkların hızını bulur",
       "date": "2027-07-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a6b6b5f5064336e8de",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/009_Momentum_Korunumu_Ve_Patlamalar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-002",
@@ -2945,8 +2876,7 @@
       "duration": "4 saat",
       "target": "merkezi ve çevresel sinir sisteminin bölümlerini eşleştirir",
       "date": "2027-07-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bebcf4e12f9122b4e3",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/002_Sinir_Sisteminin_Bolumleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-010",
@@ -2959,8 +2889,7 @@
       "duration": "4 saat",
       "target": "SHM yapan cismin konum, hız ve ivmesini yorumlar",
       "date": "2027-07-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a3a83bd0a913618c3a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/010_Basit_Harmonik_Hareket_Kavramlari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-003",
@@ -2973,8 +2902,7 @@
       "duration": "4 saat",
       "target": "bir refleksin izlediği yolu çizer",
       "date": "2027-07-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b89548fc60f442549f",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/003_Beyin_Omurilik_Ve_Refleks/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-011",
@@ -2987,8 +2915,7 @@
       "duration": "3 saat",
       "target": "yay ve sarkacın periyodunu hesaplar",
       "date": "2027-07-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381568470e695c65742ac",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/011_Yay_Ve_Sarkac/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-004",
@@ -3001,8 +2928,7 @@
       "duration": "4 saat",
       "target": "hipotalamus-hipofiz ekseninin çalışmasını açıklar",
       "date": "2027-07-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b8b504c6b92bed2939",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/004_Hormon_Kavrami_Ve_Hipofiz/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-012",
@@ -3015,8 +2941,7 @@
       "duration": "3 saat",
       "target": "dönen cismin çizgisel hızını hesaplar",
       "date": "2027-07-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b6abc1c89dd3980b46",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/012_Acisal_Buyuklukler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-005",
@@ -3029,8 +2954,7 @@
       "duration": "4 saat",
       "target": "kan şekeri düzenlenmesinde insülin ve glukagonun rolünü açıklar",
       "date": "2027-07-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381059839e292a6f6be63",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/005_Tiroid_Adrenal_Ve_Pankreas/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-013",
@@ -3043,8 +2967,7 @@
       "duration": "4 saat",
       "target": "kaldıraç ve çubuk denge problemlerini çözer",
       "date": "2027-07-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38107aff7e327a35404ec",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/013_Tork_Ve_Denge/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-006",
@@ -3057,8 +2980,7 @@
       "duration": "3 saat",
       "target": "steroid ve peptit hormonların etki biçimini ayırt eder",
       "date": "2027-07-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c7bd8fc0cd73122de2",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/006_Hormonlarin_Etki_Mekanizmalari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-014",
@@ -3071,8 +2993,7 @@
       "duration": "3 saat",
       "target": "açısal momentumun korunumunu örneklerle açıklar",
       "date": "2027-07-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e98b8ed3ed4215ec92",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/014_Eylemsizlik_Momenti_Ve_Acisal_Momentum/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-007",
@@ -3085,8 +3006,7 @@
       "duration": "4 saat",
       "target": "görme kusurlarının nedenini ve düzeltmesini açıklar",
       "date": "2027-07-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381fd8a4ed5a0c9f07264",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/007_Goz_Ve_Gorme/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-015",
@@ -3099,8 +3019,7 @@
       "duration": "4 saat",
       "target": "birden çok yükün bir yüke uyguladığı bileşke kuvveti bulur",
       "date": "2027-07-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381478c4ddf63cdfe8cba",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/015_Coulomb_Yasasi_Ve_Superpozisyon/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-008",
@@ -3113,8 +3032,7 @@
       "duration": "3 saat",
       "target": "sesin kulakta izlediği yolu açıklar",
       "date": "2027-07-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38126bf13f873e9147e46",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/008_Kulak_Isitme_Ve_Denge/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-016",
@@ -3127,8 +3045,7 @@
       "duration": "4 saat",
       "target": "yükün elektrik alanda yaptığı işi hesaplar",
       "date": "2027-07-31",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38196a8c8ec6bcc745bea",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/016_Elektrik_Alan_Ve_Potansiyel_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-009",
@@ -3141,8 +3058,7 @@
       "duration": "3 saat",
       "target": "deri ve kimyasal duyuların çalışmasını açıklar",
       "date": "2027-08-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817abb82e76598d6216a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/009_Deri_Dil_Ve_Burun/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-017",
@@ -3155,8 +3071,7 @@
       "duration": "3 saat",
       "target": "paralel plakalı sığacın sığasını hesaplar",
       "date": "2027-08-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e78311d8d231096b95",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/017_Sigaclar_Kondansatorler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-010",
@@ -3169,8 +3084,7 @@
       "duration": "3 saat",
       "target": "eklem çeşitlerini hareket yeteneğine göre sınıflandırır",
       "date": "2027-08-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381de9929d5cd9b4f0a5a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/010_Kemik_Kikirdak_Ve_Iskelet/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-018",
@@ -3183,8 +3097,7 @@
       "duration": "4 saat",
       "target": "iç dirençli bir kaynağın devre akımını hesaplar",
       "date": "2027-08-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381ed9854cb5fe2cb8b24",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/018_Ohm_Yasasi_Direnc_Ve_EMK/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-011",
@@ -3197,8 +3110,7 @@
       "duration": "4 saat",
       "target": "kayan iplikler modeliyle kasılmayı açıklar",
       "date": "2027-08-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c18846da9bef13e06a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/011_Kaslar_Ve_Kasilma/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-019",
@@ -3211,8 +3123,7 @@
       "duration": "4 saat",
       "target": "karmaşık devrenin eşdeğer direncini ve akımlarını bulur",
       "date": "2027-08-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814b87c3e6c1e8e2713b",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/019_Seri_Paralel_Devreler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-012",
@@ -3225,8 +3136,7 @@
       "duration": "4 saat",
       "target": "besinlerin sindirim kanalında izlediği yolu açıklar",
       "date": "2027-08-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3813f8dc9fcef3fa4821b",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/012_Sindirim_Kanali_Ve_Organlari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-020",
@@ -3239,8 +3149,7 @@
       "duration": "3 saat",
       "target": "düz telin çevresindeki manyetik alanı belirler",
       "date": "2027-08-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811db097ea4e847d19bb",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/020_Akimin_Manyetik_Alani/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-013",
@@ -3253,8 +3162,7 @@
       "duration": "4 saat",
       "target": "her besin grubunun hangi enzimlerle sindirildiğini açıklar",
       "date": "2027-08-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38194b408fa9393444994",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/013_Sindirim_Enzimleri_Emilim_Ve_Saglik/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-021",
@@ -3267,8 +3175,7 @@
       "duration": "4 saat",
       "target": "manyetik alanda hareket eden yükün kuvvetini hesaplar",
       "date": "2027-08-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38168b442c709fb24b400",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/021_Manyetik_Kuvvet/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-014",
@@ -3281,8 +3188,7 @@
       "duration": "5 saat",
       "target": "küçük ve büyük kan dolaşımının yolunu çizer",
       "date": "2027-08-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381af8ff5d51d82f308c3",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/014_Kalp_Ve_Damarlar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-022",
@@ -3295,8 +3201,7 @@
       "duration": "4 saat",
       "target": "değişen manyetik akının oluşturduğu emk'yı hesaplar",
       "date": "2027-08-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38134b4f7e907c50db85c",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/022_Induksiyon_Ve_Lenz_Yasasi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-015",
@@ -3309,8 +3214,7 @@
       "duration": "4 saat",
       "target": "kan grubu uyuşmazlıklarını açıklar",
       "date": "2027-08-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38193a3e7db3e7aa75e20",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/015_Kan_Kan_Hucreleri_Ve_Gruplari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-023",
@@ -3323,8 +3227,7 @@
       "duration": "4 saat",
       "target": "iki dalganın girişim desenini açıklar",
       "date": "2027-08-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b0a99cf8e42f121665",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/023_Dalga_Hareketi_Ve_Girisim/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-016",
@@ -3337,8 +3240,7 @@
       "duration": "3 saat",
       "target": "lenf sisteminin dolaşım ve bağışıklıktaki rolünü açıklar",
       "date": "2027-08-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38131bc9de62b2a79ac14",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/016_Lenf_Sistemi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-024",
@@ -3351,8 +3253,7 @@
       "duration": "3 saat",
       "target": "elektromanyetik dalgaları dalga boyuna göre sıralar",
       "date": "2027-08-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38124b743f8ce4eeee853",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/024_Ses_Deprem_Ve_Elektromanyetik_Dalgalar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-017",
@@ -3365,8 +3266,7 @@
       "duration": "4 saat",
       "target": "birincil ve ikincil bağışık yanıtı karşılaştırır",
       "date": "2027-08-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818d82d1feae217c348a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/017_Bagisiklik_Ve_Asi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-025",
@@ -3379,8 +3279,7 @@
       "duration": "4 saat",
       "target": "küresel aynada görüntünün yerini ve özelliğini bulur",
       "date": "2027-08-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38171add5e8e6f589e5a7",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/025_Kuresel_Aynalar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-018",
@@ -3393,8 +3292,7 @@
       "duration": "4 saat",
       "target": "alveollerde gaz değişimini açıklar",
       "date": "2027-08-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817f9fc8c0bd3471c7d7",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/018_Solunum_Organlari_Ve_Gaz_Degisimi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-026",
@@ -3407,8 +3305,7 @@
       "duration": "4 saat",
       "target": "mercek sistemlerinde görüntüyü ve büyütmeyi bulur",
       "date": "2027-08-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812abbf4cfeaebc79d32",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/026_Mercekler_Ve_Goruntu/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-019",
@@ -3421,8 +3318,7 @@
       "duration": "3 saat",
       "target": "kan CO₂ düzeyinin solunumu nasıl etkilediğini açıklar",
       "date": "2027-08-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c3a499f70c7084c6a3",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/019_Solunumun_Duzenlenmesi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-027",
@@ -3435,8 +3331,7 @@
       "duration": "3 saat",
       "target": "tam yansıma sınır açısını hesaplar",
       "date": "2027-08-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38164813dcd38863c8f51",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/027_Kirilma_Ileri_Ve_Prizma/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-020",
@@ -3449,8 +3344,7 @@
       "duration": "4 saat",
       "target": "nefronda süzülme, geri emilim ve salınımı açıklar",
       "date": "2027-08-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817fb5a9febbdfbfcbfb",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/020_Bobrek_Ve_Idrar_Olusumu/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-028",
@@ -3463,8 +3357,7 @@
       "duration": "3 saat",
       "target": "çift yarık deneyinde saçak aralığını hesaplar",
       "date": "2027-08-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381e1b69bfd5802c26390",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/028_Girisim_Kirinim_Ve_Polarizasyon/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-029",
@@ -3477,8 +3370,7 @@
       "duration": "4 saat",
       "target": "fotoelektronun kinetik enerjisini hesaplar",
       "date": "2027-08-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bf88cbdff693dcee54",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/029_Fotoelektrik_Olay/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-030",
@@ -3491,8 +3383,7 @@
       "duration": "3 saat",
       "target": "bir parçacığın de Broglie dalga boyunu bulur",
       "date": "2027-08-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381f3856bfc72da459d9c",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/030_Compton_Olayi_Ve_De_Broglie/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-031",
@@ -3505,8 +3396,7 @@
       "duration": "3 saat",
       "target": "hidrojen atomunda geçiş enerjisini hesaplar",
       "date": "2027-08-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815188e2ea5e86937b91",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/031_Atom_Modelleri_Ve_Spektrumlar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-FIZ-032",
@@ -3519,8 +3409,7 @@
       "duration": "4 saat",
       "target": "radyoaktif bozunma ve enerji hesabı yapar",
       "date": "2027-08-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b29d88c9f23858e8a3",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/FIZIK/032_Radyoaktivite_Ve_Nukleer_Fizik/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-001",
@@ -3533,8 +3422,7 @@
       "duration": "4 saat",
       "target": "verilen kuantum sayılarının geçerliliğini test eder",
       "date": "2027-08-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381ce9e5ae2bff4e051ed",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/001_Kuantum_Sayilari_Ve_Orbitaller/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-002",
@@ -3547,8 +3435,7 @@
       "duration": "4 saat",
       "target": "atom ve iyonların elektron dizilimini yazar",
       "date": "2027-08-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812ca540cf4c33092d2a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/002_Elektron_Dizilimi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-003",
@@ -3561,8 +3448,7 @@
       "duration": "4 saat",
       "target": "izoelektronik taneciklerin yarıçaplarını sıralar",
       "date": "2027-08-31",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3816983e2e1a4c386783e",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/003_Periyodik_Ozelliklerin_Degisimi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-004",
@@ -3575,8 +3461,7 @@
       "duration": "3 saat",
       "target": "ardışık iyonlaşma enerjilerinden elementin grubunu tahmin eder",
       "date": "2027-09-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3814e8ff0edadb3a0874f",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/004_Iyonlasma_Enerjisi_Ve_Istisnalar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-005",
@@ -3589,8 +3474,7 @@
       "duration": "4 saat",
       "target": "gazın son basınç, hacim ve sıcaklığını hesaplar",
       "date": "2027-09-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812d8db5da7fbe716b0c",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/005_Gaz_Yasalari_Ileri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-006",
@@ -3603,8 +3487,7 @@
       "duration": "3 saat",
       "target": "ideal gaz denklemiyle mol ve yoğunluk hesaplar",
       "date": "2027-09-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381dc9c52c20d80fcd273",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/006_Ideal_Gaz_Denklemi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-007",
@@ -3617,8 +3500,7 @@
       "duration": "3 saat",
       "target": "karışımdaki gazların kısmi basıncını bulur",
       "date": "2027-09-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38179b116c42bf19f68d7",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/007_Gaz_Karisimlari_Ve_Kismi_Basinc/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-008",
@@ -3631,8 +3513,7 @@
       "duration": "3 saat",
       "target": "gerçek gazların hangi koşullarda ideale yaklaştığını açıklar",
       "date": "2027-09-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381bbb3b2ca366062e4ad",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/008_Gercek_Gazlar_Ve_Difuzyon/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-009",
@@ -3645,8 +3526,7 @@
       "duration": "4 saat",
       "target": "çözeltinin molarite ve molalitesini hesaplar",
       "date": "2027-09-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d496b4c79888f85515",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/009_Cozelti_Turleri_Ve_Derisim/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-010",
@@ -3659,8 +3539,7 @@
       "duration": "3 saat",
       "target": "çözeltinin kaynama ve donma noktası değişimini hesaplar",
       "date": "2027-09-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811890b5e1fe0ea493a1",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/010_Koligatif_Ozellikler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-011",
@@ -3673,8 +3552,7 @@
       "duration": "3 saat",
       "target": "sıcaklık ve basıncın çözünürlüğe etkisini açıklar",
       "date": "2027-09-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381a3875ce98808c05225",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/011_Cozunurluk_Dengesi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-012",
@@ -3687,8 +3565,7 @@
       "duration": "4 saat",
       "target": "tepkimenin entalpi değişimini hesaplar",
       "date": "2027-09-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38116ac45f71ae8bf49ce",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/012_Tepkime_Entalpisi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-013",
@@ -3701,8 +3578,7 @@
       "duration": "4 saat",
       "target": "Hess yasasıyla bilinmeyen entalpiyi bulur",
       "date": "2027-09-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381408341f5bd19f28202",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/013_Hess_Yasasi_Ve_Bag_Enerjisi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-014",
@@ -3715,8 +3591,7 @@
       "duration": "3 saat",
       "target": "enerji diyagramından ΔH ve Ea değerlerini okur",
       "date": "2027-09-11",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38175891fd0213c25138b",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/014_Enerji_Diyagramlari_Ve_Aktiflesme/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-015",
@@ -3729,8 +3604,7 @@
       "duration": "4 saat",
       "target": "deneysel verilerden hız ifadesini çıkarır",
       "date": "2027-09-12",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3819e89f9fc61f281a6e8",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/015_Tepkime_Hizi_Ve_Hiz_Ifadesi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-016",
@@ -3743,8 +3617,7 @@
       "duration": "3 saat",
       "target": "sıcaklık ve derişimin hıza etkisini gerekçelendirir",
       "date": "2027-09-13",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b7bcb6e97aff2b8178",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/016_Hizi_Etkileyen_Faktorler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-017",
@@ -3757,8 +3630,7 @@
       "duration": "3 saat",
       "target": "çok basamaklı tepkimenin hız belirleyen basamağını belirler",
       "date": "2027-09-14",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381aeb542c4bd3081207f",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/017_Tepkime_Mekanizmasi_Ve_Katalizor/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-018",
@@ -3771,8 +3643,7 @@
       "duration": "5 saat",
       "target": "denge sabitini ve denge derişimlerini hesaplar",
       "date": "2027-09-15",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3815c9f78dde501b0d721",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/018_Denge_Kavrami_Ve_Denge_Sabiti/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-019",
@@ -3785,8 +3656,7 @@
       "duration": "4 saat",
       "target": "derişim, basınç ve sıcaklık değişiminde denge kaymasını açıklar",
       "date": "2027-09-16",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3811ea79efb327c5999b0",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/019_Le_Chatelier_Ilkesi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-020",
@@ -3799,8 +3669,7 @@
       "duration": "4 saat",
       "target": "zayıf asit çözeltisinin pH'ını hesaplar",
       "date": "2027-09-17",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381419a8dd2b2ff36d693",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/020_Asit_Baz_Dengesi_Ka_Kb/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-021",
@@ -3813,8 +3682,7 @@
       "duration": "3 saat",
       "target": "az çözünen tuzun çözünürlüğünü hesaplar",
       "date": "2027-09-18",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381eb831ad64190690f44",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/021_Cozunurluk_Carpimi_Kcc/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-021",
@@ -3827,8 +3695,7 @@
       "duration": "3 saat",
       "target": "ADH'nın idrar miktarına etkisini açıklar",
       "date": "2027-09-19",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381cba4cec99ac3c3a705",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/021_Bosaltimin_Duzenlenmesi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-022",
@@ -3841,8 +3708,7 @@
       "duration": "4 saat",
       "target": "redoks tepkimesini asidik/bazik ortamda denkleştirir",
       "date": "2027-09-20",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38198a837c30a4d16a7d2",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/022_Redoks_Tepkimeleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-022",
@@ -3855,8 +3721,7 @@
       "duration": "4 saat",
       "target": "menstrual döngünün hormonal kontrolünü açıklar",
       "date": "2027-09-21",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38178aa1dc3a3f864c06e",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/022_Ureme_Sistemleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-023",
@@ -3869,8 +3734,7 @@
       "duration": "5 saat",
       "target": "bir hücrenin potansiyelini ve elektroliz ürününü hesaplar",
       "date": "2027-09-22",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381dcb695e5705c15d763",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/023_Elektrokimyasal_Hucreler_Ve_Elektroliz/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-023",
@@ -3883,8 +3747,7 @@
       "duration": "4 saat",
       "target": "spermatogenez ve oogenezi karşılaştırır",
       "date": "2027-09-23",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812e89bdd27248c78af2",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/023_Gametogenez_Ve_Dollenme/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-024",
@@ -3897,8 +3760,7 @@
       "duration": "4 saat",
       "target": "bir organik molekülde karbonun hibritleşmesini belirler",
       "date": "2027-09-24",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381dab27bd919899d1617",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/024_Karbonun_Ozellikleri_Ve_Hibritlesme/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-024",
@@ -3911,8 +3773,7 @@
       "duration": "3 saat",
       "target": "zigottan organogeneze kadar evreleri sıralar",
       "date": "2027-09-25",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38146ba53d2262ed0f0e8",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/024_Embriyonik_Gelisme/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-025",
@@ -3925,8 +3786,7 @@
       "duration": "3 saat",
       "target": "dallı alkanları IUPAC kurallarına göre adlandırır",
       "date": "2027-09-26",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381879113d2e047701611",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/025_Hidrokarbonlar_Alkanlar/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-025",
@@ -3939,8 +3799,7 @@
       "duration": "3 saat",
       "target": "üstel ve lojistik büyümeyi karşılaştırır",
       "date": "2027-09-27",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818c83d6fdee94bb2405",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/025_Populasyon_Dinamigi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-026",
@@ -3953,8 +3812,7 @@
       "duration": "4 saat",
       "target": "alken ve alkinlerin katılma tepkimelerini yazar",
       "date": "2027-09-28",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38101a229f58d02e87878",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/026_Alkenler_Ve_Alkinler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-026",
@@ -3967,8 +3825,7 @@
       "duration": "3 saat",
       "target": "birincil ve ikincil süksesyonu ayırt eder",
       "date": "2027-09-29",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381b39f06cb75e9ef1e70",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/026_Komunite_Ve_Suksesyon/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-027",
@@ -3981,8 +3838,7 @@
       "duration": "3 saat",
       "target": "alkollerin birincil-ikincil-üçüncül olduğunu ayırt eder",
       "date": "2027-09-30",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3812b867fc4b248e483a5",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/027_Alkoller_Ve_Eterler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-027",
@@ -3995,8 +3851,7 @@
       "duration": "4 saat",
       "target": "DNA ve RNA'nın yapısal farklarını açıklar",
       "date": "2027-10-01",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381708971cc3917e5cf19",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/027_DNA_Ve_RNA_Yapisi/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-028",
@@ -4009,8 +3864,7 @@
       "duration": "4 saat",
       "target": "aldehit ve ketonları ayırt eden testi açıklar",
       "date": "2027-10-02",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c39416e710951e4611",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/028_Karbonil_Bilesikleri/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-028",
@@ -4023,8 +3877,7 @@
       "duration": "5 saat",
       "target": "DNA replikasyonunun yarı korunumlu olduğunu açıklar",
       "date": "2027-10-03",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381d490affd5bca98ab66",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/028_Replikasyon_Ve_Transkripsiyon/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-KIM-029",
@@ -4037,8 +3890,7 @@
       "duration": "3 saat",
       "target": "esterleşme tepkimesini yazar ve polimer türlerini sınıflandırır",
       "date": "2027-10-04",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38185957dff456ba70dde",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/KIMYA/029_Esterler_Aminler_Ve_Polimerler/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-029",
@@ -4051,8 +3903,7 @@
       "duration": "4 saat",
       "target": "verilen mRNA dizisinden amino asit dizisini yazar",
       "date": "2027-10-05",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818ca918d809780b7436",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/029_Translasyon_Ve_Genetik_Sifre/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-030",
@@ -4065,8 +3916,7 @@
       "duration": "3 saat",
       "target": "PCR'ın hangi amaçla kullanıldığını açıklar",
       "date": "2027-10-06",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381c188e0d04ad8a3444e",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/030_Gen_Klonlama_Ve_PCR/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-031",
@@ -4079,8 +3929,7 @@
       "duration": "3 saat",
       "target": "biyoteknolojik bir uygulamanın yarar ve risklerini tartışır",
       "date": "2027-10-07",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3818a8e94ef6756c170c3",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/031_Biyoteknoloji_Uygulamalari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-032",
@@ -4093,8 +3942,7 @@
       "duration": "4 saat",
       "target": "ksilem ve floemin taşıma yönlerini ayırt eder",
       "date": "2027-10-08",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d38119ba68e3a306578958",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/032_Bitki_Dokulari_Ve_Organlari/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-033",
@@ -4107,8 +3955,7 @@
       "duration": "5 saat",
       "target": "fotosentezin ışığa bağlı ve bağımsız evrelerini açıklar",
       "date": "2027-10-09",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d381dd8541ff6771b2cb24",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/033_Fotosentez/_KAYNAK_DURUMU.md"
+      "tests": []
     },
     {
       "id": "AYT-BIY-034",
@@ -4121,8 +3968,7 @@
       "duration": "3 saat",
       "target": "terleme-kohezyon teorisini açıklar",
       "date": "2027-10-10",
-      "notionUrl": "https://app.notion.com/p/432c0bac95d3817a878ddc29b1373e9a",
-      "sourceUrl": "https://github.com/alperulacaltayli/yks-challenge/blob/main/TYT_AYT_KAPSAMLI_SORU_ARSIVI/TYT_AYT_KAPSAMLI_SORU_ARSIVI/AYT/BIYOLOJI/034_Bitkilerde_Tasima_Ve_Su_Dengesi/_KAYNAK_DURUMU.md"
+      "tests": []
     }
   ]
 }
