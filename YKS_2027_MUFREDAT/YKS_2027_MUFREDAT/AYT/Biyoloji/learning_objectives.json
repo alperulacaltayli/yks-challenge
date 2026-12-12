@@ -1,0 +1,540 @@
+{
+  "AYT-BIY-001": {
+    "kavramlar": [
+      "nöron",
+      "aksiyon potansiyeli",
+      "miyelin",
+      "sinaps",
+      "nörotransmitter"
+    ],
+    "beceriler": [
+      "impuls oluşumunu ve iletimini açıklama"
+    ],
+    "formuller_kurallar": [
+      "polarizasyon-depolarizasyon"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir nöronda aksiyon potansiyelinin oluşumunu açıklar"
+    ]
+  },
+  "AYT-BIY-002": {
+    "kavramlar": [
+      "merkezi sinir sistemi",
+      "çevresel sinir sistemi",
+      "somatik",
+      "otonom"
+    ],
+    "beceriler": [
+      "sinir sistemini sınıflandırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "merkezi ve çevresel sinir sisteminin bölümlerini eşleştirir"
+    ]
+  },
+  "AYT-BIY-003": {
+    "kavramlar": [
+      "beyin bölümleri",
+      "omurilik",
+      "refleks yayı"
+    ],
+    "beceriler": [
+      "beyin bölgelerinin işlevlerini eşleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir refleksin izlediği yolu çizer"
+    ]
+  },
+  "AYT-BIY-004": {
+    "kavramlar": [
+      "hormon",
+      "hipofiz",
+      "hipotalamus",
+      "feedback"
+    ],
+    "beceriler": [
+      "hipofiz hormonlarını işlevleriyle eşleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "hipotalamus-hipofiz ekseninin çalışmasını açıklar"
+    ]
+  },
+  "AYT-BIY-005": {
+    "kavramlar": [
+      "tiroksin",
+      "kortizol",
+      "adrenalin",
+      "insülin",
+      "glukagon"
+    ],
+    "beceriler": [
+      "hormon eksikliği-fazlalığı sonuçlarını yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "kan şekeri düzenlenmesinde insülin ve glukagonun rolünü açıklar"
+    ]
+  },
+  "AYT-BIY-006": {
+    "kavramlar": [
+      "steroid hormon",
+      "peptit hormon",
+      "reseptör"
+    ],
+    "beceriler": [
+      "hormonların hücreye etki yolunu karşılaştırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "steroid ve peptit hormonların etki biçimini ayırt eder"
+    ]
+  },
+  "AYT-BIY-007": {
+    "kavramlar": [
+      "kornea",
+      "retina",
+      "çubuk-koni",
+      "miyopluk",
+      "hipermetropluk"
+    ],
+    "beceriler": [
+      "gözün yapısını ve görme olayını açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "görme kusurlarının nedenini ve düzeltmesini açıklar"
+    ]
+  },
+  "AYT-BIY-008": {
+    "kavramlar": [
+      "kulak zarı",
+      "salyangoz",
+      "yarım daire kanalları"
+    ],
+    "beceriler": [
+      "işitme ve denge organlarını ayırt etme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "sesin kulakta izlediği yolu açıklar"
+    ]
+  },
+  "AYT-BIY-009": {
+    "kavramlar": [
+      "reseptör",
+      "tat tomurcuğu",
+      "koku epiteli"
+    ],
+    "beceriler": [
+      "duyu reseptörlerini uyaran türüyle eşleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "deri ve kimyasal duyuların çalışmasını açıklar"
+    ]
+  },
+  "AYT-BIY-010": {
+    "kavramlar": [
+      "kemik dokusu",
+      "kıkırdak",
+      "eklem",
+      "iskelet"
+    ],
+    "beceriler": [
+      "kemik çeşitlerini ve eklemleri sınıflandırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "eklem çeşitlerini hareket yeteneğine göre sınıflandırır"
+    ]
+  },
+  "AYT-BIY-011": {
+    "kavramlar": [
+      "çizgili kas",
+      "düz kas",
+      "sarkomer",
+      "aktin-miyozin",
+      "asetilkolin"
+    ],
+    "beceriler": [
+      "kas kasılma mekanizmasını açıklama"
+    ],
+    "formuller_kurallar": [
+      "kayan iplikler modeli"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kayan iplikler modeliyle kasılmayı açıklar"
+    ]
+  },
+  "AYT-BIY-012": {
+    "kavramlar": [
+      "ağız",
+      "mide",
+      "ince bağırsak",
+      "karaciğer",
+      "pankreas"
+    ],
+    "beceriler": [
+      "sindirim organlarını sıralama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "besinlerin sindirim kanalında izlediği yolu açıklar"
+    ]
+  },
+  "AYT-BIY-013": {
+    "kavramlar": [
+      "amilaz",
+      "pepsin",
+      "lipaz",
+      "villüs",
+      "emilim"
+    ],
+    "beceriler": [
+      "enzim-besin eşleştirmesi yapma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "her besin grubunun hangi enzimlerle sindirildiğini açıklar"
+    ]
+  },
+  "AYT-BIY-014": {
+    "kavramlar": [
+      "kalp odacıkları",
+      "atardamar",
+      "toplardamar",
+      "kılcal damar",
+      "dolaşım"
+    ],
+    "beceriler": [
+      "kalbin çalışmasını ve kan dolaşımını açıklama"
+    ],
+    "formuller_kurallar": [
+      "sistol-diastol"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "küçük ve büyük kan dolaşımının yolunu çizer"
+    ]
+  },
+  "AYT-BIY-015": {
+    "kavramlar": [
+      "alyuvar",
+      "akyuvar",
+      "trombosit",
+      "plazma",
+      "Rh"
+    ],
+    "beceriler": [
+      "kan hücrelerinin işlevlerini eşleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "kan grubu uyuşmazlıklarını açıklar"
+    ]
+  },
+  "AYT-BIY-016": {
+    "kavramlar": [
+      "lenf",
+      "lenf düğümü",
+      "dalak",
+      "timus"
+    ],
+    "beceriler": [
+      "lenf sisteminin işlevlerini açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "lenf sisteminin dolaşım ve bağışıklıktaki rolünü açıklar"
+    ]
+  },
+  "AYT-BIY-017": {
+    "kavramlar": [
+      "doğal bağışıklık",
+      "kazanılmış bağışıklık",
+      "antikor",
+      "aşı",
+      "alerji"
+    ],
+    "beceriler": [
+      "bağışıklık türlerini ayırt etme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "birincil ve ikincil bağışık yanıtı karşılaştırır"
+    ]
+  },
+  "AYT-BIY-018": {
+    "kavramlar": [
+      "alveol",
+      "bronş",
+      "diyafram",
+      "gaz değişimi"
+    ],
+    "beceriler": [
+      "solunum organlarını sıralama",
+      "alveol yapısını açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "alveollerde gaz değişimini açıklar"
+    ]
+  },
+  "AYT-BIY-019": {
+    "kavramlar": [
+      "solunum merkezi",
+      "CO₂",
+      "pH",
+      "soluk alıp verme"
+    ],
+    "beceriler": [
+      "solunum hızını etkileyen etkenleri yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "kan CO₂ düzeyinin solunumu nasıl etkilediğini açıklar"
+    ]
+  },
+  "AYT-BIY-020": {
+    "kavramlar": [
+      "nefron",
+      "glomerulus",
+      "süzülme",
+      "geri emilim",
+      "salınım"
+    ],
+    "beceriler": [
+      "idrar oluşum basamaklarını açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "nefronda süzülme, geri emilim ve salınımı açıklar"
+    ]
+  },
+  "AYT-BIY-021": {
+    "kavramlar": [
+      "ADH",
+      "aldosteron",
+      "osmoregülasyon"
+    ],
+    "beceriler": [
+      "su-tuz dengesini hormonal olarak açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "ADH'nın idrar miktarına etkisini açıklar"
+    ]
+  },
+  "AYT-BIY-022": {
+    "kavramlar": [
+      "testis",
+      "yumurtalık",
+      "sperm",
+      "yumurta",
+      "menstrual döngü"
+    ],
+    "beceriler": [
+      "üreme organlarını ve işlevlerini açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "menstrual döngünün hormonal kontrolünü açıklar"
+    ]
+  },
+  "AYT-BIY-023": {
+    "kavramlar": [
+      "spermatogenez",
+      "oogenez",
+      "döllenme",
+      "zigot"
+    ],
+    "beceriler": [
+      "gamet oluşumunu karşılaştırma"
+    ],
+    "formuller_kurallar": [
+      "n → n (gamet)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "spermatogenez ve oogenezi karşılaştırır"
+    ]
+  },
+  "AYT-BIY-024": {
+    "kavramlar": [
+      "segmentasyon",
+      "gastrula",
+      "plasenta",
+      "extraembriyonik zar"
+    ],
+    "beceriler": [
+      "embriyonik evreleri sıralama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "zigottan organogeneze kadar evreleri sıralar"
+    ]
+  },
+  "AYT-BIY-025": {
+    "kavramlar": [
+      "büyüme eğrisi",
+      "taşıma kapasitesi",
+      "yaş piramidi"
+    ],
+    "beceriler": [
+      "popülasyon grafiği yorumlama"
+    ],
+    "formuller_kurallar": [
+      "dN/dt = rN(K-N)/K"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "üstel ve lojistik büyümeyi karşılaştırır"
+    ]
+  },
+  "AYT-BIY-026": {
+    "kavramlar": [
+      "komünite",
+      "süksesyon",
+      "klimaks",
+      "biyom"
+    ],
+    "beceriler": [
+      "süksesyon sürecini açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "birincil ve ikincil süksesyonu ayırt eder"
+    ]
+  },
+  "AYT-BIY-027": {
+    "kavramlar": [
+      "nükleotit",
+      "çift sarmal",
+      "mRNA",
+      "tRNA",
+      "rRNA"
+    ],
+    "beceriler": [
+      "DNA-RNA farklarını karşılaştırma"
+    ],
+    "formuller_kurallar": [
+      "A-T, G-C eşleşmesi"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "DNA ve RNA'nın yapısal farklarını açıklar"
+    ]
+  },
+  "AYT-BIY-028": {
+    "kavramlar": [
+      "replikasyon",
+      "transkripsiyon",
+      "DNA polimeraz",
+      "RNA polimeraz",
+      "kalıp zincir"
+    ],
+    "beceriler": [
+      "replikasyon ve transkripsiyonu açıklama"
+    ],
+    "formuller_kurallar": [
+      "5'→3' yönü"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "DNA replikasyonunun yarı korunumlu olduğunu açıklar"
+    ]
+  },
+  "AYT-BIY-029": {
+    "kavramlar": [
+      "kodon",
+      "antikodon",
+      "ribozom",
+      "genetik şifre"
+    ],
+    "beceriler": [
+      "mRNA'dan protein dizisi çıkarma"
+    ],
+    "formuller_kurallar": [
+      "1 kodon = 3 baz"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen mRNA dizisinden amino asit dizisini yazar"
+    ]
+  },
+  "AYT-BIY-030": {
+    "kavramlar": [
+      "rekombinant DNA",
+      "plazmit",
+      "restriksiyon enzimi",
+      "PCR"
+    ],
+    "beceriler": [
+      "gen klonlama basamaklarını sıralama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "PCR'ın hangi amaçla kullanıldığını açıklar"
+    ]
+  },
+  "AYT-BIY-031": {
+    "kavramlar": [
+      "GDO",
+      "gen tedavisi",
+      "klonlama",
+      "biyogüvenlik"
+    ],
+    "beceriler": [
+      "biyoteknoloji uygulamalarını değerlendirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "biyoteknolojik bir uygulamanın yarar ve risklerini tartışır"
+    ]
+  },
+  "AYT-BIY-032": {
+    "kavramlar": [
+      "meristem",
+      "ksilem",
+      "floem",
+      "yaprak",
+      "kök"
+    ],
+    "beceriler": [
+      "bitki dokularını işlevleriyle eşleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "ksilem ve floemin taşıma yönlerini ayırt eder"
+    ]
+  },
+  "AYT-BIY-033": {
+    "kavramlar": [
+      "klorofil",
+      "ışık tepkimesi",
+      "Calvin döngüsü",
+      "stoma"
+    ],
+    "beceriler": [
+      "fotosentez evrelerini açıklama",
+      "etkileyen faktörleri yorumlama"
+    ],
+    "formuller_kurallar": [
+      "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "fotosentezin ışığa bağlı ve bağımsız evrelerini açıklar"
+    ]
+  },
+  "AYT-BIY-034": {
+    "kavramlar": [
+      "terleme",
+      "kök basıncı",
+      "stoma kontrolü",
+      "transpirasyon"
+    ],
+    "beceriler": [
+      "su ve besin taşınmasını açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "terleme-kohezyon teorisini açıklar"
+    ]
+  }
+}

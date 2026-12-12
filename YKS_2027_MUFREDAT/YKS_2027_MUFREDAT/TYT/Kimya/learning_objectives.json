@@ -1,0 +1,414 @@
+{
+  "TYT-KIM-001": {
+    "kavramlar": [
+      "analitik kimya",
+      "organik kimya",
+      "biyokimya",
+      "polimer kimyası"
+    ],
+    "beceriler": [
+      "kimya alt dallarını ayırt etme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir çalışma alanının hangi kimya dalına girdiğini söyler"
+    ]
+  },
+  "TYT-KIM-002": {
+    "kavramlar": [
+      "laboratuvar güvenlik sembolleri",
+      "cam malzeme",
+      "temel işlemler"
+    ],
+    "beceriler": [
+      "güvenlik kurallarını uygulama",
+      "cam malzemeyi amacına göre seçme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "laboratuvar sembollerini tanır ve güvenli çalışma kurallarını açıklar"
+    ]
+  },
+  "TYT-KIM-003": {
+    "kavramlar": [
+      "hipotez",
+      "gözlem",
+      "ölçüm",
+      "anlamlı sayılar"
+    ],
+    "beceriler": [
+      "bilimsel süreci açıklama",
+      "ölçüm belirsizliğini yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir deney taslağını bilimsel yöntem basamaklarıyla açıklar"
+    ]
+  },
+  "TYT-KIM-004": {
+    "kavramlar": [
+      "Dalton",
+      "Thomson",
+      "Rutherford",
+      "Bohr",
+      "modern atom modeli"
+    ],
+    "beceriler": [
+      "atom modellerinin katkılarını karşılaştırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "atom modellerinin tarihsel gelişimini ve sınırlılıklarını açıklar"
+    ]
+  },
+  "TYT-KIM-005": {
+    "kavramlar": [
+      "proton",
+      "nötron",
+      "elektron",
+      "atom numarası",
+      "kütle numarası",
+      "izotop"
+    ],
+    "beceriler": [
+      "atom ve iyon tanecik sayılarını belirleme"
+    ],
+    "formuller_kurallar": [
+      "kütle numarası = proton + nötron"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir atom veya iyonun proton, nötron, elektron sayısını bulur"
+    ]
+  },
+  "TYT-KIM-006": {
+    "kavramlar": [
+      "grup",
+      "periyot",
+      "metal-ametal-soygaz",
+      "blok"
+    ],
+    "beceriler": [
+      "elementin periyodik tablodaki yerini belirleme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "elektron diziliminden elementin grup ve periyodunu bulur"
+    ]
+  },
+  "TYT-KIM-007": {
+    "kavramlar": [
+      "atom yarıçapı",
+      "iyonlaşma enerjisi",
+      "elektronegatiflik",
+      "metalik özellik"
+    ],
+    "beceriler": [
+      "periyodik özelliklerin değişimini yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "atom yarıçapı ve iyonlaşma enerjisinin değişimini gerekçelendirir"
+    ]
+  },
+  "TYT-KIM-008": {
+    "kavramlar": [
+      "iyon",
+      "katyon",
+      "anyon",
+      "iyonik bağ",
+      "Lewis yapısı"
+    ],
+    "beceriler": [
+      "iyonik bileşik formülü yazma",
+      "Lewis yapısı çizme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "iyonik bileşiğin formülünü ve oluşumunu açıklar"
+    ]
+  },
+  "TYT-KIM-009": {
+    "kavramlar": [
+      "kovalent bağ",
+      "polarite",
+      "tek-çift-üçlü bağ",
+      "rezonans"
+    ],
+    "beceriler": [
+      "kovalent bağlı molekülün Lewis yapısını çizme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "molekülün Lewis yapısını çizer ve bağ türünü belirler"
+    ]
+  },
+  "TYT-KIM-010": {
+    "kavramlar": [
+      "metalik bağ",
+      "serbest elektron",
+      "iletkenlik"
+    ],
+    "beceriler": [
+      "metallerin özelliklerini bağ yapısıyla açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "metallerin iletkenlik ve işlenebilirliğini metalik bağla açıklar"
+    ]
+  },
+  "TYT-KIM-011": {
+    "kavramlar": [
+      "hidrojen bağı",
+      "dipol-dipol",
+      "London kuvvetleri",
+      "kaynama noktası"
+    ],
+    "beceriler": [
+      "moleküller arası etkileşim türünü belirleme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "kaynama noktası farklarını etkileşim türleriyle açıklar"
+    ]
+  },
+  "TYT-KIM-012": {
+    "kavramlar": [
+      "tanecik hareketi",
+      "sıkıştırılabilirlik",
+      "amorf-kristal"
+    ],
+    "beceriler": [
+      "halleri tanecik düzeyinde karşılaştırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "maddenin hallerini tanecik hareketiyle karşılaştırır"
+    ]
+  },
+  "TYT-KIM-013": {
+    "kavramlar": [
+      "erime",
+      "buharlaşma",
+      "süblimleşme",
+      "gizli ısı"
+    ],
+    "beceriler": [
+      "ısınma-soğuma eğrisi yorumlama"
+    ],
+    "formuller_kurallar": [
+      "Q = m·L"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "hal değişimi grafiğini yorumlar"
+    ]
+  },
+  "TYT-KIM-014": {
+    "kavramlar": [
+      "basınç",
+      "hacim",
+      "sıcaklık",
+      "mol"
+    ],
+    "beceriler": [
+      "gaz yasalarını uygulama"
+    ],
+    "formuller_kurallar": [
+      "P₁V₁/T₁ = P₂V₂/T₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "ideal gazın basınç-hacim-sıcaklık ilişkisini kullanır"
+    ]
+  },
+  "TYT-KIM-015": {
+    "kavramlar": [
+      "kütlenin korunumu",
+      "sabit oranlar",
+      "katlı oranlar",
+      "Avogadro hipotezi"
+    ],
+    "beceriler": [
+      "temel kanunları problemlerde kullanma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "tepkimelerde kütle korunumunu gösterir"
+    ]
+  },
+  "TYT-KIM-016": {
+    "kavramlar": [
+      "mol",
+      "Avogadro sayısı",
+      "molar kütle",
+      "mol hacmi"
+    ],
+    "beceriler": [
+      "mol-kütle-tanecik dönüşümü yapma"
+    ],
+    "formuller_kurallar": [
+      "n = m/M",
+      "N = n·N_A",
+      "n = V/22,4 (NK)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "madde miktarını mol cinsinden hesaplar"
+    ]
+  },
+  "TYT-KIM-017": {
+    "kavramlar": [
+      "tepkime denklemi",
+      "katsayı",
+      "denkleştirme"
+    ],
+    "beceriler": [
+      "denklem denkleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "verilen bir tepkimeyi kütle korunumuna göre denkleştirir"
+    ]
+  },
+  "TYT-KIM-018": {
+    "kavramlar": [
+      "stokiyometri",
+      "mol oranı",
+      "teorik verim"
+    ],
+    "beceriler": [
+      "denklemden mol oranı kurma"
+    ],
+    "formuller_kurallar": [
+      "n₁/katsayı₁ = n₂/katsayı₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "tepkimede harcanan ve oluşan madde miktarını hesaplar"
+    ]
+  },
+  "TYT-KIM-019": {
+    "kavramlar": [
+      "sınırlayıcı bileşen",
+      "artık madde",
+      "yüzde verim"
+    ],
+    "beceriler": [
+      "sınırlayıcı bileşeni belirleme"
+    ],
+    "formuller_kurallar": [
+      "%verim = (gerçek/teorik)×100"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sınırlayıcı bileşeni belirleyip ürün miktarını hesaplar"
+    ]
+  },
+  "TYT-KIM-020": {
+    "kavramlar": [
+      "çözelti",
+      "süspansiyon",
+      "emülsiyon",
+      "kolloit"
+    ],
+    "beceriler": [
+      "karışım türünü sınıflandırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "verilen karışımı türüne göre sınıflandırır"
+    ]
+  },
+  "TYT-KIM-021": {
+    "kavramlar": [
+      "çözünürlük",
+      "kütlece yüzde",
+      "molarite",
+      "seyreltme"
+    ],
+    "beceriler": [
+      "derişim hesaplama",
+      "çözünürlüğü etkileyen faktörleri açıklama"
+    ],
+    "formuller_kurallar": [
+      "%m/m = (m_çözünen/m_çözelti)×100",
+      "M = n/V"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çözeltinin kütlece yüzde ve molar derişimini hesaplar"
+    ]
+  },
+  "TYT-KIM-022": {
+    "kavramlar": [
+      "damıtma",
+      "ekstraksiyon",
+      "kromatografi",
+      "süzme"
+    ],
+    "beceriler": [
+      "karışım için uygun ayırma yöntemini seçme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "karışımın bileşenlerine göre ayırma yöntemi seçer"
+    ]
+  },
+  "TYT-KIM-023": {
+    "kavramlar": [
+      "Arrhenius",
+      "Brønsted-Lowry",
+      "Lewis",
+      "kuvvetli-zayıf asit"
+    ],
+    "beceriler": [
+      "asit-bazları tanımlara göre sınıflandırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir maddenin asit mi baz mı olduğunu tanıma göre belirler"
+    ]
+  },
+  "TYT-KIM-024": {
+    "kavramlar": [
+      "pH",
+      "pOH",
+      "indikatör",
+      "nötrleşme"
+    ],
+    "beceriler": [
+      "pH hesaplama",
+      "indikatör rengini yorumlama"
+    ],
+    "formuller_kurallar": [
+      "pH = -log[H⁺]",
+      "pH + pOH = 14"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kuvvetli asit/baz çözeltisinin pH'ını hesaplar"
+    ]
+  },
+  "TYT-KIM-025": {
+    "kavramlar": [
+      "tuz",
+      "nötrleşme",
+      "asidik-bazik tuz"
+    ],
+    "beceriler": [
+      "nötrleşme denklemi yazma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "asit ile bazın nötrleşme denklemini yazar"
+    ]
+  },
+  "TYT-KIM-026": {
+    "kavramlar": [
+      "temizlik ürünleri",
+      "polimer",
+      "gıda katkısı",
+      "geri dönüşüm"
+    ],
+    "beceriler": [
+      "günlük ürünlerin kimyasal içeriğini yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "temizlik ürünlerinin kullanımında kimyasal riskleri açıklar"
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "AYT-BIY-001": {
+    "onceki_konular": [
+      "TYT-BIY-027"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-002"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Elektrik akımı ve Ohm yasası"
+    ],
+    "neden_bu_sirada": "Bu konu, Hayvanlar ve virüsler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Elektrik akımı ve Ohm yasası."
+  },
+  "AYT-BIY-002": {
+    "onceki_konular": [
+      "AYT-BIY-001"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Nöron yapısı ve impuls iletimi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-003": {
+    "onceki_konular": [
+      "AYT-BIY-002"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sinir sisteminin bölümleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-004": {
+    "onceki_konular": [
+      "AYT-BIY-003"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Beyin, omurilik ve refleks konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-005": {
+    "onceki_konular": [
+      "AYT-BIY-004"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Hormon kavramı ve hipofiz konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-006": {
+    "onceki_konular": [
+      "AYT-BIY-005"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-007"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Tiroid, adrenal ve pankreas konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-007": {
+    "onceki_konular": [
+      "AYT-BIY-006"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-008"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Işığın yayılması, gölge ve düzlem ayna"
+    ],
+    "neden_bu_sirada": "Bu konu, Hormonların etki mekanizmaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Işığın yayılması, gölge ve düzlem ayna."
+  },
+  "AYT-BIY-008": {
+    "onceki_konular": [
+      "AYT-BIY-007"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-009"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Dalga hareketi ve temel kavramlar"
+    ],
+    "neden_bu_sirada": "Bu konu, Göz ve görme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Dalga hareketi ve temel kavramlar."
+  },
+  "AYT-BIY-009": {
+    "onceki_konular": [
+      "AYT-BIY-008"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kulak, işitme ve denge konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-010": {
+    "onceki_konular": [
+      "AYT-BIY-009"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Deri, dil ve burun konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-011": {
+    "onceki_konular": [
+      "AYT-BIY-010"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kemik, kıkırdak ve iskelet konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-012": {
+    "onceki_konular": [
+      "AYT-BIY-011"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-013"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kaslar ve kasılma konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-013": {
+    "onceki_konular": [
+      "AYT-BIY-012"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sindirim kanalı ve organları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-014": {
+    "onceki_konular": [
+      "AYT-BIY-013"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-015"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sindirim enzimleri, emilim ve sağlık konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-015": {
+    "onceki_konular": [
+      "AYT-BIY-014"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-016"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kalp ve damarlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-016": {
+    "onceki_konular": [
+      "AYT-BIY-015"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-017"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kan, kan hücreleri ve grupları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-017": {
+    "onceki_konular": [
+      "AYT-BIY-016"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Lenf sistemi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-018": {
+    "onceki_konular": [
+      "AYT-BIY-017"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Bağışıklık ve aşı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-019": {
+    "onceki_konular": [
+      "AYT-BIY-018"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Solunum organları ve gaz değişimi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-020": {
+    "onceki_konular": [
+      "AYT-BIY-019"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Solunumun düzenlenmesi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-021": {
+    "onceki_konular": [
+      "AYT-BIY-020"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-022"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (AYT): Asit-baz dengesi (Ka, Kb)"
+    ],
+    "neden_bu_sirada": "Bu konu, Böbrek ve idrar oluşumu konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (AYT): Asit-baz dengesi (Ka, Kb)."
+  },
+  "AYT-BIY-022": {
+    "onceki_konular": [
+      "AYT-BIY-021"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Boşaltımın düzenlenmesi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-023": {
+    "onceki_konular": [
+      "AYT-BIY-022"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Üreme sistemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-024": {
+    "onceki_konular": [
+      "AYT-BIY-023"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-025"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Gametogenez ve döllenme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-025": {
+    "onceki_konular": [
+      "AYT-BIY-024"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-026"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Veri grafikleri ve yorumlama"
+    ],
+    "neden_bu_sirada": "Bu konu, Embriyonik gelişme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Veri grafikleri ve yorumlama."
+  },
+  "AYT-BIY-026": {
+    "onceki_konular": [
+      "AYT-BIY-025"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-027"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Popülasyon dinamiği konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-027": {
+    "onceki_konular": [
+      "AYT-BIY-026"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-028"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (AYT): Karbonun özellikleri ve hibritleşme"
+    ],
+    "neden_bu_sirada": "Bu konu, Komünite ve süksesyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (AYT): Karbonun özellikleri ve hibritleşme."
+  },
+  "AYT-BIY-028": {
+    "onceki_konular": [
+      "AYT-BIY-027"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-029"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, DNA ve RNA yapısı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-029": {
+    "onceki_konular": [
+      "AYT-BIY-028"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-030"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Replikasyon ve transkripsiyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-030": {
+    "onceki_konular": [
+      "AYT-BIY-029"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-031"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Translasyon ve genetik şifre konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-031": {
+    "onceki_konular": [
+      "AYT-BIY-030"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-032"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Gen klonlama ve PCR konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-032": {
+    "onceki_konular": [
+      "AYT-BIY-031"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-033"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Biyoteknoloji uygulamaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-BIY-033": {
+    "onceki_konular": [
+      "AYT-BIY-032"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-034"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Kütlenin korunumu ve sabit oranlar",
+      "Kimya (AYT): Karbonil bileşikleri",
+      "Kimya (AYT): Tepkime entalpisi"
+    ],
+    "neden_bu_sirada": "Bu konu, Bitki dokuları ve organları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Kütlenin korunumu ve sabit oranlar; Kimya (AYT): Karbonil bileşikleri; Kimya (AYT): Tepkime entalpisi."
+  },
+  "AYT-BIY-034": {
+    "onceki_konular": [
+      "AYT-BIY-033"
+    ],
+    "sonraki_konular": [],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fotosentez konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

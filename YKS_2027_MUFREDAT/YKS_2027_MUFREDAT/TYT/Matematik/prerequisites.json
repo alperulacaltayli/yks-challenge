@@ -1,0 +1,496 @@
+{
+  "TYT-MAT-001": {
+    "onceki_konular": [],
+    "sonraki_konular": [
+      "TYT-MAT-002",
+      "TYT-MAT-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu dersin giriş konusudur; kendisinden önce gelen zorunlu bir ön koşul bulunmaz."
+  },
+  "TYT-MAT-002": {
+    "onceki_konular": [
+      "TYT-MAT-001"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-003",
+      "TYT-MAT-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sayı kümeleri ve temel kavramlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-003": {
+    "onceki_konular": [
+      "TYT-MAT-002"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sayı basamakları ve çözümleme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-004": {
+    "onceki_konular": [
+      "TYT-MAT-001",
+      "TYT-MAT-002",
+      "TYT-MAT-003"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sayı kümeleri ve temel kavramlar, Sayı basamakları ve çözümleme, Bölme ve bölünebilme kuralları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-005": {
+    "onceki_konular": [
+      "TYT-MAT-004"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-006",
+      "TYT-MAT-021",
+      "TYT-MAT-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, EBOB ve EKOK konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-006": {
+    "onceki_konular": [
+      "TYT-MAT-005"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-007"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Elektrik akımı ve Ohm yasası",
+      "Kimya (TYT): Atomun yapısı ve tanecikler"
+    ],
+    "neden_bu_sirada": "Bu konu, Rasyonel sayılar ve ondalık gösterim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Elektrik akımı ve Ohm yasası; Kimya (TYT): Atomun yapısı ve tanecikler."
+  },
+  "TYT-MAT-007": {
+    "onceki_konular": [
+      "TYT-MAT-006"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-008"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Kuvvet ve bileşke kuvvet"
+    ],
+    "neden_bu_sirada": "Bu konu, Üslü sayılar ve özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Kuvvet ve bileşke kuvvet."
+  },
+  "TYT-MAT-008": {
+    "onceki_konular": [
+      "TYT-MAT-007"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Köklü sayılar ve özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-009": {
+    "onceki_konular": [
+      "TYT-MAT-008"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Üslü-köklü denklemler ve sıralama konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-010": {
+    "onceki_konular": [
+      "TYT-MAT-009"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Bilimsel gösterim ve çok büyük/küçük sayılar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-011": {
+    "onceki_konular": [
+      "TYT-MAT-010"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Özdeşlikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-012": {
+    "onceki_konular": [
+      "TYT-MAT-011"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-013",
+      "TYT-MAT-020",
+      "TYT-MAT-022",
+      "TYT-MAT-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çarpanlara ayırma yöntemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-013": {
+    "onceki_konular": [
+      "TYT-MAT-012"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-014",
+      "TYT-MAT-036"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Sabit hızlı hareket"
+    ],
+    "neden_bu_sirada": "Bu konu, Sadeleştirme ve oran konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Sabit hızlı hareket."
+  },
+  "TYT-MAT-014": {
+    "onceki_konular": [
+      "TYT-MAT-013"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-015"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Newton'un hareket yasaları"
+    ],
+    "neden_bu_sirada": "Bu konu, Bir bilinmeyenli denklemler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Newton'un hareket yasaları."
+  },
+  "TYT-MAT-015": {
+    "onceki_konular": [
+      "TYT-MAT-014"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-016"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İki bilinmeyenli denklem sistemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-016": {
+    "onceki_konular": [
+      "TYT-MAT-015"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-017",
+      "TYT-MAT-019",
+      "TYT-MAT-020",
+      "TYT-MAT-021",
+      "TYT-MAT-023",
+      "TYT-MAT-024",
+      "TYT-MAT-025"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Mutlak değer konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-017": {
+    "onceki_konular": [
+      "TYT-MAT-016"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Birinci dereceden eşitsizlikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-018": {
+    "onceki_konular": [
+      "TYT-MAT-017"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-019"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Kütle, hacim ve özkütle",
+      "Kimya (TYT): Mol kavramı"
+    ],
+    "neden_bu_sirada": "Bu konu, Aralık gösterimi ve sıralama konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Kütle, hacim ve özkütle; Kimya (TYT): Mol kavramı."
+  },
+  "TYT-MAT-019": {
+    "onceki_konular": [
+      "TYT-MAT-016",
+      "TYT-MAT-018"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-020"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Gazlar ve gaz yasaları (temel)"
+    ],
+    "neden_bu_sirada": "Bu konu, Birinci dereceden eşitsizlikler, Oran ve orantı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Gazlar ve gaz yasaları (temel)."
+  },
+  "TYT-MAT-020": {
+    "onceki_konular": [
+      "TYT-MAT-012",
+      "TYT-MAT-016",
+      "TYT-MAT-019"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sadeleştirme ve oran, Birinci dereceden eşitsizlikler, Doğru ve ters orantı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-021": {
+    "onceki_konular": [
+      "TYT-MAT-005",
+      "TYT-MAT-016",
+      "TYT-MAT-020"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Rasyonel sayılar ve ondalık gösterim, Birinci dereceden eşitsizlikler, Sayı problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-022": {
+    "onceki_konular": [
+      "TYT-MAT-012",
+      "TYT-MAT-021"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sadeleştirme ve oran, Kesir problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-023": {
+    "onceki_konular": [
+      "TYT-MAT-005",
+      "TYT-MAT-016",
+      "TYT-MAT-022"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Rasyonel sayılar ve ondalık gösterim, Birinci dereceden eşitsizlikler, Yaş problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-024": {
+    "onceki_konular": [
+      "TYT-MAT-012",
+      "TYT-MAT-016",
+      "TYT-MAT-023"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-025"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sadeleştirme ve oran, Birinci dereceden eşitsizlikler, İşçi ve havuz problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-025": {
+    "onceki_konular": [
+      "TYT-MAT-016",
+      "TYT-MAT-024"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-026"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Birinci dereceden eşitsizlikler, Hareket problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-026": {
+    "onceki_konular": [
+      "TYT-MAT-025"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-027"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Yüzde, kâr-zarar problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-027": {
+    "onceki_konular": [
+      "TYT-MAT-026"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-028"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Grafik ve tablo problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-028": {
+    "onceki_konular": [
+      "TYT-MAT-027"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-029"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Rutin olmayan problemler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-029": {
+    "onceki_konular": [
+      "TYT-MAT-028"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-030"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kümelerde temel kavramlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-030": {
+    "onceki_konular": [
+      "TYT-MAT-029"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-031"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kümelerde işlemler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-031": {
+    "onceki_konular": [
+      "TYT-MAT-030"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-032",
+      "TYT-MAT-036"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kümelerle problemler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-032": {
+    "onceki_konular": [
+      "TYT-MAT-031"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-033",
+      "TYT-MAT-035"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fonksiyon kavramı ve gösterim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-033": {
+    "onceki_konular": [
+      "TYT-MAT-032"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-034"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fonksiyon çeşitleri ve grafikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-034": {
+    "onceki_konular": [
+      "TYT-MAT-033"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-035"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Bileşke ve ters fonksiyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-035": {
+    "onceki_konular": [
+      "TYT-MAT-032",
+      "TYT-MAT-034"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-036"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fonksiyon çeşitleri ve grafikleri, Polinom tanımı ve işlemler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-036": {
+    "onceki_konular": [
+      "TYT-MAT-013",
+      "TYT-MAT-031",
+      "TYT-MAT-035"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-037"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): İki boyutta hareket ve atışlar"
+    ],
+    "neden_bu_sirada": "Bu konu, Bir bilinmeyenli denklemler, Fonksiyon kavramı ve gösterim, Polinomlarda bölme ve kalan konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): İki boyutta hareket ve atışlar."
+  },
+  "TYT-MAT-037": {
+    "onceki_konular": [
+      "TYT-MAT-036"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-038"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İkinci dereceden denklemler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-038": {
+    "onceki_konular": [
+      "TYT-MAT-037"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-039"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Diskriminant ve kökler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-039": {
+    "onceki_konular": [
+      "TYT-MAT-038"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-040"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (TYT): Çaprazlamalar"
+    ],
+    "neden_bu_sirada": "Bu konu, Parabolün temel özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (TYT): Çaprazlamalar."
+  },
+  "TYT-MAT-040": {
+    "onceki_konular": [
+      "TYT-MAT-039"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-041"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Saymanın temel ilkeleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-041": {
+    "onceki_konular": [
+      "TYT-MAT-040"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-042"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Permütasyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-MAT-042": {
+    "onceki_konular": [
+      "TYT-MAT-041"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-043"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (TYT): Soy ağacı ve kalıtsal hastalıklar"
+    ],
+    "neden_bu_sirada": "Bu konu, Kombinasyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (TYT): Soy ağacı ve kalıtsal hastalıklar."
+  },
+  "TYT-MAT-043": {
+    "onceki_konular": [
+      "TYT-MAT-042"
+    ],
+    "sonraki_konular": [
+      "TYT-MAT-044"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (TYT): Popülasyon dinamiği ve çevre sorunları"
+    ],
+    "neden_bu_sirada": "Bu konu, Olasılık temel kavramları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (TYT): Popülasyon dinamiği ve çevre sorunları."
+  },
+  "TYT-MAT-044": {
+    "onceki_konular": [
+      "TYT-MAT-043"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-001"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Popülasyon dinamiği"
+    ],
+    "neden_bu_sirada": "Bu konu, Merkezi eğilim ölçüleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Popülasyon dinamiği."
+  }
+}

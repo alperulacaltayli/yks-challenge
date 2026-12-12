@@ -1,0 +1,290 @@
+{
+  "TYT-FIZ-001": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık TYT Fizik kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Fiziksel büyüklükler ve birimler."
+  },
+  "TYT-FIZ-002": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Fizik biliminin alanları ve yöntemi, Maddenin ortak ve ayırt edici özellikleri."
+  },
+  "TYT-FIZ-003": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Fiziksel büyüklükler ve birimler, Kütle, hacim ve özkütle."
+  },
+  "TYT-FIZ-004": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Maddenin ortak ve ayırt edici özellikleri, Dayanıklılık, yüzey gerilimi ve kılcallık."
+  },
+  "TYT-FIZ-005": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık TYT Fizik kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kütle, hacim ve özkütle, Basınç kavramı."
+  },
+  "TYT-FIZ-006": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Dayanıklılık, yüzey gerilimi ve kılcallık, Sıvı basıncı ve Pascal ilkesi."
+  },
+  "TYT-FIZ-007": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Basınç kavramı, Kaldırma kuvveti (Arşimet)."
+  },
+  "TYT-FIZ-008": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Sıvı basıncı ve Pascal ilkesi, Isı ve sıcaklık ayrımı."
+  },
+  "TYT-FIZ-009": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kaldırma kuvveti (Arşimet), Isı alışverişi ve öz ısı."
+  },
+  "TYT-FIZ-010": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Isı ve sıcaklık ayrımı, Hal değişimi ve gizli ısı."
+  },
+  "TYT-FIZ-011": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Isı alışverişi ve öz ısı, Isı iletimi ve genleşme."
+  },
+  "TYT-FIZ-012": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık TYT Fizik kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Hal değişimi ve gizli ısı, Konum, yol ve yer değiştirme."
+  },
+  "TYT-FIZ-013": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Isı iletimi ve genleşme, Sabit hızlı hareket."
+  },
+  "TYT-FIZ-014": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Konum, yol ve yer değiştirme, İvmeli hareket ve grafikler."
+  },
+  "TYT-FIZ-015": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Sabit hızlı hareket, Kuvvet ve bileşke kuvvet."
+  },
+  "TYT-FIZ-016": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: İvmeli hareket ve grafikler, Newton'un hareket yasaları."
+  },
+  "TYT-FIZ-017": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kuvvet ve bileşke kuvvet, Sürtünme kuvveti."
+  },
+  "TYT-FIZ-018": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Newton'un hareket yasaları, İş ve güç."
+  },
+  "TYT-FIZ-019": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Sürtünme kuvveti, Kinetik ve potansiyel enerji."
+  },
+  "TYT-FIZ-020": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: İş ve güç, Enerji korunumu ve verim."
+  },
+  "TYT-FIZ-021": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kinetik ve potansiyel enerji, İtme ve momentum."
+  },
+  "TYT-FIZ-022": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Enerji korunumu ve verim, Çarpışmalar ve momentum korunumu."
+  },
+  "TYT-FIZ-023": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: İtme ve momentum, Elektriklenme ve Coulomb yasası."
+  },
+  "TYT-FIZ-024": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Çarpışmalar ve momentum korunumu, Elektrik alan ve potansiyel."
+  },
+  "TYT-FIZ-025": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Elektriklenme ve Coulomb yasası, Elektrik akımı ve Ohm yasası."
+  },
+  "TYT-FIZ-026": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Elektrik alan ve potansiyel, Mıknatıslar ve manyetik alan."
+  },
+  "TYT-FIZ-027": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Elektrik akımı ve Ohm yasası, Dalga hareketi ve temel kavramlar."
+  },
+  "TYT-FIZ-028": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Mıknatıslar ve manyetik alan, Ses dalgaları."
+  },
+  "TYT-FIZ-029": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Dalga hareketi ve temel kavramlar, Su dalgaları, yansıma ve kırılma."
+  },
+  "TYT-FIZ-030": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Ses dalgaları, Işığın yayılması, gölge ve düzlem ayna."
+  },
+  "TYT-FIZ-031": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Su dalgaları, yansıma ve kırılma, Kırılma, mercekler ve renk."
+  },
+  "TYT-FIZ-032": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Fizik kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Işığın yayılması, gölge ve düzlem ayna, Vektörlerde toplama ve bileşenler."
+  }
+}

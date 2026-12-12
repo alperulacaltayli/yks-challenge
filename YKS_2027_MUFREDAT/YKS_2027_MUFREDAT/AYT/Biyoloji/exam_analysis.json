@@ -1,0 +1,308 @@
+{
+  "AYT-BIY-001": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Hayvanlar ve virüsler, Sinir sisteminin bölümleri."
+  },
+  "AYT-BIY-002": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Nöron yapısı ve impuls iletimi, Beyin, omurilik ve refleks."
+  },
+  "AYT-BIY-003": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Sinir sisteminin bölümleri, Hormon kavramı ve hipofiz."
+  },
+  "AYT-BIY-004": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Beyin, omurilik ve refleks, Tiroid, adrenal ve pankreas."
+  },
+  "AYT-BIY-005": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Hormon kavramı ve hipofiz, Hormonların etki mekanizmaları."
+  },
+  "AYT-BIY-006": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık AYT Biyoloji kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Tiroid, adrenal ve pankreas, Göz ve görme."
+  },
+  "AYT-BIY-007": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Hormonların etki mekanizmaları, Kulak, işitme ve denge."
+  },
+  "AYT-BIY-008": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Göz ve görme, Deri, dil ve burun."
+  },
+  "AYT-BIY-009": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık AYT Biyoloji kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kulak, işitme ve denge, Kemik, kıkırdak ve iskelet."
+  },
+  "AYT-BIY-010": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Deri, dil ve burun, Kaslar ve kasılma."
+  },
+  "AYT-BIY-011": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kemik, kıkırdak ve iskelet, Sindirim kanalı ve organları."
+  },
+  "AYT-BIY-012": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kaslar ve kasılma, Sindirim enzimleri, emilim ve sağlık."
+  },
+  "AYT-BIY-013": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Sindirim kanalı ve organları, Kalp ve damarlar."
+  },
+  "AYT-BIY-014": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Sindirim enzimleri, emilim ve sağlık, Kan, kan hücreleri ve grupları."
+  },
+  "AYT-BIY-015": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kalp ve damarlar, Lenf sistemi."
+  },
+  "AYT-BIY-016": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kan, kan hücreleri ve grupları, Bağışıklık ve aşı."
+  },
+  "AYT-BIY-017": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Lenf sistemi, Solunum organları ve gaz değişimi."
+  },
+  "AYT-BIY-018": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Bağışıklık ve aşı, Solunumun düzenlenmesi."
+  },
+  "AYT-BIY-019": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Solunum organları ve gaz değişimi, Böbrek ve idrar oluşumu."
+  },
+  "AYT-BIY-020": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Solunumun düzenlenmesi, Boşaltımın düzenlenmesi."
+  },
+  "AYT-BIY-021": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Böbrek ve idrar oluşumu, Üreme sistemleri."
+  },
+  "AYT-BIY-022": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Boşaltımın düzenlenmesi, Gametogenez ve döllenme."
+  },
+  "AYT-BIY-023": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Üreme sistemleri, Embriyonik gelişme."
+  },
+  "AYT-BIY-024": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Gametogenez ve döllenme, Popülasyon dinamiği."
+  },
+  "AYT-BIY-025": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Embriyonik gelişme, Komünite ve süksesyon."
+  },
+  "AYT-BIY-026": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık AYT Biyoloji kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Popülasyon dinamiği, DNA ve RNA yapısı."
+  },
+  "AYT-BIY-027": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Komünite ve süksesyon, Replikasyon ve transkripsiyon."
+  },
+  "AYT-BIY-028": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: DNA ve RNA yapısı, Translasyon ve genetik şifre."
+  },
+  "AYT-BIY-029": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Replikasyon ve transkripsiyon, Gen klonlama ve PCR."
+  },
+  "AYT-BIY-030": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Translasyon ve genetik şifre, Biyoteknoloji uygulamaları."
+  },
+  "AYT-BIY-031": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık AYT Biyoloji kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Gen klonlama ve PCR, Bitki dokuları ve organları."
+  },
+  "AYT-BIY-032": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Biyoteknoloji uygulamaları, Fotosentez."
+  },
+  "AYT-BIY-033": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Bitki dokuları ve organları, Bitkilerde taşıma ve su dengesi."
+  },
+  "AYT-BIY-034": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin AYT Biyoloji kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Fotosentez."
+  }
+}

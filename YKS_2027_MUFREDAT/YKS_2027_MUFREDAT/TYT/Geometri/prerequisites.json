@@ -1,0 +1,234 @@
+{
+  "TYT-GEO-001": {
+    "onceki_konular": [],
+    "sonraki_konular": [
+      "TYT-GEO-002"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu dersin giriş konusudur; kendisinden önce gelen zorunlu bir ön koşul bulunmaz."
+  },
+  "TYT-GEO-002": {
+    "onceki_konular": [
+      "TYT-GEO-001"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-003"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Işığın yayılması, gölge ve düzlem ayna"
+    ],
+    "neden_bu_sirada": "Bu konu, Nokta, doğru ve düzlem konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Işığın yayılması, gölge ve düzlem ayna."
+  },
+  "TYT-GEO-003": {
+    "onceki_konular": [
+      "TYT-GEO-002"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Açılar ve açı özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-004": {
+    "onceki_konular": [
+      "TYT-GEO-003"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Paralel doğrular ve açılar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-005": {
+    "onceki_konular": [
+      "TYT-GEO-004"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Üçgende açılar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-006": {
+    "onceki_konular": [
+      "TYT-GEO-005"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-007"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kenar-açı ilişkileri ve eşitsizlik konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-007": {
+    "onceki_konular": [
+      "TYT-GEO-006"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-008"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Kuvvet ve bileşke kuvvet"
+    ],
+    "neden_bu_sirada": "Bu konu, Üçgende alan konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Kuvvet ve bileşke kuvvet."
+  },
+  "TYT-GEO-008": {
+    "onceki_konular": [
+      "TYT-GEO-007"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Üçgende benzerlik konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-009": {
+    "onceki_konular": [
+      "TYT-GEO-008"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Üçgende eşlik ve temel çizimler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-010": {
+    "onceki_konular": [
+      "TYT-GEO-009"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çokgenler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-011": {
+    "onceki_konular": [
+      "TYT-GEO-010"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Dörtgenler ve özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-012": {
+    "onceki_konular": [
+      "TYT-GEO-011"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-013"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): Dairesel hareket"
+    ],
+    "neden_bu_sirada": "Bu konu, Paralelkenar, eşkenar dörtgen ve yamuk konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): Dairesel hareket."
+  },
+  "TYT-GEO-013": {
+    "onceki_konular": [
+      "TYT-GEO-012"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çemberde açılar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-014": {
+    "onceki_konular": [
+      "TYT-GEO-013"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-015"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Basınç kavramı"
+    ],
+    "neden_bu_sirada": "Bu konu, Çemberde uzunluk ve teğet konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Basınç kavramı."
+  },
+  "TYT-GEO-015": {
+    "onceki_konular": [
+      "TYT-GEO-014"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-016"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Kütle, hacim ve özkütle"
+    ],
+    "neden_bu_sirada": "Bu konu, Dairede alan konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Kütle, hacim ve özkütle."
+  },
+  "TYT-GEO-016": {
+    "onceki_konular": [
+      "TYT-GEO-015"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-017"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Prizmalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-017": {
+    "onceki_konular": [
+      "TYT-GEO-016"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-018"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Gazlar ve gaz yasaları (temel)"
+    ],
+    "neden_bu_sirada": "Bu konu, Piramitler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Gazlar ve gaz yasaları (temel)."
+  },
+  "TYT-GEO-018": {
+    "onceki_konular": [
+      "TYT-GEO-017"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Silindir, koni ve küre konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-019": {
+    "onceki_konular": [
+      "TYT-GEO-018"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Koordinat sistemi ve nokta konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-020": {
+    "onceki_konular": [
+      "TYT-GEO-019"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-021"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): Bir boyutta ivmeli hareket (ileri)"
+    ],
+    "neden_bu_sirada": "Bu konu, İki nokta arası uzaklık ve orta nokta konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): Bir boyutta ivmeli hareket (ileri)."
+  },
+  "TYT-GEO-021": {
+    "onceki_konular": [
+      "TYT-GEO-020"
+    ],
+    "sonraki_konular": [
+      "TYT-GEO-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Doğru grafikleri ve eğim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-GEO-022": {
+    "onceki_konular": [
+      "TYT-GEO-021"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-001"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Öteleme ve yansıma konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

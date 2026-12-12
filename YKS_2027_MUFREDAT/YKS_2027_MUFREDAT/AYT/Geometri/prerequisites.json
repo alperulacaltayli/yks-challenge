@@ -1,0 +1,244 @@
+{
+  "AYT-GEO-001": {
+    "onceki_konular": [
+      "TYT-GEO-022"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-002"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Dönme ve temel dönüşümler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-002": {
+    "onceki_konular": [
+      "AYT-GEO-001"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çemberde kuvvet bağıntıları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-003": {
+    "onceki_konular": [
+      "AYT-GEO-002"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İki çemberin konumu konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-004": {
+    "onceki_konular": [
+      "AYT-GEO-003"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çemberde açı ve yay (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-005": {
+    "onceki_konular": [
+      "AYT-GEO-004"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Dairede alan (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-006": {
+    "onceki_konular": [
+      "AYT-GEO-005"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-007"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Prizma ve piramit (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-007": {
+    "onceki_konular": [
+      "AYT-GEO-006"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-008"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Silindir, koni ve küre (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-008": {
+    "onceki_konular": [
+      "AYT-GEO-007"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Katı cisimlerde kesit konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-009": {
+    "onceki_konular": [
+      "AYT-GEO-008"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Doğru denklemi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-010": {
+    "onceki_konular": [
+      "AYT-GEO-009"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İki doğrunun kesişimi ve açı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-011": {
+    "onceki_konular": [
+      "AYT-GEO-010"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Noktanın doğruya uzaklığı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-012": {
+    "onceki_konular": [
+      "AYT-GEO-011"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-013"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çember denklemi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-013": {
+    "onceki_konular": [
+      "AYT-GEO-012"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Elips konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-014": {
+    "onceki_konular": [
+      "AYT-GEO-013"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-015"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Hiperbol konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-015": {
+    "onceki_konular": [
+      "AYT-GEO-014"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-016"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): Vektörlerde toplama ve bileşenler"
+    ],
+    "neden_bu_sirada": "Bu konu, Geometrik yer problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): Vektörlerde toplama ve bileşenler."
+  },
+  "AYT-GEO-016": {
+    "onceki_konular": [
+      "AYT-GEO-015"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-017"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Vektör kavramı ve işlemler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-017": {
+    "onceki_konular": [
+      "AYT-GEO-016"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Skaler çarpım ve uygulamalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-018": {
+    "onceki_konular": [
+      "AYT-GEO-017"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Uzayda doğru ve düzlem konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-019": {
+    "onceki_konular": [
+      "AYT-GEO-018"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Uzayda açı ve uzaklık konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-020": {
+    "onceki_konular": [
+      "AYT-GEO-019"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Uzayda katı cisim problemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-021": {
+    "onceki_konular": [
+      "AYT-GEO-020"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Dönüşüm matrisleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-022": {
+    "onceki_konular": [
+      "AYT-GEO-021"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-023"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): İki boyutta hareket ve atışlar"
+    ],
+    "neden_bu_sirada": "Bu konu, Homoteti ve bileşik dönüşümler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): İki boyutta hareket ve atışlar."
+  },
+  "AYT-GEO-023": {
+    "onceki_konular": [
+      "AYT-GEO-022"
+    ],
+    "sonraki_konular": [
+      "AYT-GEO-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Üçgende trigonometrik bağıntılar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-GEO-024": {
+    "onceki_konular": [
+      "AYT-GEO-023"
+    ],
+    "sonraki_konular": [],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Üçgende alan (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

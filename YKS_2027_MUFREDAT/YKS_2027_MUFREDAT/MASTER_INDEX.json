@@ -1,0 +1,3251 @@
+{
+  "schema_version": "1.0",
+  "archive": "YKS_2027_MUFREDAT",
+  "exam_types": [
+    "TYT",
+    "AYT"
+  ],
+  "note": "category ve topic alanları aynı ana konu adını taşır; filtreleme kolaylığı için ikisi de doldurulmuştur.",
+  "subjects": [
+    {
+      "exam_type": "TYT",
+      "course": "Matematik",
+      "code": "MAT",
+      "topic_count": 44,
+      "learning_order_range": [
+        1,
+        44
+      ],
+      "files": {
+        "topics": "TYT/Matematik/topics.json",
+        "learning_objectives": "TYT/Matematik/learning_objectives.json",
+        "prerequisites": "TYT/Matematik/prerequisites.json",
+        "exam_analysis": "TYT/Matematik/exam_analysis.json",
+        "course_guide": "TYT/Matematik/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "TYT-MAT-001",
+          "topic": "Temel Kavramlar",
+          "subtopic": "Sayı kümeleri ve temel kavramlar",
+          "learning_order": 1,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-002",
+          "topic": "Temel Kavramlar",
+          "subtopic": "Sayı basamakları ve çözümleme",
+          "learning_order": 2,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-003",
+          "topic": "Temel Kavramlar",
+          "subtopic": "Bölme ve bölünebilme kuralları",
+          "learning_order": 3,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-004",
+          "topic": "Temel Kavramlar",
+          "subtopic": "EBOB ve EKOK",
+          "learning_order": 4,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-005",
+          "topic": "Temel Kavramlar",
+          "subtopic": "Rasyonel sayılar ve ondalık gösterim",
+          "learning_order": 5,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-006",
+          "topic": "Üslü ve Köklü Sayılar",
+          "subtopic": "Üslü sayılar ve özellikleri",
+          "learning_order": 6,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-007",
+          "topic": "Üslü ve Köklü Sayılar",
+          "subtopic": "Köklü sayılar ve özellikleri",
+          "learning_order": 7,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-008",
+          "topic": "Üslü ve Köklü Sayılar",
+          "subtopic": "Üslü-köklü denklemler ve sıralama",
+          "learning_order": 8,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-009",
+          "topic": "Üslü ve Köklü Sayılar",
+          "subtopic": "Bilimsel gösterim ve çok büyük/küçük sayılar",
+          "learning_order": 9,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-010",
+          "topic": "Çarpanlara Ayırma ve Özdeşlikler",
+          "subtopic": "Özdeşlikler",
+          "learning_order": 10,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-011",
+          "topic": "Çarpanlara Ayırma ve Özdeşlikler",
+          "subtopic": "Çarpanlara ayırma yöntemleri",
+          "learning_order": 11,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-012",
+          "topic": "Çarpanlara Ayırma ve Özdeşlikler",
+          "subtopic": "Sadeleştirme ve oran",
+          "learning_order": 12,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-013",
+          "topic": "Birinci Dereceden Denklemler",
+          "subtopic": "Bir bilinmeyenli denklemler",
+          "learning_order": 13,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-014",
+          "topic": "Birinci Dereceden Denklemler",
+          "subtopic": "İki bilinmeyenli denklem sistemleri",
+          "learning_order": 14,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-015",
+          "topic": "Birinci Dereceden Denklemler",
+          "subtopic": "Mutlak değer",
+          "learning_order": 15,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-016",
+          "topic": "Basit Eşitsizlikler",
+          "subtopic": "Birinci dereceden eşitsizlikler",
+          "learning_order": 16,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-017",
+          "topic": "Basit Eşitsizlikler",
+          "subtopic": "Aralık gösterimi ve sıralama",
+          "learning_order": 17,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-018",
+          "topic": "Oran-Orantı",
+          "subtopic": "Oran ve orantı",
+          "learning_order": 18,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-019",
+          "topic": "Oran-Orantı",
+          "subtopic": "Doğru ve ters orantı",
+          "learning_order": 19,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-020",
+          "topic": "Problemler",
+          "subtopic": "Sayı problemleri",
+          "learning_order": 20,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-021",
+          "topic": "Problemler",
+          "subtopic": "Kesir problemleri",
+          "learning_order": 21,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-022",
+          "topic": "Problemler",
+          "subtopic": "Yaş problemleri",
+          "learning_order": 22,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-023",
+          "topic": "Problemler",
+          "subtopic": "İşçi ve havuz problemleri",
+          "learning_order": 23,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-024",
+          "topic": "Problemler",
+          "subtopic": "Hareket problemleri",
+          "learning_order": 24,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-025",
+          "topic": "Problemler",
+          "subtopic": "Yüzde, kâr-zarar problemleri",
+          "learning_order": 25,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-026",
+          "topic": "Problemler",
+          "subtopic": "Grafik ve tablo problemleri",
+          "learning_order": 26,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-027",
+          "topic": "Problemler",
+          "subtopic": "Rutin olmayan problemler",
+          "learning_order": 27,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-028",
+          "topic": "Kümeler",
+          "subtopic": "Kümelerde temel kavramlar",
+          "learning_order": 28,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-029",
+          "topic": "Kümeler",
+          "subtopic": "Kümelerde işlemler",
+          "learning_order": 29,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-030",
+          "topic": "Kümeler",
+          "subtopic": "Kümelerle problemler",
+          "learning_order": 30,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-031",
+          "topic": "Fonksiyonlar",
+          "subtopic": "Fonksiyon kavramı ve gösterim",
+          "learning_order": 31,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-032",
+          "topic": "Fonksiyonlar",
+          "subtopic": "Fonksiyon çeşitleri ve grafikleri",
+          "learning_order": 32,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-033",
+          "topic": "Fonksiyonlar",
+          "subtopic": "Bileşke ve ters fonksiyon",
+          "learning_order": 33,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-034",
+          "topic": "Polinomlar",
+          "subtopic": "Polinom tanımı ve işlemler",
+          "learning_order": 34,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-035",
+          "topic": "Polinomlar",
+          "subtopic": "Polinomlarda bölme ve kalan",
+          "learning_order": 35,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-036",
+          "topic": "İkinci Dereceden Denklemler",
+          "subtopic": "İkinci dereceden denklemler",
+          "learning_order": 36,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-037",
+          "topic": "İkinci Dereceden Denklemler",
+          "subtopic": "Diskriminant ve kökler",
+          "learning_order": 37,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-038",
+          "topic": "İkinci Dereceden Denklemler",
+          "subtopic": "Parabolün temel özellikleri",
+          "learning_order": 38,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-039",
+          "topic": "Permütasyon-Kombinasyon-Olasılık",
+          "subtopic": "Saymanın temel ilkeleri",
+          "learning_order": 39,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-040",
+          "topic": "Permütasyon-Kombinasyon-Olasılık",
+          "subtopic": "Permütasyon",
+          "learning_order": 40,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-041",
+          "topic": "Permütasyon-Kombinasyon-Olasılık",
+          "subtopic": "Kombinasyon",
+          "learning_order": 41,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-042",
+          "topic": "Permütasyon-Kombinasyon-Olasılık",
+          "subtopic": "Olasılık temel kavramları",
+          "learning_order": 42,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-043",
+          "topic": "Veri ve İstatistik",
+          "subtopic": "Merkezi eğilim ölçüleri",
+          "learning_order": 43,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Matematik/topics.json"
+        },
+        {
+          "id": "TYT-MAT-044",
+          "topic": "Veri ve İstatistik",
+          "subtopic": "Veri grafikleri ve yorumlama",
+          "learning_order": 44,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Matematik/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Geometri",
+      "code": "GEO",
+      "topic_count": 22,
+      "learning_order_range": [
+        1,
+        22
+      ],
+      "files": {
+        "topics": "TYT/Geometri/topics.json",
+        "learning_objectives": "TYT/Geometri/learning_objectives.json",
+        "prerequisites": "TYT/Geometri/prerequisites.json",
+        "exam_analysis": "TYT/Geometri/exam_analysis.json",
+        "course_guide": "TYT/Geometri/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "TYT-GEO-001",
+          "topic": "Temel Geometrik Kavramlar",
+          "subtopic": "Nokta, doğru ve düzlem",
+          "learning_order": 1,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-002",
+          "topic": "Temel Geometrik Kavramlar",
+          "subtopic": "Açılar ve açı özellikleri",
+          "learning_order": 2,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-003",
+          "topic": "Temel Geometrik Kavramlar",
+          "subtopic": "Paralel doğrular ve açılar",
+          "learning_order": 3,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-004",
+          "topic": "Üçgenler",
+          "subtopic": "Üçgende açılar",
+          "learning_order": 4,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-005",
+          "topic": "Üçgenler",
+          "subtopic": "Kenar-açı ilişkileri ve eşitsizlik",
+          "learning_order": 5,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-006",
+          "topic": "Üçgenler",
+          "subtopic": "Üçgende alan",
+          "learning_order": 6,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-007",
+          "topic": "Üçgenler",
+          "subtopic": "Üçgende benzerlik",
+          "learning_order": 7,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-008",
+          "topic": "Üçgenler",
+          "subtopic": "Üçgende eşlik ve temel çizimler",
+          "learning_order": 8,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-009",
+          "topic": "Çokgenler ve Dörtgenler",
+          "subtopic": "Çokgenler",
+          "learning_order": 9,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-010",
+          "topic": "Çokgenler ve Dörtgenler",
+          "subtopic": "Dörtgenler ve özellikleri",
+          "learning_order": 10,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-011",
+          "topic": "Çokgenler ve Dörtgenler",
+          "subtopic": "Paralelkenar, eşkenar dörtgen ve yamuk",
+          "learning_order": 11,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-012",
+          "topic": "Çember ve Daire",
+          "subtopic": "Çemberde açılar",
+          "learning_order": 12,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-013",
+          "topic": "Çember ve Daire",
+          "subtopic": "Çemberde uzunluk ve teğet",
+          "learning_order": 13,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-014",
+          "topic": "Çember ve Daire",
+          "subtopic": "Dairede alan",
+          "learning_order": 14,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-015",
+          "topic": "Katı Cisimler",
+          "subtopic": "Prizmalar",
+          "learning_order": 15,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-016",
+          "topic": "Katı Cisimler",
+          "subtopic": "Piramitler",
+          "learning_order": 16,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-017",
+          "topic": "Katı Cisimler",
+          "subtopic": "Silindir, koni ve küre",
+          "learning_order": 17,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-018",
+          "topic": "Analitik Geometri",
+          "subtopic": "Koordinat sistemi ve nokta",
+          "learning_order": 18,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-019",
+          "topic": "Analitik Geometri",
+          "subtopic": "İki nokta arası uzaklık ve orta nokta",
+          "learning_order": 19,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-020",
+          "topic": "Analitik Geometri",
+          "subtopic": "Doğru grafikleri ve eğim",
+          "learning_order": 20,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-021",
+          "topic": "Dönüşümler",
+          "subtopic": "Öteleme ve yansıma",
+          "learning_order": 21,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Geometri/topics.json"
+        },
+        {
+          "id": "TYT-GEO-022",
+          "topic": "Dönüşümler",
+          "subtopic": "Dönme ve temel dönüşümler",
+          "learning_order": 22,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Geometri/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Fizik",
+      "code": "FIZ",
+      "topic_count": 32,
+      "learning_order_range": [
+        1,
+        32
+      ],
+      "files": {
+        "topics": "TYT/Fizik/topics.json",
+        "learning_objectives": "TYT/Fizik/learning_objectives.json",
+        "prerequisites": "TYT/Fizik/prerequisites.json",
+        "exam_analysis": "TYT/Fizik/exam_analysis.json",
+        "course_guide": "TYT/Fizik/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "TYT-FIZ-001",
+          "topic": "Fizik Bilimine Giriş",
+          "subtopic": "Fizik biliminin alanları ve yöntemi",
+          "learning_order": 1,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-002",
+          "topic": "Fizik Bilimine Giriş",
+          "subtopic": "Fiziksel büyüklükler ve birimler",
+          "learning_order": 2,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-003",
+          "topic": "Madde ve Özellikleri",
+          "subtopic": "Maddenin ortak ve ayırt edici özellikleri",
+          "learning_order": 3,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-004",
+          "topic": "Madde ve Özellikleri",
+          "subtopic": "Kütle, hacim ve özkütle",
+          "learning_order": 4,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-005",
+          "topic": "Madde ve Özellikleri",
+          "subtopic": "Dayanıklılık, yüzey gerilimi ve kılcallık",
+          "learning_order": 5,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-006",
+          "topic": "Basınç ve Kaldırma Kuvveti",
+          "subtopic": "Basınç kavramı",
+          "learning_order": 6,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-007",
+          "topic": "Basınç ve Kaldırma Kuvveti",
+          "subtopic": "Sıvı basıncı ve Pascal ilkesi",
+          "learning_order": 7,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-008",
+          "topic": "Basınç ve Kaldırma Kuvveti",
+          "subtopic": "Kaldırma kuvveti (Arşimet)",
+          "learning_order": 8,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-009",
+          "topic": "Isı ve Sıcaklık",
+          "subtopic": "Isı ve sıcaklık ayrımı",
+          "learning_order": 9,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-010",
+          "topic": "Isı ve Sıcaklık",
+          "subtopic": "Isı alışverişi ve öz ısı",
+          "learning_order": 10,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-011",
+          "topic": "Isı ve Sıcaklık",
+          "subtopic": "Hal değişimi ve gizli ısı",
+          "learning_order": 11,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-012",
+          "topic": "Isı ve Sıcaklık",
+          "subtopic": "Isı iletimi ve genleşme",
+          "learning_order": 12,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-013",
+          "topic": "Hareket",
+          "subtopic": "Konum, yol ve yer değiştirme",
+          "learning_order": 13,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-014",
+          "topic": "Hareket",
+          "subtopic": "Sabit hızlı hareket",
+          "learning_order": 14,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-015",
+          "topic": "Hareket",
+          "subtopic": "İvmeli hareket ve grafikler",
+          "learning_order": 15,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-016",
+          "topic": "Kuvvet ve Newton Yasaları",
+          "subtopic": "Kuvvet ve bileşke kuvvet",
+          "learning_order": 16,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-017",
+          "topic": "Kuvvet ve Newton Yasaları",
+          "subtopic": "Newton'un hareket yasaları",
+          "learning_order": 17,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-018",
+          "topic": "Kuvvet ve Newton Yasaları",
+          "subtopic": "Sürtünme kuvveti",
+          "learning_order": 18,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-019",
+          "topic": "İş, Güç ve Enerji",
+          "subtopic": "İş ve güç",
+          "learning_order": 19,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-020",
+          "topic": "İş, Güç ve Enerji",
+          "subtopic": "Kinetik ve potansiyel enerji",
+          "learning_order": 20,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-021",
+          "topic": "İş, Güç ve Enerji",
+          "subtopic": "Enerji korunumu ve verim",
+          "learning_order": 21,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-022",
+          "topic": "İtme ve Momentum",
+          "subtopic": "İtme ve momentum",
+          "learning_order": 22,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-023",
+          "topic": "İtme ve Momentum",
+          "subtopic": "Çarpışmalar ve momentum korunumu",
+          "learning_order": 23,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-024",
+          "topic": "Elektrostatik ve Elektrik",
+          "subtopic": "Elektriklenme ve Coulomb yasası",
+          "learning_order": 24,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-025",
+          "topic": "Elektrostatik ve Elektrik",
+          "subtopic": "Elektrik alan ve potansiyel",
+          "learning_order": 25,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-026",
+          "topic": "Elektrostatik ve Elektrik",
+          "subtopic": "Elektrik akımı ve Ohm yasası",
+          "learning_order": 26,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-027",
+          "topic": "Manyetizma",
+          "subtopic": "Mıknatıslar ve manyetik alan",
+          "learning_order": 27,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-028",
+          "topic": "Dalgalar",
+          "subtopic": "Dalga hareketi ve temel kavramlar",
+          "learning_order": 28,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-029",
+          "topic": "Dalgalar",
+          "subtopic": "Ses dalgaları",
+          "learning_order": 29,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-030",
+          "topic": "Dalgalar",
+          "subtopic": "Su dalgaları, yansıma ve kırılma",
+          "learning_order": 30,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-031",
+          "topic": "Optik",
+          "subtopic": "Işığın yayılması, gölge ve düzlem ayna",
+          "learning_order": 31,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Fizik/topics.json"
+        },
+        {
+          "id": "TYT-FIZ-032",
+          "topic": "Optik",
+          "subtopic": "Kırılma, mercekler ve renk",
+          "learning_order": 32,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Fizik/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Kimya",
+      "code": "KIM",
+      "topic_count": 26,
+      "learning_order_range": [
+        1,
+        26
+      ],
+      "files": {
+        "topics": "TYT/Kimya/topics.json",
+        "learning_objectives": "TYT/Kimya/learning_objectives.json",
+        "prerequisites": "TYT/Kimya/prerequisites.json",
+        "exam_analysis": "TYT/Kimya/exam_analysis.json",
+        "course_guide": "TYT/Kimya/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "TYT-KIM-001",
+          "topic": "Kimya Bilimi",
+          "subtopic": "Kimyanın alt dalları ve uğraş alanları",
+          "learning_order": 1,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-002",
+          "topic": "Kimya Bilimi",
+          "subtopic": "Laboratuvar güvenliği ve malzemeler",
+          "learning_order": 2,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-003",
+          "topic": "Kimya Bilimi",
+          "subtopic": "Bilimsel yöntem ve ölçüm",
+          "learning_order": 3,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-004",
+          "topic": "Atom ve Periyodik Sistem",
+          "subtopic": "Atom modelleri",
+          "learning_order": 4,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-005",
+          "topic": "Atom ve Periyodik Sistem",
+          "subtopic": "Atomun yapısı ve tanecikler",
+          "learning_order": 5,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-006",
+          "topic": "Atom ve Periyodik Sistem",
+          "subtopic": "Periyodik tablo ve yerleşim",
+          "learning_order": 6,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-007",
+          "topic": "Atom ve Periyodik Sistem",
+          "subtopic": "Periyodik özellikler",
+          "learning_order": 7,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-008",
+          "topic": "Kimyasal Türler Arası Etkileşimler",
+          "subtopic": "İyonik bağ",
+          "learning_order": 8,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-009",
+          "topic": "Kimyasal Türler Arası Etkileşimler",
+          "subtopic": "Kovalent bağ",
+          "learning_order": 9,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-010",
+          "topic": "Kimyasal Türler Arası Etkileşimler",
+          "subtopic": "Metalik bağ",
+          "learning_order": 10,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-011",
+          "topic": "Kimyasal Türler Arası Etkileşimler",
+          "subtopic": "Zayıf etkileşimler ve hidrojen bağı",
+          "learning_order": 11,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-012",
+          "topic": "Maddenin Halleri",
+          "subtopic": "Katı, sıvı ve gazların özellikleri",
+          "learning_order": 12,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-013",
+          "topic": "Maddenin Halleri",
+          "subtopic": "Hal değişimleri ve ısı",
+          "learning_order": 13,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-014",
+          "topic": "Maddenin Halleri",
+          "subtopic": "Gazlar ve gaz yasaları (temel)",
+          "learning_order": 14,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-015",
+          "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+          "subtopic": "Kütlenin korunumu ve sabit oranlar",
+          "learning_order": 15,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-016",
+          "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+          "subtopic": "Mol kavramı",
+          "learning_order": 16,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-017",
+          "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+          "subtopic": "Kimyasal denklemler ve denkleştirme",
+          "learning_order": 17,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-018",
+          "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+          "subtopic": "Mol hesaplamaları (stokiyometri)",
+          "learning_order": 18,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-019",
+          "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+          "subtopic": "Sınırlayıcı bileşen ve yüzde verim",
+          "learning_order": 19,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-020",
+          "topic": "Karışımlar",
+          "subtopic": "Homojen ve heterojen karışımlar",
+          "learning_order": 20,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-021",
+          "topic": "Karışımlar",
+          "subtopic": "Çözünürlük ve derişim",
+          "learning_order": 21,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-022",
+          "topic": "Karışımlar",
+          "subtopic": "Ayırma yöntemleri",
+          "learning_order": 22,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-023",
+          "topic": "Asit, Baz ve Tuz",
+          "subtopic": "Asit-baz tanımları",
+          "learning_order": 23,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-024",
+          "topic": "Asit, Baz ve Tuz",
+          "subtopic": "pH ve indikatörler",
+          "learning_order": 24,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-025",
+          "topic": "Asit, Baz ve Tuz",
+          "subtopic": "Tuzlar ve nötrleşme tepkimeleri",
+          "learning_order": 25,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Kimya/topics.json"
+        },
+        {
+          "id": "TYT-KIM-026",
+          "topic": "Kimya Her Yerde",
+          "subtopic": "Günlük hayatta kimya",
+          "learning_order": 26,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Kimya/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Biyoloji",
+      "code": "BIY",
+      "topic_count": 27,
+      "learning_order_range": [
+        1,
+        27
+      ],
+      "files": {
+        "topics": "TYT/Biyoloji/topics.json",
+        "learning_objectives": "TYT/Biyoloji/learning_objectives.json",
+        "prerequisites": "TYT/Biyoloji/prerequisites.json",
+        "exam_analysis": "TYT/Biyoloji/exam_analysis.json",
+        "course_guide": "TYT/Biyoloji/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "TYT-BIY-001",
+          "topic": "Canlıların Ortak Özellikleri",
+          "subtopic": "Biyolojinin alt dalları ve bilimsel yöntem",
+          "learning_order": 1,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-002",
+          "topic": "Canlıların Ortak Özellikleri",
+          "subtopic": "Canlıların ortak özellikleri",
+          "learning_order": 2,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-003",
+          "topic": "Temel Bileşikler",
+          "subtopic": "İnorganik bileşikler: su ve mineraller",
+          "learning_order": 3,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-004",
+          "topic": "Temel Bileşikler",
+          "subtopic": "Karbonhidratlar",
+          "learning_order": 4,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-005",
+          "topic": "Temel Bileşikler",
+          "subtopic": "Lipitler",
+          "learning_order": 5,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-006",
+          "topic": "Temel Bileşikler",
+          "subtopic": "Proteinler",
+          "learning_order": 6,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-007",
+          "topic": "Temel Bileşikler",
+          "subtopic": "Enzimler",
+          "learning_order": 7,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-008",
+          "topic": "Hücre",
+          "subtopic": "Hücre kuramı ve hücre çeşitleri",
+          "learning_order": 8,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-009",
+          "topic": "Hücre",
+          "subtopic": "Hücre zarı ve madde geçişi",
+          "learning_order": 9,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-010",
+          "topic": "Hücre",
+          "subtopic": "Sitoplazma ve organeller",
+          "learning_order": 10,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-011",
+          "topic": "Hücre",
+          "subtopic": "Çekirdek ve kalıtım materyali",
+          "learning_order": 11,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-012",
+          "topic": "Hücre Bölünmeleri",
+          "subtopic": "Mitoz bölünme",
+          "learning_order": 12,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-013",
+          "topic": "Hücre Bölünmeleri",
+          "subtopic": "Mayoz bölünme",
+          "learning_order": 13,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-014",
+          "topic": "Hücre Bölünmeleri",
+          "subtopic": "Eşeyli ve eşeysiz üreme",
+          "learning_order": 14,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-015",
+          "topic": "Kalıtım",
+          "subtopic": "Mendel genetiği",
+          "learning_order": 15,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-016",
+          "topic": "Kalıtım",
+          "subtopic": "Çaprazlamalar",
+          "learning_order": 16,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-017",
+          "topic": "Kalıtım",
+          "subtopic": "Eş baskınlık, çok alellilik ve kan grupları",
+          "learning_order": 17,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-018",
+          "topic": "Kalıtım",
+          "subtopic": "Soy ağacı ve kalıtsal hastalıklar",
+          "learning_order": 18,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-019",
+          "topic": "Ekosistem Ekolojisi",
+          "subtopic": "Ekosistemin bileşenleri",
+          "learning_order": 19,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-020",
+          "topic": "Ekosistem Ekolojisi",
+          "subtopic": "Enerji akışı ve besin zinciri",
+          "learning_order": 20,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-021",
+          "topic": "Ekosistem Ekolojisi",
+          "subtopic": "Madde döngüleri",
+          "learning_order": 21,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-022",
+          "topic": "Ekosistem Ekolojisi",
+          "subtopic": "Popülasyon dinamiği ve çevre sorunları",
+          "learning_order": 22,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-023",
+          "topic": "Güncel Çevre Sorunları",
+          "subtopic": "Küresel ısınma ve biyolojik çeşitlilik",
+          "learning_order": 23,
+          "importance": "orta",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "2 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-024",
+          "topic": "Canlıların Sınıflandırılması",
+          "subtopic": "Sınıflandırmanın temelleri ve ikili adlandırma",
+          "learning_order": 24,
+          "importance": "yuksek",
+          "estimated_difficulty": "kolay",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-025",
+          "topic": "Canlıların Sınıflandırılması",
+          "subtopic": "Bakteriler, arkeler ve protistler",
+          "learning_order": 25,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-026",
+          "topic": "Canlıların Sınıflandırılması",
+          "subtopic": "Mantarlar ve bitkiler",
+          "learning_order": 26,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "TYT-BIY-027",
+          "topic": "Canlıların Sınıflandırılması",
+          "subtopic": "Hayvanlar ve virüsler",
+          "learning_order": 27,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "TYT/Biyoloji/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Matematik",
+      "code": "MAT",
+      "topic_count": 35,
+      "learning_order_range": [
+        1,
+        35
+      ],
+      "files": {
+        "topics": "AYT/Matematik/topics.json",
+        "learning_objectives": "AYT/Matematik/learning_objectives.json",
+        "prerequisites": "AYT/Matematik/prerequisites.json",
+        "exam_analysis": "AYT/Matematik/exam_analysis.json",
+        "course_guide": "AYT/Matematik/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "AYT-MAT-001",
+          "topic": "Fonksiyonlar",
+          "subtopic": "Fonksiyonlarda tanım ve görüntü kümeleri (ileri)",
+          "learning_order": 1,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-002",
+          "topic": "Fonksiyonlar",
+          "subtopic": "Bileşke ve ters fonksiyon uygulamaları",
+          "learning_order": 2,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-003",
+          "topic": "Fonksiyonlar",
+          "subtopic": "Grafik dönüşümleri",
+          "learning_order": 3,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-004",
+          "topic": "Fonksiyonlar",
+          "subtopic": "Özel fonksiyonlar",
+          "learning_order": 4,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-005",
+          "topic": "Polinomlar",
+          "subtopic": "Polinomlarda bölme (ileri)",
+          "learning_order": 5,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-006",
+          "topic": "Polinomlar",
+          "subtopic": "Kalan ve çarpan teoremleri",
+          "learning_order": 6,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-007",
+          "topic": "Polinomlar",
+          "subtopic": "Polinom denklemleri ve grafikler",
+          "learning_order": 7,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-008",
+          "topic": "İkinci Derece Denklem ve Eşitsizlikler",
+          "subtopic": "Kök-katsayı ilişkileri",
+          "learning_order": 8,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-009",
+          "topic": "İkinci Derece Denklem ve Eşitsizlikler",
+          "subtopic": "İkinci derece eşitsizlikler",
+          "learning_order": 9,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-010",
+          "topic": "İkinci Derece Denklem ve Eşitsizlikler",
+          "subtopic": "Parabol uygulamaları",
+          "learning_order": 10,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-011",
+          "topic": "Trigonometri",
+          "subtopic": "Açı ölçü birimleri ve birim çember",
+          "learning_order": 11,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-012",
+          "topic": "Trigonometri",
+          "subtopic": "Trigonometrik fonksiyonlar ve özdeşlikler",
+          "learning_order": 12,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-013",
+          "topic": "Trigonometri",
+          "subtopic": "Toplam-fark ve yarım açı formülleri",
+          "learning_order": 13,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-014",
+          "topic": "Trigonometri",
+          "subtopic": "Trigonometrik denklemler ve üçgende trigonometri",
+          "learning_order": 14,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-015",
+          "topic": "Logaritma",
+          "subtopic": "Logaritma tanımı ve özellikleri",
+          "learning_order": 15,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-016",
+          "topic": "Logaritma",
+          "subtopic": "Logaritmik denklemler ve uygulamalar",
+          "learning_order": 16,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-017",
+          "topic": "Diziler",
+          "subtopic": "Dizi kavramı ve genel terim",
+          "learning_order": 17,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-018",
+          "topic": "Diziler",
+          "subtopic": "Aritmetik dizi",
+          "learning_order": 18,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-019",
+          "topic": "Diziler",
+          "subtopic": "Geometrik dizi",
+          "learning_order": 19,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-020",
+          "topic": "Toplam-Çarpım Sembolleri",
+          "subtopic": "Toplam sembolü",
+          "learning_order": 20,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-021",
+          "topic": "Toplam-Çarpım Sembolleri",
+          "subtopic": "Çarpım sembolü ve seriler",
+          "learning_order": 21,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-022",
+          "topic": "Limit ve Süreklilik",
+          "subtopic": "Limit kavramı ve özellikleri",
+          "learning_order": 22,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-023",
+          "topic": "Limit ve Süreklilik",
+          "subtopic": "Belirsizlikler ve limit alma",
+          "learning_order": 23,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-024",
+          "topic": "Limit ve Süreklilik",
+          "subtopic": "Süreklilik",
+          "learning_order": 24,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-025",
+          "topic": "Türev",
+          "subtopic": "Türev tanımı ve temel kurallar",
+          "learning_order": 25,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-026",
+          "topic": "Türev",
+          "subtopic": "Zincir kuralı ve bileşke türevi",
+          "learning_order": 26,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-027",
+          "topic": "Türev",
+          "subtopic": "Türevin geometrik yorumu ve teğet",
+          "learning_order": 27,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-028",
+          "topic": "Türev",
+          "subtopic": "Ekstremum ve grafik çizimi",
+          "learning_order": 28,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-029",
+          "topic": "Türev",
+          "subtopic": "Türev uygulamaları",
+          "learning_order": 29,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-030",
+          "topic": "İntegral",
+          "subtopic": "Belirsiz integral ve temel kurallar",
+          "learning_order": 30,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-031",
+          "topic": "İntegral",
+          "subtopic": "Değişken değiştirme",
+          "learning_order": 31,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-032",
+          "topic": "İntegral",
+          "subtopic": "Belirli integral ve alan",
+          "learning_order": 32,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-033",
+          "topic": "İntegral",
+          "subtopic": "İntegral uygulamaları",
+          "learning_order": 33,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-034",
+          "topic": "Olasılık ve İstatistik",
+          "subtopic": "Koşullu olasılık ve bağımsızlık",
+          "learning_order": 34,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        },
+        {
+          "id": "AYT-MAT-035",
+          "topic": "Olasılık ve İstatistik",
+          "subtopic": "Binom olasılık ve beklenen değer",
+          "learning_order": 35,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Matematik/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Geometri",
+      "code": "GEO",
+      "topic_count": 24,
+      "learning_order_range": [
+        1,
+        24
+      ],
+      "files": {
+        "topics": "AYT/Geometri/topics.json",
+        "learning_objectives": "AYT/Geometri/learning_objectives.json",
+        "prerequisites": "AYT/Geometri/prerequisites.json",
+        "exam_analysis": "AYT/Geometri/exam_analysis.json",
+        "course_guide": "AYT/Geometri/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "AYT-GEO-001",
+          "topic": "Çember ve Daire (İleri)",
+          "subtopic": "Çemberde kuvvet bağıntıları",
+          "learning_order": 1,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-002",
+          "topic": "Çember ve Daire (İleri)",
+          "subtopic": "İki çemberin konumu",
+          "learning_order": 2,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-003",
+          "topic": "Çember ve Daire (İleri)",
+          "subtopic": "Çemberde açı ve yay (ileri)",
+          "learning_order": 3,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-004",
+          "topic": "Çember ve Daire (İleri)",
+          "subtopic": "Dairede alan (ileri)",
+          "learning_order": 4,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-005",
+          "topic": "Katı Cisimler (İleri)",
+          "subtopic": "Prizma ve piramit (ileri)",
+          "learning_order": 5,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-006",
+          "topic": "Katı Cisimler (İleri)",
+          "subtopic": "Silindir, koni ve küre (ileri)",
+          "learning_order": 6,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-007",
+          "topic": "Katı Cisimler (İleri)",
+          "subtopic": "Katı cisimlerde kesit",
+          "learning_order": 7,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-008",
+          "topic": "Analitik Geometri",
+          "subtopic": "Doğru denklemi",
+          "learning_order": 8,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-009",
+          "topic": "Analitik Geometri",
+          "subtopic": "İki doğrunun kesişimi ve açı",
+          "learning_order": 9,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-010",
+          "topic": "Analitik Geometri",
+          "subtopic": "Noktanın doğruya uzaklığı",
+          "learning_order": 10,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-011",
+          "topic": "Analitik Geometri",
+          "subtopic": "Çember denklemi",
+          "learning_order": 11,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-012",
+          "topic": "Analitik Geometri",
+          "subtopic": "Elips",
+          "learning_order": 12,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-013",
+          "topic": "Analitik Geometri",
+          "subtopic": "Hiperbol",
+          "learning_order": 13,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-014",
+          "topic": "Analitik Geometri",
+          "subtopic": "Geometrik yer problemleri",
+          "learning_order": 14,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-015",
+          "topic": "Vektörler",
+          "subtopic": "Vektör kavramı ve işlemler",
+          "learning_order": 15,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-016",
+          "topic": "Vektörler",
+          "subtopic": "Skaler çarpım ve uygulamalar",
+          "learning_order": 16,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-017",
+          "topic": "Uzay Geometri",
+          "subtopic": "Uzayda doğru ve düzlem",
+          "learning_order": 17,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-018",
+          "topic": "Uzay Geometri",
+          "subtopic": "Uzayda açı ve uzaklık",
+          "learning_order": 18,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-019",
+          "topic": "Uzay Geometri",
+          "subtopic": "Uzayda katı cisim problemleri",
+          "learning_order": 19,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-020",
+          "topic": "Dönüşümler (İleri)",
+          "subtopic": "Dönüşüm matrisleri",
+          "learning_order": 20,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-021",
+          "topic": "Dönüşümler (İleri)",
+          "subtopic": "Homoteti ve bileşik dönüşümler",
+          "learning_order": 21,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-022",
+          "topic": "Üçgende İleri Bağıntılar",
+          "subtopic": "Üçgende trigonometrik bağıntılar",
+          "learning_order": 22,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-023",
+          "topic": "Üçgende İleri Bağıntılar",
+          "subtopic": "Üçgende alan (ileri)",
+          "learning_order": 23,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        },
+        {
+          "id": "AYT-GEO-024",
+          "topic": "Çokgenler (İleri)",
+          "subtopic": "Düzgün çokgenler ve çevrel çember",
+          "learning_order": 24,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Geometri/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Fizik",
+      "code": "FIZ",
+      "topic_count": 32,
+      "learning_order_range": [
+        1,
+        32
+      ],
+      "files": {
+        "topics": "AYT/Fizik/topics.json",
+        "learning_objectives": "AYT/Fizik/learning_objectives.json",
+        "prerequisites": "AYT/Fizik/prerequisites.json",
+        "exam_analysis": "AYT/Fizik/exam_analysis.json",
+        "course_guide": "AYT/Fizik/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "AYT-FIZ-001",
+          "topic": "Vektörler",
+          "subtopic": "Vektörlerde toplama ve bileşenler",
+          "learning_order": 1,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-002",
+          "topic": "Vektörler",
+          "subtopic": "Vektörlerde denge",
+          "learning_order": 2,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-003",
+          "topic": "Kuvvet ve Hareket",
+          "subtopic": "Bir boyutta ivmeli hareket (ileri)",
+          "learning_order": 3,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-004",
+          "topic": "Kuvvet ve Hareket",
+          "subtopic": "İki boyutta hareket ve atışlar",
+          "learning_order": 4,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-005",
+          "topic": "Kuvvet ve Hareket",
+          "subtopic": "Newton yasaları ve eğik düzlem",
+          "learning_order": 5,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-006",
+          "topic": "Kuvvet ve Hareket",
+          "subtopic": "Dairesel hareket",
+          "learning_order": 6,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-007",
+          "topic": "Enerji ve Momentum",
+          "subtopic": "İş-enerji teoremi",
+          "learning_order": 7,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-008",
+          "topic": "Enerji ve Momentum",
+          "subtopic": "Yay ve esneklik enerjisi",
+          "learning_order": 8,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-009",
+          "topic": "Enerji ve Momentum",
+          "subtopic": "Momentum korunumu ve patlamalar",
+          "learning_order": 9,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-010",
+          "topic": "Basit Harmonik Hareket",
+          "subtopic": "Basit harmonik hareket kavramları",
+          "learning_order": 10,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-011",
+          "topic": "Basit Harmonik Hareket",
+          "subtopic": "Yay ve sarkaç",
+          "learning_order": 11,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-012",
+          "topic": "Dönme Hareketi",
+          "subtopic": "Açısal büyüklükler",
+          "learning_order": 12,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-013",
+          "topic": "Dönme Hareketi",
+          "subtopic": "Tork ve denge",
+          "learning_order": 13,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-014",
+          "topic": "Dönme Hareketi",
+          "subtopic": "Eylemsizlik momenti ve açısal momentum",
+          "learning_order": 14,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-015",
+          "topic": "Elektrostatik",
+          "subtopic": "Coulomb yasası ve süperpozisyon",
+          "learning_order": 15,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-016",
+          "topic": "Elektrostatik",
+          "subtopic": "Elektrik alan ve potansiyel (ileri)",
+          "learning_order": 16,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-017",
+          "topic": "Elektrostatik",
+          "subtopic": "Sığaçlar (kondansatörler)",
+          "learning_order": 17,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-018",
+          "topic": "Elektrik Akımı ve Devreler",
+          "subtopic": "Ohm yasası, direnç ve EMK",
+          "learning_order": 18,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-019",
+          "topic": "Elektrik Akımı ve Devreler",
+          "subtopic": "Seri-paralel devreler",
+          "learning_order": 19,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-020",
+          "topic": "Manyetizma",
+          "subtopic": "Akımın manyetik alanı",
+          "learning_order": 20,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-021",
+          "topic": "Manyetizma",
+          "subtopic": "Manyetik kuvvet",
+          "learning_order": 21,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-022",
+          "topic": "Manyetizma",
+          "subtopic": "İndüksiyon ve Lenz yasası",
+          "learning_order": 22,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-023",
+          "topic": "Dalgalar (İleri)",
+          "subtopic": "Dalga hareketi ve girişim",
+          "learning_order": 23,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-024",
+          "topic": "Dalgalar (İleri)",
+          "subtopic": "Ses, deprem ve elektromanyetik dalgalar",
+          "learning_order": 24,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-025",
+          "topic": "Optik (İleri)",
+          "subtopic": "Küresel aynalar",
+          "learning_order": 25,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-026",
+          "topic": "Optik (İleri)",
+          "subtopic": "Mercekler ve görüntü",
+          "learning_order": 26,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-027",
+          "topic": "Optik (İleri)",
+          "subtopic": "Kırılma (ileri) ve prizma",
+          "learning_order": 27,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-028",
+          "topic": "Optik (İleri)",
+          "subtopic": "Girişim, kırınım ve polarizasyon",
+          "learning_order": 28,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-029",
+          "topic": "Modern Fizik",
+          "subtopic": "Fotoelektrik olay",
+          "learning_order": 29,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-030",
+          "topic": "Modern Fizik",
+          "subtopic": "Compton olayı ve de Broglie",
+          "learning_order": 30,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-031",
+          "topic": "Modern Fizik",
+          "subtopic": "Atom modelleri ve spektrumlar",
+          "learning_order": 31,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Fizik/topics.json"
+        },
+        {
+          "id": "AYT-FIZ-032",
+          "topic": "Modern Fizik",
+          "subtopic": "Radyoaktivite ve nükleer fizik",
+          "learning_order": 32,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Fizik/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Kimya",
+      "code": "KIM",
+      "topic_count": 29,
+      "learning_order_range": [
+        1,
+        29
+      ],
+      "files": {
+        "topics": "AYT/Kimya/topics.json",
+        "learning_objectives": "AYT/Kimya/learning_objectives.json",
+        "prerequisites": "AYT/Kimya/prerequisites.json",
+        "exam_analysis": "AYT/Kimya/exam_analysis.json",
+        "course_guide": "AYT/Kimya/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "AYT-KIM-001",
+          "topic": "Modern Atom Teorisi",
+          "subtopic": "Kuantum sayıları ve orbitaller",
+          "learning_order": 1,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-002",
+          "topic": "Modern Atom Teorisi",
+          "subtopic": "Elektron dizilimi",
+          "learning_order": 2,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-003",
+          "topic": "Modern Atom Teorisi",
+          "subtopic": "Periyodik özelliklerin değişimi",
+          "learning_order": 3,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-004",
+          "topic": "Modern Atom Teorisi",
+          "subtopic": "İyonlaşma enerjisi ve istisnalar",
+          "learning_order": 4,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-005",
+          "topic": "Gazlar",
+          "subtopic": "Gaz yasaları (ileri)",
+          "learning_order": 5,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-006",
+          "topic": "Gazlar",
+          "subtopic": "İdeal gaz denklemi",
+          "learning_order": 6,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-007",
+          "topic": "Gazlar",
+          "subtopic": "Gaz karışımları ve kısmi basınç",
+          "learning_order": 7,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-008",
+          "topic": "Gazlar",
+          "subtopic": "Gerçek gazlar ve difüzyon",
+          "learning_order": 8,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-009",
+          "topic": "Sıvı Çözeltiler ve Çözünürlük",
+          "subtopic": "Çözelti türleri ve derişim",
+          "learning_order": 9,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-010",
+          "topic": "Sıvı Çözeltiler ve Çözünürlük",
+          "subtopic": "Koligatif özellikler",
+          "learning_order": 10,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-011",
+          "topic": "Sıvı Çözeltiler ve Çözünürlük",
+          "subtopic": "Çözünürlük dengesi",
+          "learning_order": 11,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-012",
+          "topic": "Kimyasal Tepkimelerde Enerji",
+          "subtopic": "Tepkime entalpisi",
+          "learning_order": 12,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-013",
+          "topic": "Kimyasal Tepkimelerde Enerji",
+          "subtopic": "Hess yasası ve bağ enerjisi",
+          "learning_order": 13,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-014",
+          "topic": "Kimyasal Tepkimelerde Enerji",
+          "subtopic": "Enerji diyagramları ve aktifleşme",
+          "learning_order": 14,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-015",
+          "topic": "Kimyasal Tepkimelerde Hız",
+          "subtopic": "Tepkime hızı ve hız ifadesi",
+          "learning_order": 15,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-016",
+          "topic": "Kimyasal Tepkimelerde Hız",
+          "subtopic": "Hızı etkileyen faktörler",
+          "learning_order": 16,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-017",
+          "topic": "Kimyasal Tepkimelerde Hız",
+          "subtopic": "Tepkime mekanizması ve katalizör",
+          "learning_order": 17,
+          "importance": "orta",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-018",
+          "topic": "Kimyasal Denge",
+          "subtopic": "Denge kavramı ve denge sabiti",
+          "learning_order": 18,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-019",
+          "topic": "Kimyasal Denge",
+          "subtopic": "Le Chatelier ilkesi",
+          "learning_order": 19,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-020",
+          "topic": "Kimyasal Denge",
+          "subtopic": "Asit-baz dengesi (Ka, Kb)",
+          "learning_order": 20,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-021",
+          "topic": "Kimyasal Denge",
+          "subtopic": "Çözünürlük çarpımı (Kçç)",
+          "learning_order": 21,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-022",
+          "topic": "Elektrokimya",
+          "subtopic": "Redoks tepkimeleri",
+          "learning_order": 22,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-023",
+          "topic": "Elektrokimya",
+          "subtopic": "Elektrokimyasal hücreler ve elektroliz",
+          "learning_order": 23,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-024",
+          "topic": "Organik Kimyaya Giriş",
+          "subtopic": "Karbonun özellikleri ve hibritleşme",
+          "learning_order": 24,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-025",
+          "topic": "Organik Kimyaya Giriş",
+          "subtopic": "Hidrokarbonlar: alkanlar",
+          "learning_order": 25,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-026",
+          "topic": "Organik Kimyaya Giriş",
+          "subtopic": "Alkenler ve alkinler",
+          "learning_order": 26,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-027",
+          "topic": "Organik Kimyaya Giriş",
+          "subtopic": "Alkoller ve eterler",
+          "learning_order": 27,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-028",
+          "topic": "Organik Kimyaya Giriş",
+          "subtopic": "Karbonil bileşikleri",
+          "learning_order": 28,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Kimya/topics.json"
+        },
+        {
+          "id": "AYT-KIM-029",
+          "topic": "Organik Kimyaya Giriş",
+          "subtopic": "Esterler, aminler ve polimerler",
+          "learning_order": 29,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Kimya/topics.json"
+        }
+      ]
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Biyoloji",
+      "code": "BIY",
+      "topic_count": 34,
+      "learning_order_range": [
+        1,
+        34
+      ],
+      "files": {
+        "topics": "AYT/Biyoloji/topics.json",
+        "learning_objectives": "AYT/Biyoloji/learning_objectives.json",
+        "prerequisites": "AYT/Biyoloji/prerequisites.json",
+        "exam_analysis": "AYT/Biyoloji/exam_analysis.json",
+        "course_guide": "AYT/Biyoloji/course_guide.md"
+      },
+      "topics": [
+        {
+          "id": "AYT-BIY-001",
+          "topic": "Sinir Sistemi",
+          "subtopic": "Nöron yapısı ve impuls iletimi",
+          "learning_order": 1,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-002",
+          "topic": "Sinir Sistemi",
+          "subtopic": "Sinir sisteminin bölümleri",
+          "learning_order": 2,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-003",
+          "topic": "Sinir Sistemi",
+          "subtopic": "Beyin, omurilik ve refleks",
+          "learning_order": 3,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-004",
+          "topic": "Endokrin Sistem",
+          "subtopic": "Hormon kavramı ve hipofiz",
+          "learning_order": 4,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-005",
+          "topic": "Endokrin Sistem",
+          "subtopic": "Tiroid, adrenal ve pankreas",
+          "learning_order": 5,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-006",
+          "topic": "Endokrin Sistem",
+          "subtopic": "Hormonların etki mekanizmaları",
+          "learning_order": 6,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-007",
+          "topic": "Duyu Organları",
+          "subtopic": "Göz ve görme",
+          "learning_order": 7,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-008",
+          "topic": "Duyu Organları",
+          "subtopic": "Kulak, işitme ve denge",
+          "learning_order": 8,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-009",
+          "topic": "Duyu Organları",
+          "subtopic": "Deri, dil ve burun",
+          "learning_order": 9,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-010",
+          "topic": "Destek ve Hareket Sistemi",
+          "subtopic": "Kemik, kıkırdak ve iskelet",
+          "learning_order": 10,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-011",
+          "topic": "Destek ve Hareket Sistemi",
+          "subtopic": "Kaslar ve kasılma",
+          "learning_order": 11,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-012",
+          "topic": "Sindirim Sistemi",
+          "subtopic": "Sindirim kanalı ve organları",
+          "learning_order": 12,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-013",
+          "topic": "Sindirim Sistemi",
+          "subtopic": "Sindirim enzimleri, emilim ve sağlık",
+          "learning_order": 13,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-014",
+          "topic": "Dolaşım ve Bağışıklık",
+          "subtopic": "Kalp ve damarlar",
+          "learning_order": 14,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-015",
+          "topic": "Dolaşım ve Bağışıklık",
+          "subtopic": "Kan, kan hücreleri ve grupları",
+          "learning_order": 15,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-016",
+          "topic": "Dolaşım ve Bağışıklık",
+          "subtopic": "Lenf sistemi",
+          "learning_order": 16,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-017",
+          "topic": "Dolaşım ve Bağışıklık",
+          "subtopic": "Bağışıklık ve aşı",
+          "learning_order": 17,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-018",
+          "topic": "Solunum Sistemi",
+          "subtopic": "Solunum organları ve gaz değişimi",
+          "learning_order": 18,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-019",
+          "topic": "Solunum Sistemi",
+          "subtopic": "Solunumun düzenlenmesi",
+          "learning_order": 19,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-020",
+          "topic": "Boşaltım Sistemi",
+          "subtopic": "Böbrek ve idrar oluşumu",
+          "learning_order": 20,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-021",
+          "topic": "Boşaltım Sistemi",
+          "subtopic": "Boşaltımın düzenlenmesi",
+          "learning_order": 21,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-022",
+          "topic": "Üreme ve Gelişme",
+          "subtopic": "Üreme sistemleri",
+          "learning_order": 22,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-023",
+          "topic": "Üreme ve Gelişme",
+          "subtopic": "Gametogenez ve döllenme",
+          "learning_order": 23,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-024",
+          "topic": "Üreme ve Gelişme",
+          "subtopic": "Embriyonik gelişme",
+          "learning_order": 24,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-025",
+          "topic": "Komünite ve Popülasyon Ekolojisi",
+          "subtopic": "Popülasyon dinamiği",
+          "learning_order": 25,
+          "importance": "yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-026",
+          "topic": "Komünite ve Popülasyon Ekolojisi",
+          "subtopic": "Komünite ve süksesyon",
+          "learning_order": 26,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-027",
+          "topic": "Nükleik Asitler ve Protein Sentezi",
+          "subtopic": "DNA ve RNA yapısı",
+          "learning_order": 27,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-028",
+          "topic": "Nükleik Asitler ve Protein Sentezi",
+          "subtopic": "Replikasyon ve transkripsiyon",
+          "learning_order": 28,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-029",
+          "topic": "Nükleik Asitler ve Protein Sentezi",
+          "subtopic": "Translasyon ve genetik şifre",
+          "learning_order": 29,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-030",
+          "topic": "Genetik Mühendisliği ve Biyoteknoloji",
+          "subtopic": "Gen klonlama ve PCR",
+          "learning_order": 30,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-031",
+          "topic": "Genetik Mühendisliği ve Biyoteknoloji",
+          "subtopic": "Biyoteknoloji uygulamaları",
+          "learning_order": 31,
+          "importance": "orta",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-032",
+          "topic": "Bitki Biyolojisi",
+          "subtopic": "Bitki dokuları ve organları",
+          "learning_order": 32,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "orta",
+          "estimated_learning_time": "4 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-033",
+          "topic": "Bitki Biyolojisi",
+          "subtopic": "Fotosentez",
+          "learning_order": 33,
+          "importance": "cok_yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "5 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        },
+        {
+          "id": "AYT-BIY-034",
+          "topic": "Bitki Biyolojisi",
+          "subtopic": "Bitkilerde taşıma ve su dengesi",
+          "learning_order": 34,
+          "importance": "yuksek",
+          "estimated_difficulty": "zor",
+          "estimated_learning_time": "3 saat",
+          "file": "AYT/Biyoloji/topics.json"
+        }
+      ]
+    }
+  ]
+}

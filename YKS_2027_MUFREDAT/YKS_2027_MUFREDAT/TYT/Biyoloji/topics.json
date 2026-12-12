@@ -1,0 +1,966 @@
+[
+  {
+    "id": "TYT-BIY-001",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Canlıların Ortak Özellikleri",
+    "topic": "Canlıların Ortak Özellikleri",
+    "subtopic": "Biyolojinin alt dalları ve bilimsel yöntem",
+    "learning_order": 1,
+    "prerequisites": [],
+    "next_topics": [
+      "TYT-BIY-002"
+    ],
+    "learning_objectives": [
+      "bir biyolojik araştırmanın değişkenlerini belirler"
+    ],
+    "required_skills": [
+      "bilimsel yöntem basamaklarını uygulama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Biyolojinin alt dalları ve bilimsel yöntem konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir biyolojik araştırmanın değişkenlerini belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-002",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Canlıların Ortak Özellikleri",
+    "topic": "Canlıların Ortak Özellikleri",
+    "subtopic": "Canlıların ortak özellikleri",
+    "learning_order": 2,
+    "prerequisites": [
+      "TYT-BIY-001"
+    ],
+    "next_topics": [
+      "TYT-BIY-003"
+    ],
+    "learning_objectives": [
+      "bir varlığın canlı olup olmadığını ortak özelliklerle gerekçelendirir"
+    ],
+    "required_skills": [
+      "canlılık özelliklerini örneklerle açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Canlıların ortak özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir varlığın canlı olup olmadığını ortak özelliklerle gerekçelendirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-003",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Temel Bileşikler",
+    "topic": "Temel Bileşikler",
+    "subtopic": "İnorganik bileşikler: su ve mineraller",
+    "learning_order": 3,
+    "prerequisites": [
+      "TYT-BIY-002"
+    ],
+    "next_topics": [
+      "TYT-BIY-004"
+    ],
+    "learning_objectives": [
+      "suyun fiziksel-kimyasal özelliklerinin canlılığa katkısını açıklar"
+    ],
+    "required_skills": [
+      "suyun canlılar için önemini açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İnorganik bileşikler: su ve mineraller konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Suyun fiziksel-kimyasal özelliklerinin canlılığa katkısını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-004",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Temel Bileşikler",
+    "topic": "Temel Bileşikler",
+    "subtopic": "Karbonhidratlar",
+    "learning_order": 4,
+    "prerequisites": [
+      "TYT-BIY-003"
+    ],
+    "next_topics": [
+      "TYT-BIY-005"
+    ],
+    "learning_objectives": [
+      "karbonhidrat çeşitlerini ve işlevlerini ayırt eder"
+    ],
+    "required_skills": [
+      "karbonhidratları sınıflandırma"
+    ],
+    "formulas": [
+      "C₆H₁₂O₆"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Karbonhidratlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Karbonhidrat çeşitlerini ve işlevlerini ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-005",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Temel Bileşikler",
+    "topic": "Temel Bileşikler",
+    "subtopic": "Lipitler",
+    "learning_order": 5,
+    "prerequisites": [
+      "TYT-BIY-004"
+    ],
+    "next_topics": [
+      "TYT-BIY-006"
+    ],
+    "learning_objectives": [
+      "doymuş-doymamış yağ asitlerini karşılaştırır"
+    ],
+    "required_skills": [
+      "lipitleri sınıflandırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Lipitler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Doymuş-doymamış yağ asitlerini karşılaştırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-006",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Temel Bileşikler",
+    "topic": "Temel Bileşikler",
+    "subtopic": "Proteinler",
+    "learning_order": 6,
+    "prerequisites": [
+      "TYT-BIY-005"
+    ],
+    "next_topics": [
+      "TYT-BIY-007"
+    ],
+    "learning_objectives": [
+      "proteinlerin üç boyutlu yapısının bozulmasını (denatürasyon) açıklar"
+    ],
+    "required_skills": [
+      "protein yapısını ve bağlarını açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Proteinler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Proteinlerin üç boyutlu yapısının bozulmasını (denatürasyon) açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-007",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Temel Bileşikler",
+    "topic": "Temel Bileşikler",
+    "subtopic": "Enzimler",
+    "learning_order": 7,
+    "prerequisites": [
+      "TYT-BIY-006"
+    ],
+    "next_topics": [
+      "TYT-BIY-008"
+    ],
+    "learning_objectives": [
+      "sıcaklık ve pH'ın enzim etkinliğine etkisini grafikle açıklar"
+    ],
+    "required_skills": [
+      "enzim çalışmasını etkileyen faktörleri yorumlama"
+    ],
+    "formulas": [
+      "enzim + substrat ⇌ enzim-substrat kompleksi"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Enzimler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sıcaklık ve pH'ın enzim etkinliğine etkisini grafikle açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-008",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Hücre",
+    "topic": "Hücre",
+    "subtopic": "Hücre kuramı ve hücre çeşitleri",
+    "learning_order": 8,
+    "prerequisites": [
+      "TYT-BIY-007"
+    ],
+    "next_topics": [
+      "TYT-BIY-009"
+    ],
+    "learning_objectives": [
+      "prokaryot ve ökaryot hücrelerin farklarını listeler"
+    ],
+    "required_skills": [
+      "prokaryot ve ökaryot hücreyi karşılaştırma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Hücre kuramı ve hücre çeşitleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Prokaryot ve ökaryot hücrelerin farklarını listeler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-009",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Hücre",
+    "topic": "Hücre",
+    "subtopic": "Hücre zarı ve madde geçişi",
+    "learning_order": 9,
+    "prerequisites": [
+      "TYT-BIY-008"
+    ],
+    "next_topics": [
+      "TYT-BIY-010"
+    ],
+    "learning_objectives": [
+      "bir maddenin zardan hangi yolla geçtiğini belirler"
+    ],
+    "required_skills": [
+      "taşıma türlerini ayırt etme",
+      "ozmoz problemi çözme"
+    ],
+    "formulas": [
+      "su potansiyeli"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Hücre zarı ve madde geçişi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir maddenin zardan hangi yolla geçtiğini belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-010",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Hücre",
+    "topic": "Hücre",
+    "subtopic": "Sitoplazma ve organeller",
+    "learning_order": 10,
+    "prerequisites": [
+      "TYT-BIY-009"
+    ],
+    "next_topics": [
+      "TYT-BIY-011"
+    ],
+    "learning_objectives": [
+      "bir organelin işlevini ve hangi hücrelerde yoğun olduğunu açıklar"
+    ],
+    "required_skills": [
+      "organellerin işlevlerini eşleştirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Sitoplazma ve organeller konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir organelin işlevini ve hangi hücrelerde yoğun olduğunu açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-011",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Hücre",
+    "topic": "Hücre",
+    "subtopic": "Çekirdek ve kalıtım materyali",
+    "learning_order": 11,
+    "prerequisites": [
+      "TYT-BIY-010"
+    ],
+    "next_topics": [
+      "TYT-BIY-012"
+    ],
+    "learning_objectives": [
+      "DNA'nın çekirdekte kromozom olarak paketlenmesini açıklar"
+    ],
+    "required_skills": [
+      "kromozom yapısını açıklama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Çekirdek ve kalıtım materyali konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "DNA'nın çekirdekte kromozom olarak paketlenmesini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-012",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Hücre Bölünmeleri",
+    "topic": "Hücre Bölünmeleri",
+    "subtopic": "Mitoz bölünme",
+    "learning_order": 12,
+    "prerequisites": [
+      "TYT-BIY-011"
+    ],
+    "next_topics": [
+      "TYT-BIY-013"
+    ],
+    "learning_objectives": [
+      "mitozun evrelerini ve sonucunu açıklar"
+    ],
+    "required_skills": [
+      "mitozun evrelerini sıralama"
+    ],
+    "formulas": [
+      "2n → 2n"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Mitoz bölünme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Mitozun evrelerini ve sonucunu açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-013",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Hücre Bölünmeleri",
+    "topic": "Hücre Bölünmeleri",
+    "subtopic": "Mayoz bölünme",
+    "learning_order": 13,
+    "prerequisites": [
+      "TYT-BIY-012"
+    ],
+    "next_topics": [
+      "TYT-BIY-014"
+    ],
+    "learning_objectives": [
+      "crossing-over ve bağımsız dağılımın çeşitliliğe katkısını açıklar"
+    ],
+    "required_skills": [
+      "mayoz evrelerini karşılaştırma",
+      "genetik çeşitliliği açıklama"
+    ],
+    "formulas": [
+      "2n → n"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Mayoz bölünme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Crossing-over ve bağımsız dağılımın çeşitliliğe katkısını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-014",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Hücre Bölünmeleri",
+    "topic": "Hücre Bölünmeleri",
+    "subtopic": "Eşeyli ve eşeysiz üreme",
+    "learning_order": 14,
+    "prerequisites": [
+      "TYT-BIY-013"
+    ],
+    "next_topics": [
+      "TYT-BIY-015"
+    ],
+    "learning_objectives": [
+      "canlı örnekleri üzerinden üreme tipini belirler"
+    ],
+    "required_skills": [
+      "üreme çeşitlerini karşılaştırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Eşeyli ve eşeysiz üreme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Canlı örnekleri üzerinden üreme tipini belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-015",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Kalıtım",
+    "topic": "Kalıtım",
+    "subtopic": "Mendel genetiği",
+    "learning_order": 15,
+    "prerequisites": [
+      "TYT-BIY-014"
+    ],
+    "next_topics": [
+      "TYT-BIY-016"
+    ],
+    "learning_objectives": [
+      "tek karakter için genotip ve fenotip oranlarını bulur"
+    ],
+    "required_skills": [
+      "genotip-fenotip ilişkisini kurma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Mendel genetiği konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Tek karakter için genotip ve fenotip oranlarını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-016",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Kalıtım",
+    "topic": "Kalıtım",
+    "subtopic": "Çaprazlamalar",
+    "learning_order": 16,
+    "prerequisites": [
+      "TYT-BIY-015"
+    ],
+    "next_topics": [
+      "TYT-BIY-017"
+    ],
+    "learning_objectives": [
+      "dihibrit çaprazlamada fenotip oranlarını hesaplar"
+    ],
+    "required_skills": [
+      "çaprazlama yapma",
+      "oran hesaplama"
+    ],
+    "formulas": [
+      "9:3:3:1 (dihibrit)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Çaprazlamalar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dihibrit çaprazlamada fenotip oranlarını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-017",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Kalıtım",
+    "topic": "Kalıtım",
+    "subtopic": "Eş baskınlık, çok alellilik ve kan grupları",
+    "learning_order": 17,
+    "prerequisites": [
+      "TYT-BIY-016"
+    ],
+    "next_topics": [
+      "TYT-BIY-018"
+    ],
+    "learning_objectives": [
+      "verilen ebeveynlerin çocuklarının kan grubu olasılıklarını bulur"
+    ],
+    "required_skills": [
+      "kan grubu çaprazlaması yapma"
+    ],
+    "formulas": [
+      "IA, IB, i alelleri"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Eş baskınlık, çok alellilik ve kan grupları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen ebeveynlerin çocuklarının kan grubu olasılıklarını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-018",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Kalıtım",
+    "topic": "Kalıtım",
+    "subtopic": "Soy ağacı ve kalıtsal hastalıklar",
+    "learning_order": 18,
+    "prerequisites": [
+      "TYT-BIY-017"
+    ],
+    "next_topics": [
+      "TYT-BIY-019"
+    ],
+    "learning_objectives": [
+      "soy ağacına bakarak kalıtım modelini belirler"
+    ],
+    "required_skills": [
+      "soy ağacından kalıtım tipini çıkarma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Soy ağacı ve kalıtsal hastalıklar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Soy ağacına bakarak kalıtım modelini belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-019",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Ekosistem Ekolojisi",
+    "topic": "Ekosistem Ekolojisi",
+    "subtopic": "Ekosistemin bileşenleri",
+    "learning_order": 19,
+    "prerequisites": [
+      "TYT-BIY-018"
+    ],
+    "next_topics": [
+      "TYT-BIY-020"
+    ],
+    "learning_objectives": [
+      "ekosistemin canlı ve cansız bileşenlerini örneklendirir"
+    ],
+    "required_skills": [
+      "ekolojik kavramları hiyerarşik sıralama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Ekosistemin bileşenleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Ekosistemin canlı ve cansız bileşenlerini örneklendirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-020",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Ekosistem Ekolojisi",
+    "topic": "Ekosistem Ekolojisi",
+    "subtopic": "Enerji akışı ve besin zinciri",
+    "learning_order": 20,
+    "prerequisites": [
+      "TYT-BIY-019"
+    ],
+    "next_topics": [
+      "TYT-BIY-021"
+    ],
+    "learning_objectives": [
+      "besin zincirindeki enerji kaybını açıklar"
+    ],
+    "required_skills": [
+      "besin ağı çizme",
+      "enerji kaybını yorumlama"
+    ],
+    "formulas": [
+      "%10 kuralı"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Enerji akışı ve besin zinciri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Besin zincirindeki enerji kaybını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-021",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Ekosistem Ekolojisi",
+    "topic": "Ekosistem Ekolojisi",
+    "subtopic": "Madde döngüleri",
+    "learning_order": 21,
+    "prerequisites": [
+      "TYT-BIY-020"
+    ],
+    "next_topics": [
+      "TYT-BIY-022"
+    ],
+    "learning_objectives": [
+      "karbon ve azot döngüsünün canlılar için önemini açıklar"
+    ],
+    "required_skills": [
+      "madde döngülerini şema üzerinde açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Madde döngüleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Karbon ve azot döngüsünün canlılar için önemini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-022",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Ekosistem Ekolojisi",
+    "topic": "Ekosistem Ekolojisi",
+    "subtopic": "Popülasyon dinamiği ve çevre sorunları",
+    "learning_order": 22,
+    "prerequisites": [
+      "TYT-BIY-021"
+    ],
+    "next_topics": [
+      "TYT-BIY-023"
+    ],
+    "learning_objectives": [
+      "taşıma kapasitesinin popülasyon büyümesine etkisini açıklar"
+    ],
+    "required_skills": [
+      "popülasyon grafiği yorumlama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Popülasyon dinamiği ve çevre sorunları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Taşıma kapasitesinin popülasyon büyümesine etkisini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-023",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Güncel Çevre Sorunları",
+    "topic": "Güncel Çevre Sorunları",
+    "subtopic": "Küresel ısınma ve biyolojik çeşitlilik",
+    "learning_order": 23,
+    "prerequisites": [
+      "TYT-BIY-022"
+    ],
+    "next_topics": [
+      "TYT-BIY-024"
+    ],
+    "learning_objectives": [
+      "insan faaliyetlerinin biyoçeşitliliğe etkisini örneklerle açıklar"
+    ],
+    "required_skills": [
+      "çevre sorunlarının biyoçeşitliliğe etkisini açıklama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Küresel ısınma ve biyolojik çeşitlilik konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İnsan faaliyetlerinin biyoçeşitliliğe etkisini örneklerle açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-024",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Canlıların Sınıflandırılması",
+    "topic": "Canlıların Sınıflandırılması",
+    "subtopic": "Sınıflandırmanın temelleri ve ikili adlandırma",
+    "learning_order": 24,
+    "prerequisites": [
+      "TYT-BIY-023"
+    ],
+    "next_topics": [
+      "TYT-BIY-025"
+    ],
+    "learning_objectives": [
+      "bilimsel adlandırma kurallarını uygular"
+    ],
+    "required_skills": [
+      "canlıyı taksonomik basamaklara yerleştirme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Sınıflandırmanın temelleri ve ikili adlandırma konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bilimsel adlandırma kurallarını uygular.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-025",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Canlıların Sınıflandırılması",
+    "topic": "Canlıların Sınıflandırılması",
+    "subtopic": "Bakteriler, arkeler ve protistler",
+    "learning_order": 25,
+    "prerequisites": [
+      "TYT-BIY-024"
+    ],
+    "next_topics": [
+      "TYT-BIY-026"
+    ],
+    "learning_objectives": [
+      "bakteri, arke ve protistlerin temel özelliklerini ayırt eder"
+    ],
+    "required_skills": [
+      "prokaryot grupları karşılaştırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Bakteriler, arkeler ve protistler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bakteri, arke ve protistlerin temel özelliklerini ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-026",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Canlıların Sınıflandırılması",
+    "topic": "Canlıların Sınıflandırılması",
+    "subtopic": "Mantarlar ve bitkiler",
+    "learning_order": 26,
+    "prerequisites": [
+      "TYT-BIY-025"
+    ],
+    "next_topics": [
+      "TYT-BIY-027"
+    ],
+    "learning_objectives": [
+      "mantarların ve bitkilerin sınıflandırılmasını açıklar"
+    ],
+    "required_skills": [
+      "mantar ve bitki gruplarını karşılaştırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Mantarlar ve bitkiler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Mantarların ve bitkilerin sınıflandırılmasını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-BIY-027",
+    "course": "Biyoloji",
+    "exam_type": "TYT",
+    "category": "Canlıların Sınıflandırılması",
+    "topic": "Canlıların Sınıflandırılması",
+    "subtopic": "Hayvanlar ve virüsler",
+    "learning_order": 27,
+    "prerequisites": [
+      "TYT-BIY-026"
+    ],
+    "next_topics": [
+      "AYT-BIY-001"
+    ],
+    "learning_objectives": [
+      "virüslerin canlılık tartışmasındaki yerini gerekçelendirir"
+    ],
+    "required_skills": [
+      "hayvan gruplarını karşılaştırma",
+      "virüslerin özelliklerini açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Hayvanlar ve virüsler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Virüslerin canlılık tartışmasındaki yerini gerekçelendirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

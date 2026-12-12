@@ -1,0 +1,284 @@
+{
+  "TYT-KIM-001": {
+    "onceki_konular": [],
+    "sonraki_konular": [
+      "TYT-KIM-002"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu dersin giriş konusudur; kendisinden önce gelen zorunlu bir ön koşul bulunmaz."
+  },
+  "TYT-KIM-002": {
+    "onceki_konular": [
+      "TYT-KIM-001"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kimyanın alt dalları ve uğraş alanları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-003": {
+    "onceki_konular": [
+      "TYT-KIM-002"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Laboratuvar güvenliği ve malzemeler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-004": {
+    "onceki_konular": [
+      "TYT-KIM-003"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Bilimsel yöntem ve ölçüm konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-005": {
+    "onceki_konular": [
+      "TYT-KIM-004"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-006"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): Radyoaktivite ve nükleer fizik",
+      "Matematik (TYT): Üslü sayılar ve özellikleri"
+    ],
+    "neden_bu_sirada": "Bu konu, Atom modelleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): Radyoaktivite ve nükleer fizik; Matematik (TYT): Üslü sayılar ve özellikleri."
+  },
+  "TYT-KIM-006": {
+    "onceki_konular": [
+      "TYT-KIM-005"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-007"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Atomun yapısı ve tanecikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-007": {
+    "onceki_konular": [
+      "TYT-KIM-006"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-008"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Periyodik tablo ve yerleşim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-008": {
+    "onceki_konular": [
+      "TYT-KIM-007"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-009"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Elektriklenme ve Coulomb yasası"
+    ],
+    "neden_bu_sirada": "Bu konu, Periyodik özellikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Elektriklenme ve Coulomb yasası."
+  },
+  "TYT-KIM-009": {
+    "onceki_konular": [
+      "TYT-KIM-008"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-010"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (TYT): Proteinler"
+    ],
+    "neden_bu_sirada": "Bu konu, İyonik bağ konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (TYT): Proteinler."
+  },
+  "TYT-KIM-010": {
+    "onceki_konular": [
+      "TYT-KIM-009"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kovalent bağ konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-011": {
+    "onceki_konular": [
+      "TYT-KIM-010"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-012"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (TYT): İnorganik bileşikler: su ve mineraller"
+    ],
+    "neden_bu_sirada": "Bu konu, Metalik bağ konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (TYT): İnorganik bileşikler: su ve mineraller."
+  },
+  "TYT-KIM-012": {
+    "onceki_konular": [
+      "TYT-KIM-011"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-013"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Zayıf etkileşimler ve hidrojen bağı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-013": {
+    "onceki_konular": [
+      "TYT-KIM-012"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-014"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (TYT): Isı alışverişi ve öz ısı"
+    ],
+    "neden_bu_sirada": "Bu konu, Katı, sıvı ve gazların özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (TYT): Isı alışverişi ve öz ısı."
+  },
+  "TYT-KIM-014": {
+    "onceki_konular": [
+      "TYT-KIM-013"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-015"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Doğru ve ters orantı",
+      "Geometri (TYT): Silindir, koni ve küre",
+      "Fizik (TYT): Basınç kavramı"
+    ],
+    "neden_bu_sirada": "Bu konu, Hal değişimleri ve ısı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Doğru ve ters orantı; Geometri (TYT): Silindir, koni ve küre; Fizik (TYT): Basınç kavramı."
+  },
+  "TYT-KIM-015": {
+    "onceki_konular": [
+      "TYT-KIM-014"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-016"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Fotosentez"
+    ],
+    "neden_bu_sirada": "Bu konu, Gazlar ve gaz yasaları (temel) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Fotosentez."
+  },
+  "TYT-KIM-016": {
+    "onceki_konular": [
+      "TYT-KIM-015"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-017"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (AYT): İdeal gaz denklemi",
+      "Matematik (TYT): Oran ve orantı"
+    ],
+    "neden_bu_sirada": "Bu konu, Kütlenin korunumu ve sabit oranlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (AYT): İdeal gaz denklemi; Matematik (TYT): Oran ve orantı."
+  },
+  "TYT-KIM-017": {
+    "onceki_konular": [
+      "TYT-KIM-016"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Mol kavramı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-018": {
+    "onceki_konular": [
+      "TYT-KIM-017"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kimyasal denklemler ve denkleştirme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-019": {
+    "onceki_konular": [
+      "TYT-KIM-018"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Mol hesaplamaları (stokiyometri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-020": {
+    "onceki_konular": [
+      "TYT-KIM-019"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sınırlayıcı bileşen ve yüzde verim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-021": {
+    "onceki_konular": [
+      "TYT-KIM-020"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-022"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (TYT): Hücre zarı ve madde geçişi"
+    ],
+    "neden_bu_sirada": "Bu konu, Homojen ve heterojen karışımlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (TYT): Hücre zarı ve madde geçişi."
+  },
+  "TYT-KIM-022": {
+    "onceki_konular": [
+      "TYT-KIM-021"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çözünürlük ve derişim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-023": {
+    "onceki_konular": [
+      "TYT-KIM-022"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Ayırma yöntemleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-024": {
+    "onceki_konular": [
+      "TYT-KIM-023"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-025"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (TYT): Enzimler"
+    ],
+    "neden_bu_sirada": "Bu konu, Asit-baz tanımları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (TYT): Enzimler."
+  },
+  "TYT-KIM-025": {
+    "onceki_konular": [
+      "TYT-KIM-024"
+    ],
+    "sonraki_konular": [
+      "TYT-KIM-026"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, pH ve indikatörler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-KIM-026": {
+    "onceki_konular": [
+      "TYT-KIM-025"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-001"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Tuzlar ve nötrleşme tepkimeleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

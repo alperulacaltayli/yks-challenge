@@ -1,0 +1,558 @@
+{
+  "AYT-FIZ-001": {
+    "kavramlar": [
+      "vektör",
+      "bileşen",
+      "bileşke",
+      "birim vektör"
+    ],
+    "beceriler": [
+      "vektörleri bileşenlerine ayırma",
+      "bileşke vektör bulma"
+    ],
+    "formuller_kurallar": [
+      "R_x=ΣF_x",
+      "R_y=ΣF_y",
+      "R=√(R_x²+R_y²)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kuvvetleri bileşenlerine ayırıp bileşkeyi hesaplar"
+    ]
+  },
+  "AYT-FIZ-002": {
+    "kavramlar": [
+      "denge",
+      "Lami teoremi",
+      "bağ kuvveti"
+    ],
+    "beceriler": [
+      "denge problemlerini çözme"
+    ],
+    "formuller_kurallar": [
+      "Lami: F₁/sinα = F₂/sinβ = F₃/sinγ"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "üç kuvvetin etkisindeki cismin dengesini çözer"
+    ]
+  },
+  "AYT-FIZ-003": {
+    "kavramlar": [
+      "ivme",
+      "kinematik denklemler",
+      "bağıl hareket"
+    ],
+    "beceriler": [
+      "kinematik denklemleri seçip uygulama"
+    ],
+    "formuller_kurallar": [
+      "v=v₀+at",
+      "x=v₀t+½at²",
+      "v²=v₀²+2ax"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir boyutlu karmaşık hareket problemlerini çözer"
+    ]
+  },
+  "AYT-FIZ-004": {
+    "kavramlar": [
+      "yatay atış",
+      "eğik atış",
+      "menzil",
+      "maksimum yükseklik"
+    ],
+    "beceriler": [
+      "atış hareketini bileşenlere ayırma"
+    ],
+    "formuller_kurallar": [
+      "menzil = v₀²sin2θ/g",
+      "H = v₀²sin²θ/2g"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "eğik atışta menzil ve maksimum yüksekliği hesaplar"
+    ]
+  },
+  "AYT-FIZ-005": {
+    "kavramlar": [
+      "eğik düzlem",
+      "bağlı cisimler",
+      "makara sistemi"
+    ],
+    "beceriler": [
+      "eğik düzlemde kuvvet analizi",
+      "bağlı cisim problemlerini çözme"
+    ],
+    "formuller_kurallar": [
+      "F_net = mg·sinθ - f"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "eğik düzlemde ve makara sisteminde ivmeyi bulur"
+    ]
+  },
+  "AYT-FIZ-006": {
+    "kavramlar": [
+      "merkezcil ivme",
+      "merkezcil kuvvet",
+      "periyot"
+    ],
+    "beceriler": [
+      "dairesel hareket problemlerini çözme"
+    ],
+    "formuller_kurallar": [
+      "a_c = v²/r",
+      "F_c = mv²/r",
+      "v = 2πr/T"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dairesel hareket yapan cismin merkezcil kuvvetini bulur"
+    ]
+  },
+  "AYT-FIZ-007": {
+    "kavramlar": [
+      "net iş",
+      "enerji değişimi"
+    ],
+    "beceriler": [
+      "iş-enerji teoremini uygulama"
+    ],
+    "formuller_kurallar": [
+      "W_net = ΔE_k"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "net iş ile kinetik enerji değişimini ilişkilendirir"
+    ]
+  },
+  "AYT-FIZ-008": {
+    "kavramlar": [
+      "Hooke yasası",
+      "yay sabiti",
+      "esneklik potansiyeli"
+    ],
+    "beceriler": [
+      "yay kuvveti ve enerjisi hesaplama"
+    ],
+    "formuller_kurallar": [
+      "F = -k·x",
+      "E = ½kx²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "yayın depoladığı enerjiyi hesaplar"
+    ]
+  },
+  "AYT-FIZ-009": {
+    "kavramlar": [
+      "momentum korunumu",
+      "patlama",
+      "kütle merkezi"
+    ],
+    "beceriler": [
+      "patlama ve çarpışma problemlerini çözme"
+    ],
+    "formuller_kurallar": [
+      "p_ilk = p_son"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "patlama sonrası parçacıkların hızını bulur"
+    ]
+  },
+  "AYT-FIZ-010": {
+    "kavramlar": [
+      "periyot",
+      "genlik",
+      "denge noktası",
+      "geri çağırıcı kuvvet"
+    ],
+    "beceriler": [
+      "SHM grafiği yorumlama"
+    ],
+    "formuller_kurallar": [
+      "F = -kx",
+      "a = -ω²x"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "SHM yapan cismin konum, hız ve ivmesini yorumlar"
+    ]
+  },
+  "AYT-FIZ-011": {
+    "kavramlar": [
+      "yay sarkacı",
+      "basit sarkaç",
+      "periyot"
+    ],
+    "beceriler": [
+      "periyot hesaplama"
+    ],
+    "formuller_kurallar": [
+      "T_yay = 2π√(m/k)",
+      "T_sarkaç = 2π√(L/g)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "yay ve sarkacın periyodunu hesaplar"
+    ]
+  },
+  "AYT-FIZ-012": {
+    "kavramlar": [
+      "açısal yer değiştirme",
+      "açısal hız",
+      "açısal ivme"
+    ],
+    "beceriler": [
+      "açısal ve çizgisel büyüklükleri dönüştürme"
+    ],
+    "formuller_kurallar": [
+      "v = ω·r",
+      "a_t = α·r"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dönen cismin çizgisel hızını hesaplar"
+    ]
+  },
+  "AYT-FIZ-013": {
+    "kavramlar": [
+      "tork",
+      "kaldıraç",
+      "dönme dengesi"
+    ],
+    "beceriler": [
+      "tork alarak denge problemi çözme"
+    ],
+    "formuller_kurallar": [
+      "τ = F·d·sinθ",
+      "Στ = 0"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kaldıraç ve çubuk denge problemlerini çözer"
+    ]
+  },
+  "AYT-FIZ-014": {
+    "kavramlar": [
+      "eylemsizlik momenti",
+      "açısal momentum",
+      "korunum"
+    ],
+    "beceriler": [
+      "açısal momentum korunumunu uygulama"
+    ],
+    "formuller_kurallar": [
+      "L = I·ω",
+      "I = Σmr²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "açısal momentumun korunumunu örneklerle açıklar"
+    ]
+  },
+  "AYT-FIZ-015": {
+    "kavramlar": [
+      "Coulomb yasası",
+      "süperpozisyon",
+      "bileşke alan"
+    ],
+    "beceriler": [
+      "çok yüklü sistemlerde bileşke kuvvet bulma"
+    ],
+    "formuller_kurallar": [
+      "F = kq₁q₂/r²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "birden çok yükün bir yüke uyguladığı bileşke kuvveti bulur"
+    ]
+  },
+  "AYT-FIZ-016": {
+    "kavramlar": [
+      "elektrik alan",
+      "potansiyel fark",
+      "eş potansiyel yüzey"
+    ],
+    "beceriler": [
+      "alan-potansiyel ilişkisini kullanma"
+    ],
+    "formuller_kurallar": [
+      "E = -ΔV/Δx",
+      "W = q·ΔV"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "yükün elektrik alanda yaptığı işi hesaplar"
+    ]
+  },
+  "AYT-FIZ-017": {
+    "kavramlar": [
+      "sığa",
+      "kondansatör",
+      "dielektrik",
+      "depolanan enerji"
+    ],
+    "beceriler": [
+      "sığa ve enerji hesaplama"
+    ],
+    "formuller_kurallar": [
+      "C = Q/V",
+      "E = ½CV²",
+      "C = εA/d"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "paralel plakalı sığacın sığasını hesaplar"
+    ]
+  },
+  "AYT-FIZ-018": {
+    "kavramlar": [
+      "direnç",
+      "öz direnç",
+      "emk",
+      "iç direnç"
+    ],
+    "beceriler": [
+      "direnç ve emk hesaplama"
+    ],
+    "formuller_kurallar": [
+      "R = ρL/A",
+      "ε = I(R+r)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iç dirençli bir kaynağın devre akımını hesaplar"
+    ]
+  },
+  "AYT-FIZ-019": {
+    "kavramlar": [
+      "eşdeğer direnç",
+      "seri bağlama",
+      "paralel bağlama",
+      "Kirchhoff"
+    ],
+    "beceriler": [
+      "eşdeğer direnç hesaplama",
+      "devre analizi yapma"
+    ],
+    "formuller_kurallar": [
+      "R_seri = R₁+R₂",
+      "1/R_paralel = 1/R₁+1/R₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "karmaşık devrenin eşdeğer direncini ve akımlarını bulur"
+    ]
+  },
+  "AYT-FIZ-020": {
+    "kavramlar": [
+      "manyetik alan",
+      "sağ el kuralı",
+      "akım teli"
+    ],
+    "beceriler": [
+      "akımın oluşturduğu alanı çizme"
+    ],
+    "formuller_kurallar": [
+      "B = k·I/d (düz tel)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "düz telin çevresindeki manyetik alanı belirler"
+    ]
+  },
+  "AYT-FIZ-021": {
+    "kavramlar": [
+      "manyetik kuvvet",
+      "yüklü parçacık",
+      "akım teli kuvveti"
+    ],
+    "beceriler": [
+      "manyetik kuvvetin yönünü ve büyüklüğünü bulma"
+    ],
+    "formuller_kurallar": [
+      "F = B·I·L·sinθ",
+      "F = qvB·sinθ"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "manyetik alanda hareket eden yükün kuvvetini hesaplar"
+    ]
+  },
+  "AYT-FIZ-022": {
+    "kavramlar": [
+      "manyetik akı",
+      "indüksiyon emk",
+      "Lenz yasası",
+      "alternatif akım"
+    ],
+    "beceriler": [
+      "indüksiyon emk'sini hesaplama",
+      "Lenz yasasıyla yön bulma"
+    ],
+    "formuller_kurallar": [
+      "ε = -N·ΔΦ/Δt",
+      "Φ = B·A·cosθ"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "değişen manyetik akının oluşturduğu emk'yı hesaplar"
+    ]
+  },
+  "AYT-FIZ-023": {
+    "kavramlar": [
+      "girişim",
+      "kırınım",
+      "duran dalga",
+      "rezonans"
+    ],
+    "beceriler": [
+      "girişim desenini yorumlama"
+    ],
+    "formuller_kurallar": [
+      "v = λf",
+      "yapıcı girişim: yol farkı = nλ"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki dalganın girişim desenini açıklar"
+    ]
+  },
+  "AYT-FIZ-024": {
+    "kavramlar": [
+      "ses dalgası",
+      "deprem dalgası",
+      "elektromanyetik spektrum"
+    ],
+    "beceriler": [
+      "dalga türlerini karşılaştırma"
+    ],
+    "formuller_kurallar": [
+      "c = 3×10⁸ m/s"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "elektromanyetik dalgaları dalga boyuna göre sıralar"
+    ]
+  },
+  "AYT-FIZ-025": {
+    "kavramlar": [
+      "çukur ayna",
+      "tümsek ayna",
+      "odak",
+      "görüntü"
+    ],
+    "beceriler": [
+      "ayna denklemiyle görüntü bulma"
+    ],
+    "formuller_kurallar": [
+      "1/f = 1/a + 1/b",
+      "f = R/2"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "küresel aynada görüntünün yerini ve özelliğini bulur"
+    ]
+  },
+  "AYT-FIZ-026": {
+    "kavramlar": [
+      "ince mercek",
+      "büyütme",
+      "sanal görüntü"
+    ],
+    "beceriler": [
+      "mercek denklemiyle görüntü hesaplama"
+    ],
+    "formuller_kurallar": [
+      "1/f = 1/a + 1/b",
+      "m = -b/a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "mercek sistemlerinde görüntüyü ve büyütmeyi bulur"
+    ]
+  },
+  "AYT-FIZ-027": {
+    "kavramlar": [
+      "kırılma indisi",
+      "tam yansıma",
+      "prizma",
+      "sapma"
+    ],
+    "beceriler": [
+      "prizmada sapma hesaplama"
+    ],
+    "formuller_kurallar": [
+      "n₁sinθ₁=n₂sinθ₂",
+      "sinθ_sınır = n₂/n₁"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "tam yansıma sınır açısını hesaplar"
+    ]
+  },
+  "AYT-FIZ-028": {
+    "kavramlar": [
+      "çift yarık",
+      "girişim saçağı",
+      "polarizasyon"
+    ],
+    "beceriler": [
+      "girişim saçak aralığı hesaplama"
+    ],
+    "formuller_kurallar": [
+      "Δx = λL/d"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çift yarık deneyinde saçak aralığını hesaplar"
+    ]
+  },
+  "AYT-FIZ-029": {
+    "kavramlar": [
+      "foton",
+      "eşik frekansı",
+      "iş fonksiyonu",
+      "kinetik enerji"
+    ],
+    "beceriler": [
+      "fotoelektrik denklemi uygulama"
+    ],
+    "formuller_kurallar": [
+      "E = hf",
+      "E_k = hf - W"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "fotoelektronun kinetik enerjisini hesaplar"
+    ]
+  },
+  "AYT-FIZ-030": {
+    "kavramlar": [
+      "Compton saçılması",
+      "madde dalgası",
+      "momentum"
+    ],
+    "beceriler": [
+      "de Broglie dalga boyu hesaplama"
+    ],
+    "formuller_kurallar": [
+      "λ = h/p",
+      "E = hc/λ"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir parçacığın de Broglie dalga boyunu bulur"
+    ]
+  },
+  "AYT-FIZ-031": {
+    "kavramlar": [
+      "Bohr modeli",
+      "enerji seviyesi",
+      "spektrum",
+      "uyarılma"
+    ],
+    "beceriler": [
+      "enerji seviyeleri arası geçişi yorumlama"
+    ],
+    "formuller_kurallar": [
+      "E_n = -13,6/n² eV"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "hidrojen atomunda geçiş enerjisini hesaplar"
+    ]
+  },
+  "AYT-FIZ-032": {
+    "kavramlar": [
+      "alfa-beta-gama",
+      "yarılanma süresi",
+      "kütle defekti",
+      "füzyon-fisyon"
+    ],
+    "beceriler": [
+      "yarılanma süresi problemi çözme",
+      "nükleer denklem denkleştirme"
+    ],
+    "formuller_kurallar": [
+      "N = N₀(1/2)^(t/T)",
+      "E = Δm·c²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "radyoaktif bozunma ve enerji hesabı yapar"
+    ]
+  }
+}

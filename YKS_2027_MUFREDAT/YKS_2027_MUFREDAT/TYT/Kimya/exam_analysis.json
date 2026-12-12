@@ -1,0 +1,236 @@
+{
+  "TYT-KIM-001": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık TYT Kimya kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Laboratuvar güvenliği ve malzemeler."
+  },
+  "TYT-KIM-002": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kimyanın alt dalları ve uğraş alanları, Bilimsel yöntem ve ölçüm."
+  },
+  "TYT-KIM-003": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık TYT Kimya kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Laboratuvar güvenliği ve malzemeler, Atom modelleri."
+  },
+  "TYT-KIM-004": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Bilimsel yöntem ve ölçüm, Atomun yapısı ve tanecikler."
+  },
+  "TYT-KIM-005": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Atom modelleri, Periyodik tablo ve yerleşim."
+  },
+  "TYT-KIM-006": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Atomun yapısı ve tanecikler, Periyodik özellikler."
+  },
+  "TYT-KIM-007": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Periyodik tablo ve yerleşim, İyonik bağ."
+  },
+  "TYT-KIM-008": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Periyodik özellikler, Kovalent bağ."
+  },
+  "TYT-KIM-009": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: İyonik bağ, Metalik bağ."
+  },
+  "TYT-KIM-010": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kovalent bağ, Zayıf etkileşimler ve hidrojen bağı."
+  },
+  "TYT-KIM-011": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Metalik bağ, Katı, sıvı ve gazların özellikleri."
+  },
+  "TYT-KIM-012": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Zayıf etkileşimler ve hidrojen bağı, Hal değişimleri ve ısı."
+  },
+  "TYT-KIM-013": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Katı, sıvı ve gazların özellikleri, Gazlar ve gaz yasaları (temel)."
+  },
+  "TYT-KIM-014": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Hal değişimleri ve ısı, Kütlenin korunumu ve sabit oranlar."
+  },
+  "TYT-KIM-015": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Gazlar ve gaz yasaları (temel), Mol kavramı."
+  },
+  "TYT-KIM-016": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kütlenin korunumu ve sabit oranlar, Kimyasal denklemler ve denkleştirme."
+  },
+  "TYT-KIM-017": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Mol kavramı, Mol hesaplamaları (stokiyometri)."
+  },
+  "TYT-KIM-018": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Kimyasal denklemler ve denkleştirme, Sınırlayıcı bileşen ve yüzde verim."
+  },
+  "TYT-KIM-019": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Mol hesaplamaları (stokiyometri), Homojen ve heterojen karışımlar."
+  },
+  "TYT-KIM-020": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: Sınırlayıcı bileşen ve yüzde verim, Çözünürlük ve derişim."
+  },
+  "TYT-KIM-021": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Homojen ve heterojen karışımlar, Ayırma yöntemleri."
+  },
+  "TYT-KIM-022": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık TYT Kimya kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Çözünürlük ve derişim, Asit-baz tanımları."
+  },
+  "TYT-KIM-023": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Ayırma yöntemleri, pH ve indikatörler."
+  },
+  "TYT-KIM-024": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsamı için yayımladığı konu çerçevesinde yer alan temel konulardan biridir; sınavda bu alandan soru gelmesi beklenir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Çok yüksek: konunun kendisi doğrudan soru konusu olur ve sonraki konuların çoğuna temel oluşturur.",
+    "diger_konularla_iliskisi": "İlişkili konular: Asit-baz tanımları, Tuzlar ve nötrleşme tepkimeleri."
+  },
+  "TYT-KIM-025": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık, ÖSYM'nin TYT Kimya kapsam çerçevesinde yer alır; çoğunlukla başka bir konuyla birlikte veya dolaylı biçimde sorgulanır.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Yüksek: doğrudan soru gelebileceği gibi başka konuların çözümünde de kullanılır.",
+    "diger_konularla_iliskisi": "İlişkili konular: pH ve indikatörler, Günlük hayatta kimya."
+  },
+  "TYT-KIM-026": {
+    "osym_gecmis_sinavlarda_gorulme": "Bu başlık TYT Kimya kapsam çerçevesinde yer alır; sınavda görülme sıklığı konuya ve yıla göre değişebilir.",
+    "soru_sikligi_verisi": {
+      "durum": "dogrulanmadi",
+      "not": "Bu arşivde konu başına soru sayısı, yüzdesi veya yıl bazlı frekans üretilmemiştir. Doğrulanmış sayısal veri olmadan istatistik yazılmamıştır; resmî veriler ÖSYM çıkmış sorular arşivinden elde edilmelidir."
+    },
+    "sinav_onemi": "Orta: destekleyici bilgi niteliğindedir; tek başına soru olma olasılığı daha düşüktür.",
+    "diger_konularla_iliskisi": "İlişkili konular: Tuzlar ve nötrleşme tepkimeleri, Kuantum sayıları ve orbitaller."
+  }
+}

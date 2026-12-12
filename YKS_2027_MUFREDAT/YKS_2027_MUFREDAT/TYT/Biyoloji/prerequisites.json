@@ -1,0 +1,284 @@
+{
+  "TYT-BIY-001": {
+    "onceki_konular": [],
+    "sonraki_konular": [
+      "TYT-BIY-002"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu dersin giriş konusudur; kendisinden önce gelen zorunlu bir ön koşul bulunmaz."
+  },
+  "TYT-BIY-002": {
+    "onceki_konular": [
+      "TYT-BIY-001"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Biyolojinin alt dalları ve bilimsel yöntem konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-003": {
+    "onceki_konular": [
+      "TYT-BIY-002"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-004"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Zayıf etkileşimler ve hidrojen bağı"
+    ],
+    "neden_bu_sirada": "Bu konu, Canlıların ortak özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Zayıf etkileşimler ve hidrojen bağı."
+  },
+  "TYT-BIY-004": {
+    "onceki_konular": [
+      "TYT-BIY-003"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İnorganik bileşikler: su ve mineraller konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-005": {
+    "onceki_konular": [
+      "TYT-BIY-004"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Karbonhidratlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-006": {
+    "onceki_konular": [
+      "TYT-BIY-005"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-007"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Kovalent bağ"
+    ],
+    "neden_bu_sirada": "Bu konu, Lipitler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Kovalent bağ."
+  },
+  "TYT-BIY-007": {
+    "onceki_konular": [
+      "TYT-BIY-006"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-008"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): pH ve indikatörler"
+    ],
+    "neden_bu_sirada": "Bu konu, Proteinler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): pH ve indikatörler."
+  },
+  "TYT-BIY-008": {
+    "onceki_konular": [
+      "TYT-BIY-007"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Enzimler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-009": {
+    "onceki_konular": [
+      "TYT-BIY-008"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-010"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Çözünürlük ve derişim"
+    ],
+    "neden_bu_sirada": "Bu konu, Hücre kuramı ve hücre çeşitleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Çözünürlük ve derişim."
+  },
+  "TYT-BIY-010": {
+    "onceki_konular": [
+      "TYT-BIY-009"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Hücre zarı ve madde geçişi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-011": {
+    "onceki_konular": [
+      "TYT-BIY-010"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sitoplazma ve organeller konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-012": {
+    "onceki_konular": [
+      "TYT-BIY-011"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-013"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çekirdek ve kalıtım materyali konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-013": {
+    "onceki_konular": [
+      "TYT-BIY-012"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Mitoz bölünme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-014": {
+    "onceki_konular": [
+      "TYT-BIY-013"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-015"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Mayoz bölünme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-015": {
+    "onceki_konular": [
+      "TYT-BIY-014"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-016"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Eşeyli ve eşeysiz üreme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-016": {
+    "onceki_konular": [
+      "TYT-BIY-015"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-017"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Saymanın temel ilkeleri"
+    ],
+    "neden_bu_sirada": "Bu konu, Mendel genetiği konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Saymanın temel ilkeleri."
+  },
+  "TYT-BIY-017": {
+    "onceki_konular": [
+      "TYT-BIY-016"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çaprazlamalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-018": {
+    "onceki_konular": [
+      "TYT-BIY-017"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-019"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Olasılık temel kavramları"
+    ],
+    "neden_bu_sirada": "Bu konu, Eş baskınlık, çok alellilik ve kan grupları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Olasılık temel kavramları."
+  },
+  "TYT-BIY-019": {
+    "onceki_konular": [
+      "TYT-BIY-018"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Soy ağacı ve kalıtsal hastalıklar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-020": {
+    "onceki_konular": [
+      "TYT-BIY-019"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Ekosistemin bileşenleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-021": {
+    "onceki_konular": [
+      "TYT-BIY-020"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Enerji akışı ve besin zinciri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-022": {
+    "onceki_konular": [
+      "TYT-BIY-021"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-023"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Merkezi eğilim ölçüleri"
+    ],
+    "neden_bu_sirada": "Bu konu, Madde döngüleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Merkezi eğilim ölçüleri."
+  },
+  "TYT-BIY-023": {
+    "onceki_konular": [
+      "TYT-BIY-022"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Popülasyon dinamiği ve çevre sorunları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-024": {
+    "onceki_konular": [
+      "TYT-BIY-023"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-025"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Küresel ısınma ve biyolojik çeşitlilik konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-025": {
+    "onceki_konular": [
+      "TYT-BIY-024"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-026"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sınıflandırmanın temelleri ve ikili adlandırma konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-026": {
+    "onceki_konular": [
+      "TYT-BIY-025"
+    ],
+    "sonraki_konular": [
+      "TYT-BIY-027"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Bakteriler, arkeler ve protistler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-BIY-027": {
+    "onceki_konular": [
+      "TYT-BIY-026"
+    ],
+    "sonraki_konular": [
+      "AYT-BIY-001"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Mantarlar ve bitkiler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

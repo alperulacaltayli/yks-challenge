@@ -1,0 +1,6 @@
+{
+  "kontrol": "Kırık bağımlılıklar ve kaynak referansları",
+  "kirik_sayisi": 0,
+  "kiriklar": [],
+  "aciklama": "Her prerequisites/next_topics/from_id/to_id değeri mevcut bir konu ID'sine, her sources değeri SOURCES içinde belgelenmiş bir anahtara işaret etmelidir."
+}

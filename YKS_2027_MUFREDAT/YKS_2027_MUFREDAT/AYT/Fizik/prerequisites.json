@@ -1,0 +1,337 @@
+{
+  "AYT-FIZ-001": {
+    "onceki_konular": [
+      "TYT-FIZ-032"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-002"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (AYT): Trigonometrik fonksiyonlar ve özdeşlikler",
+      "Geometri (AYT): Vektör kavramı ve işlemler"
+    ],
+    "neden_bu_sirada": "Bu konu, Kırılma, mercekler ve renk konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (AYT): Trigonometrik fonksiyonlar ve özdeşlikler; Geometri (AYT): Vektör kavramı ve işlemler."
+  },
+  "AYT-FIZ-002": {
+    "onceki_konular": [
+      "AYT-FIZ-001"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Vektörlerde toplama ve bileşenler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-003": {
+    "onceki_konular": [
+      "AYT-FIZ-002"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-004"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Geometri (TYT): Doğru grafikleri ve eğim",
+      "Matematik (AYT): Türev tanımı ve temel kurallar"
+    ],
+    "neden_bu_sirada": "Bu konu, Vektörlerde denge konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Geometri (TYT): Doğru grafikleri ve eğim; Matematik (AYT): Türev tanımı ve temel kurallar."
+  },
+  "AYT-FIZ-004": {
+    "onceki_konular": [
+      "AYT-FIZ-003"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-005"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): İkinci dereceden denklemler",
+      "Geometri (AYT): Üçgende trigonometrik bağıntılar"
+    ],
+    "neden_bu_sirada": "Bu konu, Bir boyutta ivmeli hareket (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): İkinci dereceden denklemler; Geometri (AYT): Üçgende trigonometrik bağıntılar."
+  },
+  "AYT-FIZ-005": {
+    "onceki_konular": [
+      "AYT-FIZ-004"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İki boyutta hareket ve atışlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-006": {
+    "onceki_konular": [
+      "AYT-FIZ-005"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-007"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Geometri (TYT): Çemberde açılar"
+    ],
+    "neden_bu_sirada": "Bu konu, Newton yasaları ve eğik düzlem konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Geometri (TYT): Çemberde açılar."
+  },
+  "AYT-FIZ-007": {
+    "onceki_konular": [
+      "AYT-FIZ-006"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-008"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (AYT): Belirli integral ve alan"
+    ],
+    "neden_bu_sirada": "Bu konu, Dairesel hareket konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (AYT): Belirli integral ve alan."
+  },
+  "AYT-FIZ-008": {
+    "onceki_konular": [
+      "AYT-FIZ-007"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İş-enerji teoremi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-009": {
+    "onceki_konular": [
+      "AYT-FIZ-008"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Yay ve esneklik enerjisi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-010": {
+    "onceki_konular": [
+      "AYT-FIZ-009"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Momentum korunumu ve patlamalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-011": {
+    "onceki_konular": [
+      "AYT-FIZ-010"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Basit harmonik hareket kavramları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-012": {
+    "onceki_konular": [
+      "AYT-FIZ-011"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-013"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Yay ve sarkaç konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-013": {
+    "onceki_konular": [
+      "AYT-FIZ-012"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Açısal büyüklükler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-014": {
+    "onceki_konular": [
+      "AYT-FIZ-013"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-015"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Tork ve denge konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-015": {
+    "onceki_konular": [
+      "AYT-FIZ-014"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-016"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Eylemsizlik momenti ve açısal momentum konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-016": {
+    "onceki_konular": [
+      "AYT-FIZ-015"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-017"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Coulomb yasası ve süperpozisyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-017": {
+    "onceki_konular": [
+      "AYT-FIZ-016"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Elektrik alan ve potansiyel (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-018": {
+    "onceki_konular": [
+      "AYT-FIZ-017"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sığaçlar (kondansatörler) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-019": {
+    "onceki_konular": [
+      "AYT-FIZ-018"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Ohm yasası, direnç ve EMK konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-020": {
+    "onceki_konular": [
+      "AYT-FIZ-019"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Seri-paralel devreler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-021": {
+    "onceki_konular": [
+      "AYT-FIZ-020"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Akımın manyetik alanı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-022": {
+    "onceki_konular": [
+      "AYT-FIZ-021"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Manyetik kuvvet konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-023": {
+    "onceki_konular": [
+      "AYT-FIZ-022"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İndüksiyon ve Lenz yasası konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-024": {
+    "onceki_konular": [
+      "AYT-FIZ-023"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-025"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Dalga hareketi ve girişim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-025": {
+    "onceki_konular": [
+      "AYT-FIZ-024"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-026"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Ses, deprem ve elektromanyetik dalgalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-026": {
+    "onceki_konular": [
+      "AYT-FIZ-025"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-027"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Küresel aynalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-027": {
+    "onceki_konular": [
+      "AYT-FIZ-026"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-028"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Mercekler ve görüntü konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-028": {
+    "onceki_konular": [
+      "AYT-FIZ-027"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-029"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kırılma (ileri) ve prizma konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-029": {
+    "onceki_konular": [
+      "AYT-FIZ-028"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-030"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Girişim, kırınım ve polarizasyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-030": {
+    "onceki_konular": [
+      "AYT-FIZ-029"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-031"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fotoelektrik olay konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-FIZ-031": {
+    "onceki_konular": [
+      "AYT-FIZ-030"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-032"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (AYT): Kuantum sayıları ve orbitaller"
+    ],
+    "neden_bu_sirada": "Bu konu, Compton olayı ve de Broglie konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (AYT): Kuantum sayıları ve orbitaller."
+  },
+  "AYT-FIZ-032": {
+    "onceki_konular": [
+      "AYT-FIZ-031"
+    ],
+    "sonraki_konular": [],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Atomun yapısı ve tanecikler"
+    ],
+    "neden_bu_sirada": "Bu konu, Atom modelleri ve spektrumlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Atomun yapısı ve tanecikler."
+  }
+}

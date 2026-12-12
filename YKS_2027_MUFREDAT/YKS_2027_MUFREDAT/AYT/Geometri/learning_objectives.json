@@ -1,0 +1,393 @@
+{
+  "AYT-GEO-001": {
+    "kavramlar": [
+      "kuvvet bağıntısı",
+      "kesen",
+      "teğet",
+      "kiriş"
+    ],
+    "beceriler": [
+      "kuvvet bağıntılarını karmaşık şekillerde kullanma"
+    ],
+    "formuller_kurallar": [
+      "PA·PB = PC·PD",
+      "PT² = PA·PB"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çemberde kuvvet bağıntılarıyla uzunluk bulur"
+    ]
+  },
+  "AYT-GEO-002": {
+    "kavramlar": [
+      "iç teğet",
+      "dış teğet",
+      "merkezler arası uzaklık"
+    ],
+    "beceriler": [
+      "iki çemberin konumunu belirleme"
+    ],
+    "formuller_kurallar": [
+      "d = r₁+r₂ (dış teğet)",
+      "d = |r₁-r₂| (iç teğet)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki çemberin teğetlik koşullarını kullanır"
+    ]
+  },
+  "AYT-GEO-003": {
+    "kavramlar": [
+      "iç açı",
+      "dış açı",
+      "yay ölçüsü"
+    ],
+    "beceriler": [
+      "çemberde ileri açı bağıntıları kurma"
+    ],
+    "formuller_kurallar": [
+      "iç açı=(yay₁+yay₂)/2"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kirişlerin kesişmesiyle oluşan açıları hesaplar"
+    ]
+  },
+  "AYT-GEO-004": {
+    "kavramlar": [
+      "daire dilimi",
+      "segment",
+      "halka"
+    ],
+    "beceriler": [
+      "birleşik daire şekillerinin alanını hesaplama"
+    ],
+    "formuller_kurallar": [
+      "segment alanı = dilim - üçgen"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "birleşik daire şekillerinin alanını bulur"
+    ]
+  },
+  "AYT-GEO-005": {
+    "kavramlar": [
+      "eğik prizma",
+      "kesik piramit",
+      "hacim oranı"
+    ],
+    "beceriler": [
+      "kesik cisimlerde hacim hesabı"
+    ],
+    "formuller_kurallar": [
+      "V(kesik piramit)=(h/3)(A₁+A₂+√(A₁A₂))"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kesik piramit hacmini hesaplar"
+    ]
+  },
+  "AYT-GEO-006": {
+    "kavramlar": [
+      "kesik koni",
+      "iç içe cisimler",
+      "yüzey alanı"
+    ],
+    "beceriler": [
+      "birleşik dönel cisim problemlerini çözme"
+    ],
+    "formuller_kurallar": [
+      "kesik koni hacmi = (πh/3)(r₁²+r₁r₂+r₂²)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "birleşik dönel cisimlerin hacmini bulur"
+    ]
+  },
+  "AYT-GEO-007": {
+    "kavramlar": [
+      "kesit",
+      "düzlem kesiti"
+    ],
+    "beceriler": [
+      "cisimlerin düzlemle kesitini yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir cismin düzlem kesitinin şeklini belirler"
+    ]
+  },
+  "AYT-GEO-008": {
+    "kavramlar": [
+      "eğim",
+      "eğim-kesim",
+      "iki noktadan doğru"
+    ],
+    "beceriler": [
+      "farklı verilerle doğru denklemi yazma"
+    ],
+    "formuller_kurallar": [
+      "y-y₁=m(x-x₁)",
+      "x/a+y/b=1"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen koşullara uyan doğru denklemini yazar"
+    ]
+  },
+  "AYT-GEO-009": {
+    "kavramlar": [
+      "kesişim noktası",
+      "paralellik",
+      "diklik",
+      "doğrular arası açı"
+    ],
+    "beceriler": [
+      "kesişimi bulma",
+      "paralellik-diklik koşulu uygulama"
+    ],
+    "formuller_kurallar": [
+      "m₁=m₂ (paralel)",
+      "m₁·m₂=-1 (dik)",
+      "tanθ=|(m₁-m₂)/(1+m₁m₂)|"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki doğrunun kesişimini ve arasındaki açıyı bulur"
+    ]
+  },
+  "AYT-GEO-010": {
+    "kavramlar": [
+      "uzaklık",
+      "doğru denklemi"
+    ],
+    "beceriler": [
+      "noktanın doğruya uzaklığını hesaplama"
+    ],
+    "formuller_kurallar": [
+      "d=|ax₀+by₀+c|/√(a²+b²)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir noktanın doğruya uzaklığını hesaplar"
+    ]
+  },
+  "AYT-GEO-011": {
+    "kavramlar": [
+      "merkez",
+      "yarıçap",
+      "genel denklem"
+    ],
+    "beceriler": [
+      "çember denklemi yazma",
+      "merkez ve yarıçapı bulma"
+    ],
+    "formuller_kurallar": [
+      "(x-a)²+(y-b)²=r²",
+      "x²+y²+Dx+Ey+F=0"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen çemberin merkezini ve yarıçapını bulur"
+    ]
+  },
+  "AYT-GEO-012": {
+    "kavramlar": [
+      "elips",
+      "odak",
+      "büyük-küçük eksen"
+    ],
+    "beceriler": [
+      "elips denklemini ve elemanlarını belirleme"
+    ],
+    "formuller_kurallar": [
+      "x²/a²+y²/b²=1",
+      "c²=a²-b²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "elipsin odaklarını ve eksen uzunluklarını bulur"
+    ]
+  },
+  "AYT-GEO-013": {
+    "kavramlar": [
+      "hiperbol",
+      "odak",
+      "asimptot"
+    ],
+    "beceriler": [
+      "hiperbol denklemini yazma"
+    ],
+    "formuller_kurallar": [
+      "x²/a²-y²/b²=1",
+      "c²=a²+b²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "hiperbolün asimptotlarını belirler"
+    ]
+  },
+  "AYT-GEO-014": {
+    "kavramlar": [
+      "geometrik yer",
+      "denklem kurma"
+    ],
+    "beceriler": [
+      "geometrik yer denklemini çıkarma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "verilen uzaklık koşuluna uyan noktalar kümesini denklemle ifade eder"
+    ]
+  },
+  "AYT-GEO-015": {
+    "kavramlar": [
+      "vektör",
+      "bileşen",
+      "toplama",
+      "skalerle çarpma"
+    ],
+    "beceriler": [
+      "vektörlerle işlem yapma",
+      "bileşenlere ayırma"
+    ],
+    "formuller_kurallar": [
+      "u=(x₁,y₁), v=(x₂,y₂) → u+v=(x₁+x₂,y₁+y₂)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "vektörleri toplar ve skalerle çarpar"
+    ]
+  },
+  "AYT-GEO-016": {
+    "kavramlar": [
+      "iç çarpım",
+      "diklik",
+      "açı"
+    ],
+    "beceriler": [
+      "skaler çarpımla açı ve diklik hesaplama"
+    ],
+    "formuller_kurallar": [
+      "u·v=|u||v|cosθ",
+      "u·v=x₁x₂+y₁y₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki vektör arasındaki açıyı bulur"
+    ]
+  },
+  "AYT-GEO-017": {
+    "kavramlar": [
+      "uzayda doğru",
+      "düzlem denklemi",
+      "normal vektör"
+    ],
+    "beceriler": [
+      "düzlem denklemi yazma"
+    ],
+    "formuller_kurallar": [
+      "ax+by+cz+d=0"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen noktalardan geçen düzlemin denklemini yazar"
+    ]
+  },
+  "AYT-GEO-018": {
+    "kavramlar": [
+      "doğru-düzlem açısı",
+      "nokta-düzlem uzaklığı"
+    ],
+    "beceriler": [
+      "uzayda uzaklık hesaplama"
+    ],
+    "formuller_kurallar": [
+      "d=|ax₀+by₀+cz₀+d|/√(a²+b²+c²)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "noktanın düzleme uzaklığını hesaplar"
+    ]
+  },
+  "AYT-GEO-019": {
+    "kavramlar": [
+      "uzay köşegeni",
+      "dik izdüşüm"
+    ],
+    "beceriler": [
+      "üç boyutlu şekillerde uzunluk hesabı"
+    ],
+    "formuller_kurallar": [
+      "uzay köşegeni = √(a²+b²+c²)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "küp ve dikdörtgenler prizmasında uzunluk hesaplar"
+    ]
+  },
+  "AYT-GEO-020": {
+    "kavramlar": [
+      "matris",
+      "dönüşüm matrisi",
+      "determinant"
+    ],
+    "beceriler": [
+      "noktayı matrisle dönüştürme"
+    ],
+    "formuller_kurallar": [
+      "[x';y']=M[x;y]"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen dönüşümün matrisini yazar"
+    ]
+  },
+  "AYT-GEO-021": {
+    "kavramlar": [
+      "homoteti",
+      "benzerlik oranı",
+      "bileşik dönüşüm"
+    ],
+    "beceriler": [
+      "bileşik dönüşümleri uygulama"
+    ],
+    "formuller_kurallar": [
+      "homoteti: (x,y)→(kx,ky)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "homoteti ve bileşik dönüşümlerin görüntüsünü bulur"
+    ]
+  },
+  "AYT-GEO-022": {
+    "kavramlar": [
+      "sinüs teoremi",
+      "kosinüs teoremi",
+      "alan formülü"
+    ],
+    "beceriler": [
+      "trigonometriyle üçgen çözme"
+    ],
+    "formuller_kurallar": [
+      "a/sinA=2R",
+      "Alan=½ab·sinC"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kenar ve açıları trigonometriyle hesaplar"
+    ]
+  },
+  "AYT-GEO-023": {
+    "kavramlar": [
+      "alan oranı",
+      "yükseklik",
+      "kenarortay"
+    ],
+    "beceriler": [
+      "alan oranlarıyla sonuç çıkarma"
+    ],
+    "formuller_kurallar": [
+      "taban oranı = alan oranı (aynı yükseklikte)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "şekil üzerinde alan oranlarını kullanır"
+    ]
+  },
+  "AYT-GEO-024": {
+    "kavramlar": [
+      "düzgün çokgen",
+      "çevrel çember",
+      "merkez açı"
+    ],
+    "beceriler": [
+      "düzgün çokgende uzunluk ve alan hesabı"
+    ],
+    "formuller_kurallar": [
+      "merkez açı = 360°/n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "düzgün çokgenin çevrel çember yarıçapını bulur"
+    ]
+  }
+}

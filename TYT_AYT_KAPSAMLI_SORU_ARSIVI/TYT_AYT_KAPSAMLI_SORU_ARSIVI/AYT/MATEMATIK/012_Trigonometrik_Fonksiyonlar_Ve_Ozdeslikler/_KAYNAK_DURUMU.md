@@ -1,0 +1,242 @@
+# Kaynak Durumu — Trigonometri / Trigonometrik fonksiyonlar ve özdeşlikler
+
+- Konu kimliği: `AYT-MAT-012`
+- Sınav türü / ders: AYT / Matematik
+- Öğrenme sırası: 12
+
+## Konuya özel doğrulanmış kaynaklar
+
+- **11. Sınıf Matematik Kazanım Testi — Yönlü Açılar - 1**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Ynl_Alar.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/1_2.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 1 - Birim Çember**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_1_Birim_ember.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/3_1.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 2 - Birim Çember**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_2_Birim_ember.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/4_1.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 3 - Kosinüs ve Sinüs Teoremi**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_3_Kosins_ve_Sins_Teoremi.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/5_1.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 4 - Kosinüs ve Sinüs Teoremi**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_4_Kosins_ve_Sins_Teoremi.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/6-1.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 5 - Sinüs ve Kosinüs Fonksiyonlarının Grafikleri**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_5_Sins_ve_Kosins_Fonksiyonlarnn_Grafikleri.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/7.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 6 - Sinüs ve Kosinüs Fonksiyonlarının Grafikleri**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_6_Sins_ve_Kosins_Fonksiyonlarnn_Grafikleri.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/8_1.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 7 - Ters Trigonometrik Fonksiyonlar**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_7_Ters_Trigonometrik_Fonksiyonlar.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/9.pdf
+- **11. Sınıf Matematik Kazanım Testi — Trigonometrik Fonksiyonlar - 8 - Ters Trigonometrik Fonksiyonlar**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_11_Trigonometrik_Fonksiyonlar_8_Ters_Trigonometrik_Fonksiyonlar.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/11kt/mat/10.pdf
+- **12. Sınıf Matematik Kazanım Testi — Trigonometri - 1**
+  - Dosya: `EK_KAYNAKLAR/MEB/MEB_Kazanim_Testleri_Matematik_12_Trigonometri.pdf`
+  - Tür: MEB kazanım testi | Yayınlayan: MEB Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ODSGM) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (ayrı cevap anahtarı PDF dosyası)
+  - Orijinal URL: https://cdn.eba.gov.tr/yardimcikaynaklar/2022/11/kt/12kt/mat/11.pdf
+
+## Ders geneli doğrulanmış kaynaklar (konuya özel değil)
+
+- **2020 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2020.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2020
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf
+- **2020 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2020.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2020
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf
+- **2020 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2020.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2020
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf
+- **2020 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2020.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2020
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/ayt_yks_2020.pdf
+- **2021 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2021.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2021
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf
+- **2021 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2021.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2021
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf
+- **2021 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2021.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2021
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf
+- **2021 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2021.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2021
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/ayt_yks_2021.pdf
+- **2022 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2022.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf
+- **2022 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2022.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf
+- **2022 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2022.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf
+- **2022 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2022.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2022
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_ayt.pdf
+- **2023 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2023.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2023
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf
+- **2023 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2023.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2023
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf
+- **2023 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2023.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2023
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf
+- **2023 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2023.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2023
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_ayt_2023_kitapcik_g5A2H.pdf
+- **2024 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2024.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2024
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf
+- **2024 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2024.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2024
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf
+- **2024 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2024.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2024
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf
+- **2024 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2024.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2024
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2024/YKS/TSK/yks_ayt_2024_kitapcik_ts85k.pdf
+- **2025 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2025.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2025
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf
+- **2025 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2025.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2025
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf
+- **2025 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2025.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2025
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf
+- **2025 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2025.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2025
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_ayt_2025_kitapcik_st12.pdf
+- **2026 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2026.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2026
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf
+- **2026 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2026.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2026
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf
+- **2026 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2026.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2026
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf
+- **2026 AYT Çıkmış Soru Kitapçığı ve Cevap Anahtarı**
+  - Dosya: `CIKMIS_SORULAR/AYT/OSYM_AYT_Cikmis_Sorular_2026.pdf`
+  - Tür: ÖSYM çıkmış sorular | Yayınlayan: ÖSYM (Ölçme, Seçme ve Yerleştirme Merkezi) | Yayın: 2026
+  - Maarif Modeli uyumu: Eski müfredata ait
+  - Cevap anahtarı: Var (kitapçık sonunda cevap anahtarı)
+  - Orijinal URL: https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_ayt_2026_kitapcik_kt12.pdf
+
+## Not
+Bu dosya arşiv tarafından otomatik üretilmiştir. Kaynak etiketleri yalnızca doğrulanabilen bilgileri içerir; doğrulanamayan alanlar "doğrulanamadı" olarak bırakılmıştır.

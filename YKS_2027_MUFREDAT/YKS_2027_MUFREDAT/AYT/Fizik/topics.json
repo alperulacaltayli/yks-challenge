@@ -1,0 +1,1216 @@
+[
+  {
+    "id": "AYT-FIZ-001",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Vektörler",
+    "topic": "Vektörler",
+    "subtopic": "Vektörlerde toplama ve bileşenler",
+    "learning_order": 1,
+    "prerequisites": [
+      "TYT-FIZ-032"
+    ],
+    "next_topics": [
+      "AYT-FIZ-002"
+    ],
+    "learning_objectives": [
+      "kuvvetleri bileşenlerine ayırıp bileşkeyi hesaplar"
+    ],
+    "required_skills": [
+      "vektörleri bileşenlerine ayırma",
+      "bileşke vektör bulma"
+    ],
+    "formulas": [
+      "R_x=ΣF_x",
+      "R_y=ΣF_y",
+      "R=√(R_x²+R_y²)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Vektörlerde toplama ve bileşenler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kuvvetleri bileşenlerine ayırıp bileşkeyi hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-002",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Vektörler",
+    "topic": "Vektörler",
+    "subtopic": "Vektörlerde denge",
+    "learning_order": 2,
+    "prerequisites": [
+      "AYT-FIZ-001"
+    ],
+    "next_topics": [
+      "AYT-FIZ-003"
+    ],
+    "learning_objectives": [
+      "üç kuvvetin etkisindeki cismin dengesini çözer"
+    ],
+    "required_skills": [
+      "denge problemlerini çözme"
+    ],
+    "formulas": [
+      "Lami: F₁/sinα = F₂/sinβ = F₃/sinγ"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Vektörlerde denge konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Üç kuvvetin etkisindeki cismin dengesini çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-003",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Kuvvet ve Hareket",
+    "topic": "Kuvvet ve Hareket",
+    "subtopic": "Bir boyutta ivmeli hareket (ileri)",
+    "learning_order": 3,
+    "prerequisites": [
+      "AYT-FIZ-002"
+    ],
+    "next_topics": [
+      "AYT-FIZ-004"
+    ],
+    "learning_objectives": [
+      "bir boyutlu karmaşık hareket problemlerini çözer"
+    ],
+    "required_skills": [
+      "kinematik denklemleri seçip uygulama"
+    ],
+    "formulas": [
+      "v=v₀+at",
+      "x=v₀t+½at²",
+      "v²=v₀²+2ax"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Bir boyutta ivmeli hareket (ileri) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir boyutlu karmaşık hareket problemlerini çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-004",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Kuvvet ve Hareket",
+    "topic": "Kuvvet ve Hareket",
+    "subtopic": "İki boyutta hareket ve atışlar",
+    "learning_order": 4,
+    "prerequisites": [
+      "AYT-FIZ-003"
+    ],
+    "next_topics": [
+      "AYT-FIZ-005"
+    ],
+    "learning_objectives": [
+      "eğik atışta menzil ve maksimum yüksekliği hesaplar"
+    ],
+    "required_skills": [
+      "atış hareketini bileşenlere ayırma"
+    ],
+    "formulas": [
+      "menzil = v₀²sin2θ/g",
+      "H = v₀²sin²θ/2g"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "İki boyutta hareket ve atışlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Eğik atışta menzil ve maksimum yüksekliği hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-005",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Kuvvet ve Hareket",
+    "topic": "Kuvvet ve Hareket",
+    "subtopic": "Newton yasaları ve eğik düzlem",
+    "learning_order": 5,
+    "prerequisites": [
+      "AYT-FIZ-004"
+    ],
+    "next_topics": [
+      "AYT-FIZ-006"
+    ],
+    "learning_objectives": [
+      "eğik düzlemde ve makara sisteminde ivmeyi bulur"
+    ],
+    "required_skills": [
+      "eğik düzlemde kuvvet analizi",
+      "bağlı cisim problemlerini çözme"
+    ],
+    "formulas": [
+      "F_net = mg·sinθ - f"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Newton yasaları ve eğik düzlem konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Eğik düzlemde ve makara sisteminde ivmeyi bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-006",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Kuvvet ve Hareket",
+    "topic": "Kuvvet ve Hareket",
+    "subtopic": "Dairesel hareket",
+    "learning_order": 6,
+    "prerequisites": [
+      "AYT-FIZ-005"
+    ],
+    "next_topics": [
+      "AYT-FIZ-007"
+    ],
+    "learning_objectives": [
+      "dairesel hareket yapan cismin merkezcil kuvvetini bulur"
+    ],
+    "required_skills": [
+      "dairesel hareket problemlerini çözme"
+    ],
+    "formulas": [
+      "a_c = v²/r",
+      "F_c = mv²/r",
+      "v = 2πr/T"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Dairesel hareket konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dairesel hareket yapan cismin merkezcil kuvvetini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-007",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Enerji ve Momentum",
+    "topic": "Enerji ve Momentum",
+    "subtopic": "İş-enerji teoremi",
+    "learning_order": 7,
+    "prerequisites": [
+      "AYT-FIZ-006"
+    ],
+    "next_topics": [
+      "AYT-FIZ-008"
+    ],
+    "learning_objectives": [
+      "net iş ile kinetik enerji değişimini ilişkilendirir"
+    ],
+    "required_skills": [
+      "iş-enerji teoremini uygulama"
+    ],
+    "formulas": [
+      "W_net = ΔE_k"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "İş-enerji teoremi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Net iş ile kinetik enerji değişimini ilişkilendirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-008",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Enerji ve Momentum",
+    "topic": "Enerji ve Momentum",
+    "subtopic": "Yay ve esneklik enerjisi",
+    "learning_order": 8,
+    "prerequisites": [
+      "AYT-FIZ-007"
+    ],
+    "next_topics": [
+      "AYT-FIZ-009"
+    ],
+    "learning_objectives": [
+      "yayın depoladığı enerjiyi hesaplar"
+    ],
+    "required_skills": [
+      "yay kuvveti ve enerjisi hesaplama"
+    ],
+    "formulas": [
+      "F = -k·x",
+      "E = ½kx²"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Yay ve esneklik enerjisi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Yayın depoladığı enerjiyi hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-009",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Enerji ve Momentum",
+    "topic": "Enerji ve Momentum",
+    "subtopic": "Momentum korunumu ve patlamalar",
+    "learning_order": 9,
+    "prerequisites": [
+      "AYT-FIZ-008"
+    ],
+    "next_topics": [
+      "AYT-FIZ-010"
+    ],
+    "learning_objectives": [
+      "patlama sonrası parçacıkların hızını bulur"
+    ],
+    "required_skills": [
+      "patlama ve çarpışma problemlerini çözme"
+    ],
+    "formulas": [
+      "p_ilk = p_son"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Momentum korunumu ve patlamalar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Patlama sonrası parçacıkların hızını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-010",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Basit Harmonik Hareket",
+    "topic": "Basit Harmonik Hareket",
+    "subtopic": "Basit harmonik hareket kavramları",
+    "learning_order": 10,
+    "prerequisites": [
+      "AYT-FIZ-009"
+    ],
+    "next_topics": [
+      "AYT-FIZ-011"
+    ],
+    "learning_objectives": [
+      "SHM yapan cismin konum, hız ve ivmesini yorumlar"
+    ],
+    "required_skills": [
+      "SHM grafiği yorumlama"
+    ],
+    "formulas": [
+      "F = -kx",
+      "a = -ω²x"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Basit harmonik hareket kavramları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "SHM yapan cismin konum, hız ve ivmesini yorumlar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-011",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Basit Harmonik Hareket",
+    "topic": "Basit Harmonik Hareket",
+    "subtopic": "Yay ve sarkaç",
+    "learning_order": 11,
+    "prerequisites": [
+      "AYT-FIZ-010"
+    ],
+    "next_topics": [
+      "AYT-FIZ-012"
+    ],
+    "learning_objectives": [
+      "yay ve sarkacın periyodunu hesaplar"
+    ],
+    "required_skills": [
+      "periyot hesaplama"
+    ],
+    "formulas": [
+      "T_yay = 2π√(m/k)",
+      "T_sarkaç = 2π√(L/g)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Yay ve sarkaç konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Yay ve sarkacın periyodunu hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-012",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Dönme Hareketi",
+    "topic": "Dönme Hareketi",
+    "subtopic": "Açısal büyüklükler",
+    "learning_order": 12,
+    "prerequisites": [
+      "AYT-FIZ-011"
+    ],
+    "next_topics": [
+      "AYT-FIZ-013"
+    ],
+    "learning_objectives": [
+      "dönen cismin çizgisel hızını hesaplar"
+    ],
+    "required_skills": [
+      "açısal ve çizgisel büyüklükleri dönüştürme"
+    ],
+    "formulas": [
+      "v = ω·r",
+      "a_t = α·r"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Açısal büyüklükler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dönen cismin çizgisel hızını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-013",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Dönme Hareketi",
+    "topic": "Dönme Hareketi",
+    "subtopic": "Tork ve denge",
+    "learning_order": 13,
+    "prerequisites": [
+      "AYT-FIZ-012"
+    ],
+    "next_topics": [
+      "AYT-FIZ-014"
+    ],
+    "learning_objectives": [
+      "kaldıraç ve çubuk denge problemlerini çözer"
+    ],
+    "required_skills": [
+      "tork alarak denge problemi çözme"
+    ],
+    "formulas": [
+      "τ = F·d·sinθ",
+      "Στ = 0"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Tork ve denge konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kaldıraç ve çubuk denge problemlerini çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-014",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Dönme Hareketi",
+    "topic": "Dönme Hareketi",
+    "subtopic": "Eylemsizlik momenti ve açısal momentum",
+    "learning_order": 14,
+    "prerequisites": [
+      "AYT-FIZ-013"
+    ],
+    "next_topics": [
+      "AYT-FIZ-015"
+    ],
+    "learning_objectives": [
+      "açısal momentumun korunumunu örneklerle açıklar"
+    ],
+    "required_skills": [
+      "açısal momentum korunumunu uygulama"
+    ],
+    "formulas": [
+      "L = I·ω",
+      "I = Σmr²"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Eylemsizlik momenti ve açısal momentum konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Açısal momentumun korunumunu örneklerle açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-015",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Elektrostatik",
+    "topic": "Elektrostatik",
+    "subtopic": "Coulomb yasası ve süperpozisyon",
+    "learning_order": 15,
+    "prerequisites": [
+      "AYT-FIZ-014"
+    ],
+    "next_topics": [
+      "AYT-FIZ-016"
+    ],
+    "learning_objectives": [
+      "birden çok yükün bir yüke uyguladığı bileşke kuvveti bulur"
+    ],
+    "required_skills": [
+      "çok yüklü sistemlerde bileşke kuvvet bulma"
+    ],
+    "formulas": [
+      "F = kq₁q₂/r²"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Coulomb yasası ve süperpozisyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Birden çok yükün bir yüke uyguladığı bileşke kuvveti bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-016",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Elektrostatik",
+    "topic": "Elektrostatik",
+    "subtopic": "Elektrik alan ve potansiyel (ileri)",
+    "learning_order": 16,
+    "prerequisites": [
+      "AYT-FIZ-015"
+    ],
+    "next_topics": [
+      "AYT-FIZ-017"
+    ],
+    "learning_objectives": [
+      "yükün elektrik alanda yaptığı işi hesaplar"
+    ],
+    "required_skills": [
+      "alan-potansiyel ilişkisini kullanma"
+    ],
+    "formulas": [
+      "E = -ΔV/Δx",
+      "W = q·ΔV"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Elektrik alan ve potansiyel (ileri) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Yükün elektrik alanda yaptığı işi hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-017",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Elektrostatik",
+    "topic": "Elektrostatik",
+    "subtopic": "Sığaçlar (kondansatörler)",
+    "learning_order": 17,
+    "prerequisites": [
+      "AYT-FIZ-016"
+    ],
+    "next_topics": [
+      "AYT-FIZ-018"
+    ],
+    "learning_objectives": [
+      "paralel plakalı sığacın sığasını hesaplar"
+    ],
+    "required_skills": [
+      "sığa ve enerji hesaplama"
+    ],
+    "formulas": [
+      "C = Q/V",
+      "E = ½CV²",
+      "C = εA/d"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Sığaçlar (kondansatörler) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Paralel plakalı sığacın sığasını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-018",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Elektrik Akımı ve Devreler",
+    "topic": "Elektrik Akımı ve Devreler",
+    "subtopic": "Ohm yasası, direnç ve EMK",
+    "learning_order": 18,
+    "prerequisites": [
+      "AYT-FIZ-017"
+    ],
+    "next_topics": [
+      "AYT-FIZ-019"
+    ],
+    "learning_objectives": [
+      "iç dirençli bir kaynağın devre akımını hesaplar"
+    ],
+    "required_skills": [
+      "direnç ve emk hesaplama"
+    ],
+    "formulas": [
+      "R = ρL/A",
+      "ε = I(R+r)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Ohm yasası, direnç ve EMK konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İç dirençli bir kaynağın devre akımını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-019",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Elektrik Akımı ve Devreler",
+    "topic": "Elektrik Akımı ve Devreler",
+    "subtopic": "Seri-paralel devreler",
+    "learning_order": 19,
+    "prerequisites": [
+      "AYT-FIZ-018"
+    ],
+    "next_topics": [
+      "AYT-FIZ-020"
+    ],
+    "learning_objectives": [
+      "karmaşık devrenin eşdeğer direncini ve akımlarını bulur"
+    ],
+    "required_skills": [
+      "eşdeğer direnç hesaplama",
+      "devre analizi yapma"
+    ],
+    "formulas": [
+      "R_seri = R₁+R₂",
+      "1/R_paralel = 1/R₁+1/R₂"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Seri-paralel devreler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Karmaşık devrenin eşdeğer direncini ve akımlarını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-020",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Manyetizma",
+    "topic": "Manyetizma",
+    "subtopic": "Akımın manyetik alanı",
+    "learning_order": 20,
+    "prerequisites": [
+      "AYT-FIZ-019"
+    ],
+    "next_topics": [
+      "AYT-FIZ-021"
+    ],
+    "learning_objectives": [
+      "düz telin çevresindeki manyetik alanı belirler"
+    ],
+    "required_skills": [
+      "akımın oluşturduğu alanı çizme"
+    ],
+    "formulas": [
+      "B = k·I/d (düz tel)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Akımın manyetik alanı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Düz telin çevresindeki manyetik alanı belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-021",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Manyetizma",
+    "topic": "Manyetizma",
+    "subtopic": "Manyetik kuvvet",
+    "learning_order": 21,
+    "prerequisites": [
+      "AYT-FIZ-020"
+    ],
+    "next_topics": [
+      "AYT-FIZ-022"
+    ],
+    "learning_objectives": [
+      "manyetik alanda hareket eden yükün kuvvetini hesaplar"
+    ],
+    "required_skills": [
+      "manyetik kuvvetin yönünü ve büyüklüğünü bulma"
+    ],
+    "formulas": [
+      "F = B·I·L·sinθ",
+      "F = qvB·sinθ"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Manyetik kuvvet konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Manyetik alanda hareket eden yükün kuvvetini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-022",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Manyetizma",
+    "topic": "Manyetizma",
+    "subtopic": "İndüksiyon ve Lenz yasası",
+    "learning_order": 22,
+    "prerequisites": [
+      "AYT-FIZ-021"
+    ],
+    "next_topics": [
+      "AYT-FIZ-023"
+    ],
+    "learning_objectives": [
+      "değişen manyetik akının oluşturduğu emk'yı hesaplar"
+    ],
+    "required_skills": [
+      "indüksiyon emk'sini hesaplama",
+      "Lenz yasasıyla yön bulma"
+    ],
+    "formulas": [
+      "ε = -N·ΔΦ/Δt",
+      "Φ = B·A·cosθ"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "İndüksiyon ve Lenz yasası konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Değişen manyetik akının oluşturduğu emk'yı hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-023",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Dalgalar (İleri)",
+    "topic": "Dalgalar (İleri)",
+    "subtopic": "Dalga hareketi ve girişim",
+    "learning_order": 23,
+    "prerequisites": [
+      "AYT-FIZ-022"
+    ],
+    "next_topics": [
+      "AYT-FIZ-024"
+    ],
+    "learning_objectives": [
+      "iki dalganın girişim desenini açıklar"
+    ],
+    "required_skills": [
+      "girişim desenini yorumlama"
+    ],
+    "formulas": [
+      "v = λf",
+      "yapıcı girişim: yol farkı = nλ"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Dalga hareketi ve girişim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki dalganın girişim desenini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-024",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Dalgalar (İleri)",
+    "topic": "Dalgalar (İleri)",
+    "subtopic": "Ses, deprem ve elektromanyetik dalgalar",
+    "learning_order": 24,
+    "prerequisites": [
+      "AYT-FIZ-023"
+    ],
+    "next_topics": [
+      "AYT-FIZ-025"
+    ],
+    "learning_objectives": [
+      "elektromanyetik dalgaları dalga boyuna göre sıralar"
+    ],
+    "required_skills": [
+      "dalga türlerini karşılaştırma"
+    ],
+    "formulas": [
+      "c = 3×10⁸ m/s"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Ses, deprem ve elektromanyetik dalgalar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Elektromanyetik dalgaları dalga boyuna göre sıralar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-025",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Optik (İleri)",
+    "topic": "Optik (İleri)",
+    "subtopic": "Küresel aynalar",
+    "learning_order": 25,
+    "prerequisites": [
+      "AYT-FIZ-024"
+    ],
+    "next_topics": [
+      "AYT-FIZ-026"
+    ],
+    "learning_objectives": [
+      "küresel aynada görüntünün yerini ve özelliğini bulur"
+    ],
+    "required_skills": [
+      "ayna denklemiyle görüntü bulma"
+    ],
+    "formulas": [
+      "1/f = 1/a + 1/b",
+      "f = R/2"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Küresel aynalar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Küresel aynada görüntünün yerini ve özelliğini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-026",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Optik (İleri)",
+    "topic": "Optik (İleri)",
+    "subtopic": "Mercekler ve görüntü",
+    "learning_order": 26,
+    "prerequisites": [
+      "AYT-FIZ-025"
+    ],
+    "next_topics": [
+      "AYT-FIZ-027"
+    ],
+    "learning_objectives": [
+      "mercek sistemlerinde görüntüyü ve büyütmeyi bulur"
+    ],
+    "required_skills": [
+      "mercek denklemiyle görüntü hesaplama"
+    ],
+    "formulas": [
+      "1/f = 1/a + 1/b",
+      "m = -b/a"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Mercekler ve görüntü konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Mercek sistemlerinde görüntüyü ve büyütmeyi bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-027",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Optik (İleri)",
+    "topic": "Optik (İleri)",
+    "subtopic": "Kırılma (ileri) ve prizma",
+    "learning_order": 27,
+    "prerequisites": [
+      "AYT-FIZ-026"
+    ],
+    "next_topics": [
+      "AYT-FIZ-028"
+    ],
+    "learning_objectives": [
+      "tam yansıma sınır açısını hesaplar"
+    ],
+    "required_skills": [
+      "prizmada sapma hesaplama"
+    ],
+    "formulas": [
+      "n₁sinθ₁=n₂sinθ₂",
+      "sinθ_sınır = n₂/n₁"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kırılma (ileri) ve prizma konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Tam yansıma sınır açısını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-028",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Optik (İleri)",
+    "topic": "Optik (İleri)",
+    "subtopic": "Girişim, kırınım ve polarizasyon",
+    "learning_order": 28,
+    "prerequisites": [
+      "AYT-FIZ-027"
+    ],
+    "next_topics": [
+      "AYT-FIZ-029"
+    ],
+    "learning_objectives": [
+      "çift yarık deneyinde saçak aralığını hesaplar"
+    ],
+    "required_skills": [
+      "girişim saçak aralığı hesaplama"
+    ],
+    "formulas": [
+      "Δx = λL/d"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Girişim, kırınım ve polarizasyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çift yarık deneyinde saçak aralığını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-029",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Modern Fizik",
+    "topic": "Modern Fizik",
+    "subtopic": "Fotoelektrik olay",
+    "learning_order": 29,
+    "prerequisites": [
+      "AYT-FIZ-028"
+    ],
+    "next_topics": [
+      "AYT-FIZ-030"
+    ],
+    "learning_objectives": [
+      "fotoelektronun kinetik enerjisini hesaplar"
+    ],
+    "required_skills": [
+      "fotoelektrik denklemi uygulama"
+    ],
+    "formulas": [
+      "E = hf",
+      "E_k = hf - W"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Fotoelektrik olay konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Fotoelektronun kinetik enerjisini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-030",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Modern Fizik",
+    "topic": "Modern Fizik",
+    "subtopic": "Compton olayı ve de Broglie",
+    "learning_order": 30,
+    "prerequisites": [
+      "AYT-FIZ-029"
+    ],
+    "next_topics": [
+      "AYT-FIZ-031"
+    ],
+    "learning_objectives": [
+      "bir parçacığın de Broglie dalga boyunu bulur"
+    ],
+    "required_skills": [
+      "de Broglie dalga boyu hesaplama"
+    ],
+    "formulas": [
+      "λ = h/p",
+      "E = hc/λ"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Compton olayı ve de Broglie konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir parçacığın de Broglie dalga boyunu bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-031",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Modern Fizik",
+    "topic": "Modern Fizik",
+    "subtopic": "Atom modelleri ve spektrumlar",
+    "learning_order": 31,
+    "prerequisites": [
+      "AYT-FIZ-030"
+    ],
+    "next_topics": [
+      "AYT-FIZ-032"
+    ],
+    "learning_objectives": [
+      "hidrojen atomunda geçiş enerjisini hesaplar"
+    ],
+    "required_skills": [
+      "enerji seviyeleri arası geçişi yorumlama"
+    ],
+    "formulas": [
+      "E_n = -13,6/n² eV"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Atom modelleri ve spektrumlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Hidrojen atomunda geçiş enerjisini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-FIZ-032",
+    "course": "Fizik",
+    "exam_type": "AYT",
+    "category": "Modern Fizik",
+    "topic": "Modern Fizik",
+    "subtopic": "Radyoaktivite ve nükleer fizik",
+    "learning_order": 32,
+    "prerequisites": [
+      "AYT-FIZ-031"
+    ],
+    "next_topics": [],
+    "learning_objectives": [
+      "radyoaktif bozunma ve enerji hesabı yapar"
+    ],
+    "required_skills": [
+      "yarılanma süresi problemi çözme",
+      "nükleer denklem denkleştirme"
+    ],
+    "formulas": [
+      "N = N₀(1/2)^(t/T)",
+      "E = Δm·c²"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Radyoaktivite ve nükleer fizik konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Radyoaktif bozunma ve enerji hesabı yapar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

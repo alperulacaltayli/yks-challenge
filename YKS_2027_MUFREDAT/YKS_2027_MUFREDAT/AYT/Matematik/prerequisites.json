@@ -1,0 +1,358 @@
+{
+  "AYT-MAT-001": {
+    "onceki_konular": [
+      "TYT-MAT-044"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-002"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Veri grafikleri ve yorumlama konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-002": {
+    "onceki_konular": [
+      "AYT-MAT-001"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fonksiyonlarda tanım ve görüntü kümeleri (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-003": {
+    "onceki_konular": [
+      "AYT-MAT-002"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Bileşke ve ters fonksiyon uygulamaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-004": {
+    "onceki_konular": [
+      "AYT-MAT-003"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Grafik dönüşümleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-005": {
+    "onceki_konular": [
+      "AYT-MAT-004"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Özel fonksiyonlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-006": {
+    "onceki_konular": [
+      "AYT-MAT-005"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-007"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Polinomlarda bölme (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-007": {
+    "onceki_konular": [
+      "AYT-MAT-006"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-008"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kalan ve çarpan teoremleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-008": {
+    "onceki_konular": [
+      "AYT-MAT-007"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Polinom denklemleri ve grafikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-009": {
+    "onceki_konular": [
+      "AYT-MAT-008"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kök-katsayı ilişkileri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-010": {
+    "onceki_konular": [
+      "AYT-MAT-009"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İkinci derece eşitsizlikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-011": {
+    "onceki_konular": [
+      "AYT-MAT-010"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Parabol uygulamaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-012": {
+    "onceki_konular": [
+      "AYT-MAT-011"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-013"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): Vektörlerde toplama ve bileşenler"
+    ],
+    "neden_bu_sirada": "Bu konu, Açı ölçü birimleri ve birim çember konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): Vektörlerde toplama ve bileşenler."
+  },
+  "AYT-MAT-013": {
+    "onceki_konular": [
+      "AYT-MAT-012"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Trigonometrik fonksiyonlar ve özdeşlikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-014": {
+    "onceki_konular": [
+      "AYT-MAT-013"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-015"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Toplam-fark ve yarım açı formülleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-015": {
+    "onceki_konular": [
+      "AYT-MAT-014"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-016"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (AYT): Asit-baz dengesi (Ka, Kb)"
+    ],
+    "neden_bu_sirada": "Bu konu, Trigonometrik denklemler ve üçgende trigonometri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (AYT): Asit-baz dengesi (Ka, Kb)."
+  },
+  "AYT-MAT-016": {
+    "onceki_konular": [
+      "AYT-MAT-015"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-017"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Logaritma tanımı ve özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-017": {
+    "onceki_konular": [
+      "AYT-MAT-016"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Logaritmik denklemler ve uygulamalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-018": {
+    "onceki_konular": [
+      "AYT-MAT-017"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Dizi kavramı ve genel terim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-019": {
+    "onceki_konular": [
+      "AYT-MAT-018"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Aritmetik dizi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-020": {
+    "onceki_konular": [
+      "AYT-MAT-019"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Geometrik dizi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-021": {
+    "onceki_konular": [
+      "AYT-MAT-020"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Toplam sembolü konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-022": {
+    "onceki_konular": [
+      "AYT-MAT-021"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çarpım sembolü ve seriler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-023": {
+    "onceki_konular": [
+      "AYT-MAT-022"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Limit kavramı ve özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-024": {
+    "onceki_konular": [
+      "AYT-MAT-023"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-025"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Belirsizlikler ve limit alma konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-025": {
+    "onceki_konular": [
+      "AYT-MAT-024"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-026"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): Bir boyutta ivmeli hareket (ileri)"
+    ],
+    "neden_bu_sirada": "Bu konu, Süreklilik konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): Bir boyutta ivmeli hareket (ileri)."
+  },
+  "AYT-MAT-026": {
+    "onceki_konular": [
+      "AYT-MAT-025"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-027"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Türev tanımı ve temel kurallar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-027": {
+    "onceki_konular": [
+      "AYT-MAT-026"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-028"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Zincir kuralı ve bileşke türevi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-028": {
+    "onceki_konular": [
+      "AYT-MAT-027"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-029"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Türevin geometrik yorumu ve teğet konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-029": {
+    "onceki_konular": [
+      "AYT-MAT-028"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-030"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Ekstremum ve grafik çizimi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-030": {
+    "onceki_konular": [
+      "AYT-MAT-029"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-031"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Türev uygulamaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-031": {
+    "onceki_konular": [
+      "AYT-MAT-030"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-032"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Belirsiz integral ve temel kurallar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-032": {
+    "onceki_konular": [
+      "AYT-MAT-031"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-033"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): İş-enerji teoremi"
+    ],
+    "neden_bu_sirada": "Bu konu, Değişken değiştirme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): İş-enerji teoremi."
+  },
+  "AYT-MAT-033": {
+    "onceki_konular": [
+      "AYT-MAT-032"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-034"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Belirli integral ve alan konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-034": {
+    "onceki_konular": [
+      "AYT-MAT-033"
+    ],
+    "sonraki_konular": [
+      "AYT-MAT-035"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İntegral uygulamaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-MAT-035": {
+    "onceki_konular": [
+      "AYT-MAT-034"
+    ],
+    "sonraki_konular": [],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Koşullu olasılık ve bağımsızlık konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

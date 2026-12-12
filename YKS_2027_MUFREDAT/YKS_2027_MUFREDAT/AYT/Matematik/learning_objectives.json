@@ -1,0 +1,595 @@
+{
+  "AYT-MAT-001": {
+    "kavramlar": [
+      "tanım kümesi",
+      "görüntü kümesi",
+      "parçalı fonksiyon"
+    ],
+    "beceriler": [
+      "karmaşık tanım kümelerini belirleme"
+    ],
+    "formuller_kurallar": [
+      "f(x)=√(g(x)) → g(x) ≥ 0"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kök ve kesir içeren fonksiyonların tanım kümesini bulur"
+    ]
+  },
+  "AYT-MAT-002": {
+    "kavramlar": [
+      "bileşke",
+      "ters fonksiyon",
+      "bire bir örten"
+    ],
+    "beceriler": [
+      "bileşke ve ters işlemlerini birlikte kullanma"
+    ],
+    "formuller_kurallar": [
+      "(f∘g)⁻¹ = g⁻¹∘f⁻¹"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "karmaşık bileşke fonksiyonların tersini bulur"
+    ]
+  },
+  "AYT-MAT-003": {
+    "kavramlar": [
+      "öteleme",
+      "gerilme",
+      "yansıma"
+    ],
+    "beceriler": [
+      "f(x)+k, f(x-k), -f(x) dönüşümlerini uygulama"
+    ],
+    "formuller_kurallar": [
+      "y = f(x-h)+k"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "temel fonksiyon grafiğinden dönüşümle yeni grafik çizer"
+    ]
+  },
+  "AYT-MAT-004": {
+    "kavramlar": [
+      "parçalı fonksiyon",
+      "işaret fonksiyonu",
+      "mutlak değer fonksiyonu"
+    ],
+    "beceriler": [
+      "parçalı fonksiyonu parçalarına göre değerlendirme"
+    ],
+    "formuller_kurallar": [
+      "sgn(x)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "parçalı fonksiyonun belirtilen aralıktaki değerini hesaplar"
+    ]
+  },
+  "AYT-MAT-005": {
+    "kavramlar": [
+      "bölünen",
+      "bölen",
+      "bölüm",
+      "kalan polinomu"
+    ],
+    "beceriler": [
+      "uzun bölme ve sentetik bölme"
+    ],
+    "formuller_kurallar": [
+      "P(x)=B(x)Q(x)+K(x), der(K)<der(B)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "yüksek dereceli polinomu böler"
+    ]
+  },
+  "AYT-MAT-006": {
+    "kavramlar": [
+      "kalan teoremi",
+      "çarpan teoremi"
+    ],
+    "beceriler": [
+      "kalanı kısa yolla bulma",
+      "çarpan olup olmadığını test etme"
+    ],
+    "formuller_kurallar": [
+      "P(a)=0 ⇔ (x-a) P(x)'in çarpanıdır"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bölmeden kalanı hesaplar"
+    ]
+  },
+  "AYT-MAT-007": {
+    "kavramlar": [
+      "kök",
+      "katlı kök",
+      "grafik davranışı"
+    ],
+    "beceriler": [
+      "kökleri kullanarak grafik çizme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "polinomun köklerini ve işaretini grafikle ilişkilendirir"
+    ]
+  },
+  "AYT-MAT-008": {
+    "kavramlar": [
+      "kökler toplamı",
+      "kökler çarpımı",
+      "kökler farkı"
+    ],
+    "beceriler": [
+      "kök-katsayı bağıntılarını kullanma"
+    ],
+    "formuller_kurallar": [
+      "x₁+x₂=-b/a",
+      "x₁x₂=c/a",
+      "|x₁-x₂|=√Δ/|a|"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen köklerden denklem kurar"
+    ]
+  },
+  "AYT-MAT-009": {
+    "kavramlar": [
+      "işaret tablosu",
+      "çözüm kümesi",
+      "baş katsayı"
+    ],
+    "beceriler": [
+      "işaret tablosu kurma",
+      "eşitsizlik çözüm kümesini aralık olarak yazma"
+    ],
+    "formuller_kurallar": [
+      "ax²+bx+c>0 çözümü işaret tablosuyla"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "ikinci derece eşitsizliği işaret tablosuyla çözer"
+    ]
+  },
+  "AYT-MAT-010": {
+    "kavramlar": [
+      "tepe noktası",
+      "maksimum-minimum"
+    ],
+    "beceriler": [
+      "optimizasyon problemlerini parabolle modelleme"
+    ],
+    "formuller_kurallar": [
+      "tepe noktası ( -b/2a , f(-b/2a) )"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "maksimum-minimum değer problemlerini çözer"
+    ]
+  },
+  "AYT-MAT-011": {
+    "kavramlar": [
+      "derece",
+      "radyan",
+      "birim çember",
+      "esas ölçü"
+    ],
+    "beceriler": [
+      "derece-radyan dönüşümü",
+      "birim çemberde nokta okuma"
+    ],
+    "formuller_kurallar": [
+      "180° = π radyan",
+      "1 rad ≈ 57,3°"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "açıları radyana çevirir",
+      "birim çemberde trigonometrik değerleri belirler"
+    ]
+  },
+  "AYT-MAT-012": {
+    "kavramlar": [
+      "sinüs",
+      "kosinüs",
+      "tanjant",
+      "kotanjant",
+      "trigonometrik özdeşlik"
+    ],
+    "beceriler": [
+      "özdeşlik ispatlama",
+      "ifade sadeleştirme"
+    ],
+    "formuller_kurallar": [
+      "sin²x+cos²x=1",
+      "tanx=sinx/cosx",
+      "1+tan²x=1/cos²x"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "trigonometrik ifadeleri sadeleştirir"
+    ]
+  },
+  "AYT-MAT-013": {
+    "kavramlar": [
+      "toplam formülü",
+      "yarım açı",
+      "çarpım-toplam dönüşümü"
+    ],
+    "beceriler": [
+      "formülleri birleşik problemlerde kullanma"
+    ],
+    "formuller_kurallar": [
+      "sin(a±b)=sina·cosb±cosa·sinb",
+      "cos2x=1-2sin²x",
+      "sin2x=2sinx·cosx"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "toplam-fark ve yarım açı formüllerini uygular"
+    ]
+  },
+  "AYT-MAT-014": {
+    "kavramlar": [
+      "trigonometrik denklem",
+      "sinüs teoremi",
+      "kosinüs teoremi"
+    ],
+    "beceriler": [
+      "denklemin genel çözümünü yazma",
+      "üçgende kenar-açı hesabı"
+    ],
+    "formuller_kurallar": [
+      "a/sinA = b/sinB = c/sinC",
+      "a²=b²+c²-2bc·cosA",
+      "Alan = ½bc·sinA"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "trigonometrik denklemin genel çözüm kümesini bulur",
+      "üçgende bilinmeyen kenarı hesaplar"
+    ]
+  },
+  "AYT-MAT-015": {
+    "kavramlar": [
+      "logaritma",
+      "taban",
+      "doğal logaritma"
+    ],
+    "beceriler": [
+      "logaritma kurallarını uygulama",
+      "taban değiştirme"
+    ],
+    "formuller_kurallar": [
+      "log_a b = c ⇔ a^c = b",
+      "log(xy)=logx+logy",
+      "log_a b = log b / log a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "logaritmik ifadeleri sadeleştirir"
+    ]
+  },
+  "AYT-MAT-016": {
+    "kavramlar": [
+      "logaritmik denklem",
+      "üstel denklem"
+    ],
+    "beceriler": [
+      "logaritma ile üstel denklem çözme"
+    ],
+    "formuller_kurallar": [
+      "a^x = b → x = log_a b"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "üstel ve logaritmik denklemleri çözer"
+    ]
+  },
+  "AYT-MAT-017": {
+    "kavramlar": [
+      "dizi",
+      "genel terim",
+      "indis"
+    ],
+    "beceriler": [
+      "genel terimden terim hesaplama",
+      "kural bulma"
+    ],
+    "formuller_kurallar": [
+      "aₙ = f(n)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen dizinin ilk terimlerini hesaplar"
+    ]
+  },
+  "AYT-MAT-018": {
+    "kavramlar": [
+      "aritmetik dizi",
+      "ortak fark"
+    ],
+    "beceriler": [
+      "ortak farkı bulma",
+      "terim ve toplam hesaplama"
+    ],
+    "formuller_kurallar": [
+      "aₙ=a₁+(n-1)d",
+      "Sₙ = n(a₁+aₙ)/2"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "aritmetik dizinin istenen terimini ve ilk n terim toplamını bulur"
+    ]
+  },
+  "AYT-MAT-019": {
+    "kavramlar": [
+      "geometrik dizi",
+      "ortak oran"
+    ],
+    "beceriler": [
+      "ortak oranı bulma",
+      "terim ve toplam hesaplama"
+    ],
+    "formuller_kurallar": [
+      "aₙ=a₁·r^(n-1)",
+      "Sₙ = a₁(1-rⁿ)/(1-r)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "geometrik dizinin istenen terimini ve toplamını bulur"
+    ]
+  },
+  "AYT-MAT-020": {
+    "kavramlar": [
+      "sigma",
+      "toplam sembolü",
+      "indis"
+    ],
+    "beceriler": [
+      "toplamı açarak yazma",
+      "toplam özelliklerini kullanma"
+    ],
+    "formuller_kurallar": [
+      "Σ(k=1..n) k = n(n+1)/2",
+      "Σk² = n(n+1)(2n+1)/6"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen toplamı hesaplar"
+    ]
+  },
+  "AYT-MAT-021": {
+    "kavramlar": [
+      "pi çarpım sembolü",
+      "seri",
+      "kısmi toplam"
+    ],
+    "beceriler": [
+      "çarpım sembolünü açma",
+      "seri toplamı hesaplama"
+    ],
+    "formuller_kurallar": [
+      "Π(k=1..n) k = n!"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çarpım sembolünü ve basit serileri hesaplar"
+    ]
+  },
+  "AYT-MAT-022": {
+    "kavramlar": [
+      "limit",
+      "sağ-sol limit",
+      "limitsizlik"
+    ],
+    "beceriler": [
+      "limiti grafikten ve cebirsel olarak bulma"
+    ],
+    "formuller_kurallar": [
+      "lim(x→a) f(x)=L"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir fonksiyonun belirtilen noktadaki limitini bulur"
+    ]
+  },
+  "AYT-MAT-023": {
+    "kavramlar": [
+      "0/0 belirsizliği",
+      "sonsuz/sonsuz",
+      "L'Hôpital"
+    ],
+    "beceriler": [
+      "belirsizliği giderme",
+      "çarpanlara ayırma ve eşlenik kullanma"
+    ],
+    "formuller_kurallar": [
+      "lim(sinx/x)=1 (x→0)",
+      "L'Hôpital kuralı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "belirsizlik içeren limitleri hesaplar"
+    ]
+  },
+  "AYT-MAT-024": {
+    "kavramlar": [
+      "süreklilik",
+      "süreksizlik türleri"
+    ],
+    "beceriler": [
+      "süreklilik koşullarını test etme"
+    ],
+    "formuller_kurallar": [
+      "lim f(x)=f(a)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "fonksiyonun bir noktada sürekli olup olmadığını belirler"
+    ]
+  },
+  "AYT-MAT-025": {
+    "kavramlar": [
+      "türev",
+      "anlık değişim oranı",
+      "türev kuralları"
+    ],
+    "beceriler": [
+      "tanımdan türev alma",
+      "temel türev kurallarını uygulama"
+    ],
+    "formuller_kurallar": [
+      "f'(x)=lim(h→0)(f(x+h)-f(x))/h",
+      "(xⁿ)'=n·x^(n-1)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "polinom ve temel fonksiyonların türevini alır"
+    ]
+  },
+  "AYT-MAT-026": {
+    "kavramlar": [
+      "zincir kuralı",
+      "iç fonksiyon"
+    ],
+    "beceriler": [
+      "bileşke fonksiyonun türevini alma"
+    ],
+    "formuller_kurallar": [
+      "(f(g(x)))' = f'(g(x))·g'(x)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bileşke fonksiyonların türevini alır"
+    ]
+  },
+  "AYT-MAT-027": {
+    "kavramlar": [
+      "teğet",
+      "eğim",
+      "normal"
+    ],
+    "beceriler": [
+      "teğet ve normal denklemi yazma"
+    ],
+    "formuller_kurallar": [
+      "m=f'(a)",
+      "y-f(a)=f'(a)(x-a)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir noktadaki teğet doğrusunun denklemini yazar"
+    ]
+  },
+  "AYT-MAT-028": {
+    "kavramlar": [
+      "yerel maksimum",
+      "yerel minimum",
+      "artma-azalma",
+      "dönüm noktası"
+    ],
+    "beceriler": [
+      "birinci ve ikinci türevle grafik analizi"
+    ],
+    "formuller_kurallar": [
+      "f'(x)=0 kritik nokta",
+      "f''(x) işareti konkavlık"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "fonksiyonun ekstremum noktalarını bulur ve grafiğini çizer"
+    ]
+  },
+  "AYT-MAT-029": {
+    "kavramlar": [
+      "optimizasyon",
+      "hız",
+      "marjinal"
+    ],
+    "beceriler": [
+      "gerçek hayat problemlerini türevle modelleme"
+    ],
+    "formuller_kurallar": [
+      "v(t)=s'(t)",
+      "a(t)=v'(t)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "maksimum-minimum ve hız problemlerini türevle çözer"
+    ]
+  },
+  "AYT-MAT-030": {
+    "kavramlar": [
+      "belirsiz integral",
+      "integral sabiti",
+      "ters türev"
+    ],
+    "beceriler": [
+      "temel integral formüllerini uygulama"
+    ],
+    "formuller_kurallar": [
+      "∫xⁿdx = x^(n+1)/(n+1)+C"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "temel fonksiyonların belirsiz integralini alır"
+    ]
+  },
+  "AYT-MAT-031": {
+    "kavramlar": [
+      "değişken değiştirme",
+      "diferansiyel"
+    ],
+    "beceriler": [
+      "u yerine koyma yöntemini uygulama"
+    ],
+    "formuller_kurallar": [
+      "∫f(g(x))g'(x)dx = ∫f(u)du"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "değişken değiştirerek integral alır"
+    ]
+  },
+  "AYT-MAT-032": {
+    "kavramlar": [
+      "belirli integral",
+      "alan",
+      "integral sınırları"
+    ],
+    "beceriler": [
+      "belirli integral hesaplama",
+      "eğri altında kalan alanı bulma"
+    ],
+    "formuller_kurallar": [
+      "∫(a..b) f(x)dx = F(b)-F(a)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "belirli integralle alan hesaplar"
+    ]
+  },
+  "AYT-MAT-033": {
+    "kavramlar": [
+      "hacim",
+      "ortalama değer",
+      "yol"
+    ],
+    "beceriler": [
+      "integrali hacim ve toplam nicelik için kullanma"
+    ],
+    "formuller_kurallar": [
+      "V=π∫y²dx"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dönel cisim hacmi ve ortalama değer hesaplar"
+    ]
+  },
+  "AYT-MAT-034": {
+    "kavramlar": [
+      "koşullu olasılık",
+      "bağımsız olay",
+      "bağımlı olay"
+    ],
+    "beceriler": [
+      "koşullu olasılık hesaplama",
+      "bağımsızlık testi"
+    ],
+    "formuller_kurallar": [
+      "P(A|B)=P(A∩B)/P(B)",
+      "P(A∩B)=P(A)P(B) (bağımsız)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "koşullu olasılık problemlerini çözer"
+    ]
+  },
+  "AYT-MAT-035": {
+    "kavramlar": [
+      "binom dağılımı",
+      "beklenen değer",
+      "varyans"
+    ],
+    "beceriler": [
+      "binom olasılık hesaplama"
+    ],
+    "formuller_kurallar": [
+      "P(X=k)=C(n,k)p^k(1-p)^(n-k)",
+      "E(X)=np"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "binom dağılımıyla olasılık hesaplar"
+    ]
+  }
+}

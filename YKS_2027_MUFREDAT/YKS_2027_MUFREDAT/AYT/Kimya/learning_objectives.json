@@ -1,0 +1,495 @@
+{
+  "AYT-KIM-001": {
+    "kavramlar": [
+      "baş kuantum sayısı",
+      "açısal momentum",
+      "manyetik",
+      "spin",
+      "orbital"
+    ],
+    "beceriler": [
+      "kuantum sayılarını ilişkilendirme",
+      "orbital gösterimi yazma"
+    ],
+    "formuller_kurallar": [
+      "2n² kuralı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen kuantum sayılarının geçerliliğini test eder"
+    ]
+  },
+  "AYT-KIM-002": {
+    "kavramlar": [
+      "orbitallere yerleşme",
+      "Aufbau",
+      "Hund",
+      "Pauli"
+    ],
+    "beceriler": [
+      "elementin elektron dizilimini yazma"
+    ],
+    "formuller_kurallar": [
+      "1s²2s²2p⁶...",
+      "(n+l) kuralı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "atom ve iyonların elektron dizilimini yazar"
+    ]
+  },
+  "AYT-KIM-003": {
+    "kavramlar": [
+      "atom yarıçapı",
+      "iyonlaşma enerjisi",
+      "elektron ilgisi",
+      "elektronegatiflik"
+    ],
+    "beceriler": [
+      "periyodik eğilimleri gerekçelendirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "izoelektronik taneciklerin yarıçaplarını sıralar"
+    ]
+  },
+  "AYT-KIM-004": {
+    "kavramlar": [
+      "ardışık iyonlaşma",
+      "soygaz kararlılığı",
+      "yarı dolu orbital"
+    ],
+    "beceriler": [
+      "iyonlaşma enerjisi grafiğini yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "ardışık iyonlaşma enerjilerinden elementin grubunu tahmin eder"
+    ]
+  },
+  "AYT-KIM-005": {
+    "kavramlar": [
+      "Boyle",
+      "Charles",
+      "Gay-Lussac",
+      "Avogadro"
+    ],
+    "beceriler": [
+      "gaz yasalarını birleşik kullanma"
+    ],
+    "formuller_kurallar": [
+      "P₁V₁/T₁=P₂V₂/T₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "gazın son basınç, hacim ve sıcaklığını hesaplar"
+    ]
+  },
+  "AYT-KIM-006": {
+    "kavramlar": [
+      "ideal gaz",
+      "R sabiti",
+      "mol"
+    ],
+    "beceriler": [
+      "ideal gaz denklemini uygulama",
+      "molekül kütlesi bulma"
+    ],
+    "formuller_kurallar": [
+      "PV = nRT",
+      "d = PM/RT"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "ideal gaz denklemiyle mol ve yoğunluk hesaplar"
+    ]
+  },
+  "AYT-KIM-007": {
+    "kavramlar": [
+      "Dalton kısmi basınç",
+      "mol kesri"
+    ],
+    "beceriler": [
+      "kısmi basınç hesaplama"
+    ],
+    "formuller_kurallar": [
+      "P_toplam = P₁+P₂+...",
+      "P_i = X_i·P_toplam"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "karışımdaki gazların kısmi basıncını bulur"
+    ]
+  },
+  "AYT-KIM-008": {
+    "kavramlar": [
+      "van der Waals",
+      "ideal olmama",
+      "difüzyon",
+      "Graham yasası"
+    ],
+    "beceriler": [
+      "gerçek gaz sapmasını açıklama"
+    ],
+    "formuller_kurallar": [
+      "(P+an²/V²)(V-nb)=nRT"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "gerçek gazların hangi koşullarda ideale yaklaştığını açıklar"
+    ]
+  },
+  "AYT-KIM-009": {
+    "kavramlar": [
+      "molarite",
+      "molalite",
+      "kütle kesri",
+      "ppm"
+    ],
+    "beceriler": [
+      "farklı derişim birimlerine dönüşüm yapma"
+    ],
+    "formuller_kurallar": [
+      "m = n/kg çözücü",
+      "M = n/V"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çözeltinin molarite ve molalitesini hesaplar"
+    ]
+  },
+  "AYT-KIM-010": {
+    "kavramlar": [
+      "kaynama noktası yükselmesi",
+      "donma noktası düşmesi",
+      "osmoz"
+    ],
+    "beceriler": [
+      "koligatif özellikleri hesaplama"
+    ],
+    "formuller_kurallar": [
+      "ΔT_k = K_k·m·i",
+      "ΔT_d = K_d·m·i"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çözeltinin kaynama ve donma noktası değişimini hesaplar"
+    ]
+  },
+  "AYT-KIM-011": {
+    "kavramlar": [
+      "doymuş çözelti",
+      "çözünürlük",
+      "sıcaklık-basınç etkisi"
+    ],
+    "beceriler": [
+      "çözünürlüğü etkileyen etkenleri yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "sıcaklık ve basıncın çözünürlüğe etkisini açıklar"
+    ]
+  },
+  "AYT-KIM-012": {
+    "kavramlar": [
+      "entalpi",
+      "ekzotermik",
+      "endotermik",
+      "standart oluşum entalpisi"
+    ],
+    "beceriler": [
+      "entalpi değişimini hesaplama"
+    ],
+    "formuller_kurallar": [
+      "ΔH = ΣH_ürün - ΣH_giren"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "tepkimenin entalpi değişimini hesaplar"
+    ]
+  },
+  "AYT-KIM-013": {
+    "kavramlar": [
+      "Hess yasası",
+      "bağ enerjisi",
+      "enerji döngüsü"
+    ],
+    "beceriler": [
+      "dolaylı yoldan entalpi hesaplama"
+    ],
+    "formuller_kurallar": [
+      "ΔH = Σbağ(giren) - Σbağ(ürün)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "Hess yasasıyla bilinmeyen entalpiyi bulur"
+    ]
+  },
+  "AYT-KIM-014": {
+    "kavramlar": [
+      "enerji profili",
+      "aktifleşme enerjisi",
+      "geçiş durumu"
+    ],
+    "beceriler": [
+      "enerji diyagramı çizme ve yorumlama"
+    ],
+    "formuller_kurallar": [
+      "ΔH = E_a(ileri) - E_a(geri)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "enerji diyagramından ΔH ve Ea değerlerini okur"
+    ]
+  },
+  "AYT-KIM-015": {
+    "kavramlar": [
+      "tepkime hızı",
+      "hız ifadesi",
+      "k hız sabiti",
+      "derece"
+    ],
+    "beceriler": [
+      "hız ifadesi yazma",
+      "hız hesaplama"
+    ],
+    "formuller_kurallar": [
+      "r = k[A]^m[B]^n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "deneysel verilerden hız ifadesini çıkarır"
+    ]
+  },
+  "AYT-KIM-016": {
+    "kavramlar": [
+      "derişim",
+      "sıcaklık",
+      "yüzey alanı",
+      "katalizör"
+    ],
+    "beceriler": [
+      "faktörlerin hıza etkisini açıklama"
+    ],
+    "formuller_kurallar": [
+      "sıcaklık artışı k'yı artırır"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sıcaklık ve derişimin hıza etkisini gerekçelendirir"
+    ]
+  },
+  "AYT-KIM-017": {
+    "kavramlar": [
+      "mekanizma",
+      "hız belirleyen basamak",
+      "homojen-heterojen kataliz"
+    ],
+    "beceriler": [
+      "mekanizmadan hız ifadesi çıkarma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "çok basamaklı tepkimenin hız belirleyen basamağını belirler"
+    ]
+  },
+  "AYT-KIM-018": {
+    "kavramlar": [
+      "fiziksel-kimyasal denge",
+      "Kc",
+      "Kp",
+      "tepkime kesri"
+    ],
+    "beceriler": [
+      "denge sabiti yazma",
+      "denge hesaplaması"
+    ],
+    "formuller_kurallar": [
+      "Kc = [ürün]^k/[giren]^k",
+      "Kp = Kc(RT)^Δn"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "denge sabitini ve denge derişimlerini hesaplar"
+    ]
+  },
+  "AYT-KIM-019": {
+    "kavramlar": [
+      "denge kayması",
+      "etki-tepki",
+      "katalizör etkisi"
+    ],
+    "beceriler": [
+      "dengeye etki eden değişiklikleri yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "derişim, basınç ve sıcaklık değişiminde denge kaymasını açıklar"
+    ]
+  },
+  "AYT-KIM-020": {
+    "kavramlar": [
+      "Ka",
+      "Kb",
+      "zayıf asit",
+      "hidroliz",
+      "tampon"
+    ],
+    "beceriler": [
+      "zayıf asit pH'ı hesaplama"
+    ],
+    "formuller_kurallar": [
+      "Ka = [H⁺][A⁻]/[HA]",
+      "pH = ½(pKa - logC)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "zayıf asit çözeltisinin pH'ını hesaplar"
+    ]
+  },
+  "AYT-KIM-021": {
+    "kavramlar": [
+      "Kçç",
+      "ortak iyon",
+      "çökelme"
+    ],
+    "beceriler": [
+      "çözünürlük ve Kçç ilişkisini kullanma"
+    ],
+    "formuller_kurallar": [
+      "Kçç = [A⁺]^m[B⁻]^n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "az çözünen tuzun çözünürlüğünü hesaplar"
+    ]
+  },
+  "AYT-KIM-022": {
+    "kavramlar": [
+      "yükseltgenme",
+      "indirgenme",
+      "yükseltgenme basamağı",
+      "redoks denkleştirme"
+    ],
+    "beceriler": [
+      "yükseltgenme basamağı belirleme",
+      "redoks denkleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "redoks tepkimesini asidik/bazik ortamda denkleştirir"
+    ]
+  },
+  "AYT-KIM-023": {
+    "kavramlar": [
+      "galvanik hücre",
+      "anot-katot",
+      "standart potansiyel",
+      "elektroliz",
+      "Faraday"
+    ],
+    "beceriler": [
+      "hücre potansiyeli hesaplama",
+      "elektrolizde madde miktarı bulma"
+    ],
+    "formuller_kurallar": [
+      "E°_hücre = E°_katot - E°_anot",
+      "m = (Q·M)/(n·F)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir hücrenin potansiyelini ve elektroliz ürününü hesaplar"
+    ]
+  },
+  "AYT-KIM-024": {
+    "kavramlar": [
+      "tetra değerlik",
+      "sp³",
+      "sp²",
+      "sp",
+      "sigma-pi bağı"
+    ],
+    "beceriler": [
+      "hibritleşme türünü belirleme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir organik molekülde karbonun hibritleşmesini belirler"
+    ]
+  },
+  "AYT-KIM-025": {
+    "kavramlar": [
+      "alkan",
+      "izomer",
+      "adlandırma",
+      "yanma"
+    ],
+    "beceriler": [
+      "alkan adlandırma",
+      "izomer sayma"
+    ],
+    "formuller_kurallar": [
+      "C_nH_(2n+2)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dallı alkanları IUPAC kurallarına göre adlandırır"
+    ]
+  },
+  "AYT-KIM-026": {
+    "kavramlar": [
+      "alken",
+      "alkin",
+      "katılma tepkimesi",
+      "polimerleşme"
+    ],
+    "beceriler": [
+      "katılma tepkimesi yazma",
+      "adlandırma"
+    ],
+    "formuller_kurallar": [
+      "C_nH_(2n)",
+      "C_nH_(2n-2)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "alken ve alkinlerin katılma tepkimelerini yazar"
+    ]
+  },
+  "AYT-KIM-027": {
+    "kavramlar": [
+      "alkol",
+      "eter",
+      "fonksiyonel grup",
+      "yükseltgenme"
+    ],
+    "beceriler": [
+      "alkol adlandırma",
+      "yükseltgenme ürününü belirleme"
+    ],
+    "formuller_kurallar": [
+      "-OH fonksiyonel grubu"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "alkollerin birincil-ikincil-üçüncül olduğunu ayırt eder"
+    ]
+  },
+  "AYT-KIM-028": {
+    "kavramlar": [
+      "aldehit",
+      "keton",
+      "karboksilik asit",
+      "esterleşme"
+    ],
+    "beceriler": [
+      "karbonil bileşiklerini ayırt etme",
+      "tepkime yazma"
+    ],
+    "formuller_kurallar": [
+      "-CHO",
+      "-CO-",
+      "-COOH"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "aldehit ve ketonları ayırt eden testi açıklar"
+    ]
+  },
+  "AYT-KIM-029": {
+    "kavramlar": [
+      "ester",
+      "amin",
+      "amit",
+      "polimer"
+    ],
+    "beceriler": [
+      "yoğuşma polimeri açıklama"
+    ],
+    "formuller_kurallar": [
+      "esterleşme: asit + alkol"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "esterleşme tepkimesini yazar ve polimer türlerini sınıflandırır"
+    ]
+  }
+}

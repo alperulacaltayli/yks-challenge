@@ -1,0 +1,438 @@
+{
+  "TYT-BIY-001": {
+    "kavramlar": [
+      "biyoloji",
+      "alt dal",
+      "hipotez",
+      "kontrollü deney"
+    ],
+    "beceriler": [
+      "bilimsel yöntem basamaklarını uygulama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir biyolojik araştırmanın değişkenlerini belirler"
+    ]
+  },
+  "TYT-BIY-002": {
+    "kavramlar": [
+      "beslenme",
+      "solunum",
+      "boşaltım",
+      "üreme",
+      "homeostazi",
+      "organizasyon"
+    ],
+    "beceriler": [
+      "canlılık özelliklerini örneklerle açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir varlığın canlı olup olmadığını ortak özelliklerle gerekçelendirir"
+    ]
+  },
+  "TYT-BIY-003": {
+    "kavramlar": [
+      "su",
+      "mineral",
+      "çözücü",
+      "kohezyon"
+    ],
+    "beceriler": [
+      "suyun canlılar için önemini açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "suyun fiziksel-kimyasal özelliklerinin canlılığa katkısını açıklar"
+    ]
+  },
+  "TYT-BIY-004": {
+    "kavramlar": [
+      "monosakkarit",
+      "disakkarit",
+      "polisakkarit",
+      "glikozit bağı"
+    ],
+    "beceriler": [
+      "karbonhidratları sınıflandırma"
+    ],
+    "formuller_kurallar": [
+      "C₆H₁₂O₆"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "karbonhidrat çeşitlerini ve işlevlerini ayırt eder"
+    ]
+  },
+  "TYT-BIY-005": {
+    "kavramlar": [
+      "yağ asidi",
+      "trigliserit",
+      "fosfolipit",
+      "steroit",
+      "ester bağı"
+    ],
+    "beceriler": [
+      "lipitleri sınıflandırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "doymuş-doymamış yağ asitlerini karşılaştırır"
+    ]
+  },
+  "TYT-BIY-006": {
+    "kavramlar": [
+      "amino asit",
+      "peptit bağı",
+      "denatürasyon",
+      "birincil yapı"
+    ],
+    "beceriler": [
+      "protein yapısını ve bağlarını açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "proteinlerin üç boyutlu yapısının bozulmasını (denatürasyon) açıklar"
+    ]
+  },
+  "TYT-BIY-007": {
+    "kavramlar": [
+      "enzim",
+      "aktif bölge",
+      "substrat",
+      "kataliz",
+      "optimum pH-sıcaklık"
+    ],
+    "beceriler": [
+      "enzim çalışmasını etkileyen faktörleri yorumlama"
+    ],
+    "formuller_kurallar": [
+      "enzim + substrat ⇌ enzim-substrat kompleksi"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sıcaklık ve pH'ın enzim etkinliğine etkisini grafikle açıklar"
+    ]
+  },
+  "TYT-BIY-008": {
+    "kavramlar": [
+      "hücre kuramı",
+      "prokaryot",
+      "ökaryot",
+      "hücre zarı"
+    ],
+    "beceriler": [
+      "prokaryot ve ökaryot hücreyi karşılaştırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "prokaryot ve ökaryot hücrelerin farklarını listeler"
+    ]
+  },
+  "TYT-BIY-009": {
+    "kavramlar": [
+      "seçici geçirgen zar",
+      "difüzyon",
+      "ozmoz",
+      "aktif taşıma",
+      "endositoz"
+    ],
+    "beceriler": [
+      "taşıma türlerini ayırt etme",
+      "ozmoz problemi çözme"
+    ],
+    "formuller_kurallar": [
+      "su potansiyeli"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir maddenin zardan hangi yolla geçtiğini belirler"
+    ]
+  },
+  "TYT-BIY-010": {
+    "kavramlar": [
+      "mitokondri",
+      "ribozom",
+      "endoplazmik retikulum",
+      "golgi",
+      "lizozom",
+      "kloroplast"
+    ],
+    "beceriler": [
+      "organellerin işlevlerini eşleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir organelin işlevini ve hangi hücrelerde yoğun olduğunu açıklar"
+    ]
+  },
+  "TYT-BIY-011": {
+    "kavramlar": [
+      "çekirdek",
+      "kromatin",
+      "kromozom",
+      "çekirdekçik"
+    ],
+    "beceriler": [
+      "kromozom yapısını açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "DNA'nın çekirdekte kromozom olarak paketlenmesini açıklar"
+    ]
+  },
+  "TYT-BIY-012": {
+    "kavramlar": [
+      "mitoz",
+      "kardeş kromatit",
+      "iğ ipliği",
+      "sitokinez"
+    ],
+    "beceriler": [
+      "mitozun evrelerini sıralama"
+    ],
+    "formuller_kurallar": [
+      "2n → 2n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "mitozun evrelerini ve sonucunu açıklar"
+    ]
+  },
+  "TYT-BIY-013": {
+    "kavramlar": [
+      "mayoz",
+      "homolog kromozom",
+      "crossing-over",
+      "haploid"
+    ],
+    "beceriler": [
+      "mayoz evrelerini karşılaştırma",
+      "genetik çeşitliliği açıklama"
+    ],
+    "formuller_kurallar": [
+      "2n → n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "crossing-over ve bağımsız dağılımın çeşitliliğe katkısını açıklar"
+    ]
+  },
+  "TYT-BIY-014": {
+    "kavramlar": [
+      "eşeysiz üreme",
+      "eşeyli üreme",
+      "rejenerasyon",
+      "partenogenez"
+    ],
+    "beceriler": [
+      "üreme çeşitlerini karşılaştırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "canlı örnekleri üzerinden üreme tipini belirler"
+    ]
+  },
+  "TYT-BIY-015": {
+    "kavramlar": [
+      "gen",
+      "alel",
+      "genotip",
+      "fenotip",
+      "dominat-resesif"
+    ],
+    "beceriler": [
+      "genotip-fenotip ilişkisini kurma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "tek karakter için genotip ve fenotip oranlarını bulur"
+    ]
+  },
+  "TYT-BIY-016": {
+    "kavramlar": [
+      "monohibrit",
+      "dihibrit",
+      "Punnett karesi",
+      "bağımsız dağılım"
+    ],
+    "beceriler": [
+      "çaprazlama yapma",
+      "oran hesaplama"
+    ],
+    "formuller_kurallar": [
+      "9:3:3:1 (dihibrit)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dihibrit çaprazlamada fenotip oranlarını hesaplar"
+    ]
+  },
+  "TYT-BIY-017": {
+    "kavramlar": [
+      "eş baskınlık",
+      "çok alellilik",
+      "AB0 sistemi",
+      "Rh"
+    ],
+    "beceriler": [
+      "kan grubu çaprazlaması yapma"
+    ],
+    "formuller_kurallar": [
+      "IA, IB, i alelleri"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen ebeveynlerin çocuklarının kan grubu olasılıklarını bulur"
+    ]
+  },
+  "TYT-BIY-018": {
+    "kavramlar": [
+      "soy ağacı",
+      "X'e bağlı kalıtım",
+      "otozomal hastalık",
+      "taşıyıcı"
+    ],
+    "beceriler": [
+      "soy ağacından kalıtım tipini çıkarma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "soy ağacına bakarak kalıtım modelini belirler"
+    ]
+  },
+  "TYT-BIY-019": {
+    "kavramlar": [
+      "biyotik",
+      "abiyotik",
+      "popülasyon",
+      "komünite",
+      "biyosfer"
+    ],
+    "beceriler": [
+      "ekolojik kavramları hiyerarşik sıralama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "ekosistemin canlı ve cansız bileşenlerini örneklendirir"
+    ]
+  },
+  "TYT-BIY-020": {
+    "kavramlar": [
+      "üretici",
+      "tüketici",
+      "ayrıştırıcı",
+      "besin zinciri",
+      "enerji piramidi"
+    ],
+    "beceriler": [
+      "besin ağı çizme",
+      "enerji kaybını yorumlama"
+    ],
+    "formuller_kurallar": [
+      "%10 kuralı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "besin zincirindeki enerji kaybını açıklar"
+    ]
+  },
+  "TYT-BIY-021": {
+    "kavramlar": [
+      "karbon döngüsü",
+      "azot döngüsü",
+      "su döngüsü",
+      "fosfor döngüsü"
+    ],
+    "beceriler": [
+      "madde döngülerini şema üzerinde açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "karbon ve azot döngüsünün canlılar için önemini açıklar"
+    ]
+  },
+  "TYT-BIY-022": {
+    "kavramlar": [
+      "popülasyon büyüklüğü",
+      "taşıma kapasitesi",
+      "rekabet"
+    ],
+    "beceriler": [
+      "popülasyon grafiği yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "taşıma kapasitesinin popülasyon büyümesine etkisini açıklar"
+    ]
+  },
+  "TYT-BIY-023": {
+    "kavramlar": [
+      "sera etkisi",
+      "biyolojik çeşitlilik",
+      "endemik tür",
+      "sürdürülebilirlik"
+    ],
+    "beceriler": [
+      "çevre sorunlarının biyoçeşitliliğe etkisini açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "insan faaliyetlerinin biyoçeşitliliğe etkisini örneklerle açıklar"
+    ]
+  },
+  "TYT-BIY-024": {
+    "kavramlar": [
+      "taksonomi",
+      "tür",
+      "ikili adlandırma",
+      "filogenetik"
+    ],
+    "beceriler": [
+      "canlıyı taksonomik basamaklara yerleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bilimsel adlandırma kurallarını uygular"
+    ]
+  },
+  "TYT-BIY-025": {
+    "kavramlar": [
+      "bakteri",
+      "arke",
+      "protista",
+      "gram boyama"
+    ],
+    "beceriler": [
+      "prokaryot grupları karşılaştırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bakteri, arke ve protistlerin temel özelliklerini ayırt eder"
+    ]
+  },
+  "TYT-BIY-026": {
+    "kavramlar": [
+      "mantar",
+      "kitin",
+      "bitki",
+      "tohum",
+      "iletim demeti"
+    ],
+    "beceriler": [
+      "mantar ve bitki gruplarını karşılaştırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "mantarların ve bitkilerin sınıflandırılmasını açıklar"
+    ]
+  },
+  "TYT-BIY-027": {
+    "kavramlar": [
+      "omurgalı",
+      "omurgasız",
+      "virüs",
+      "konak"
+    ],
+    "beceriler": [
+      "hayvan gruplarını karşılaştırma",
+      "virüslerin özelliklerini açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "virüslerin canlılık tartışmasındaki yerini gerekçelendirir"
+    ]
+  }
+}

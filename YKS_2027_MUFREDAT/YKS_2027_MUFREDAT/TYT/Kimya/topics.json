@@ -1,0 +1,935 @@
+[
+  {
+    "id": "TYT-KIM-001",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimya Bilimi",
+    "topic": "Kimya Bilimi",
+    "subtopic": "Kimyanın alt dalları ve uğraş alanları",
+    "learning_order": 1,
+    "prerequisites": [],
+    "next_topics": [
+      "TYT-KIM-002"
+    ],
+    "learning_objectives": [
+      "bir çalışma alanının hangi kimya dalına girdiğini söyler"
+    ],
+    "required_skills": [
+      "kimya alt dallarını ayırt etme"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Kimyanın alt dalları ve uğraş alanları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir çalışma alanının hangi kimya dalına girdiğini söyler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-002",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimya Bilimi",
+    "topic": "Kimya Bilimi",
+    "subtopic": "Laboratuvar güvenliği ve malzemeler",
+    "learning_order": 2,
+    "prerequisites": [
+      "TYT-KIM-001"
+    ],
+    "next_topics": [
+      "TYT-KIM-003"
+    ],
+    "learning_objectives": [
+      "laboratuvar sembollerini tanır ve güvenli çalışma kurallarını açıklar"
+    ],
+    "required_skills": [
+      "güvenlik kurallarını uygulama",
+      "cam malzemeyi amacına göre seçme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Laboratuvar güvenliği ve malzemeler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Laboratuvar sembollerini tanır ve güvenli çalışma kurallarını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-003",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimya Bilimi",
+    "topic": "Kimya Bilimi",
+    "subtopic": "Bilimsel yöntem ve ölçüm",
+    "learning_order": 3,
+    "prerequisites": [
+      "TYT-KIM-002"
+    ],
+    "next_topics": [
+      "TYT-KIM-004"
+    ],
+    "learning_objectives": [
+      "bir deney taslağını bilimsel yöntem basamaklarıyla açıklar"
+    ],
+    "required_skills": [
+      "bilimsel süreci açıklama",
+      "ölçüm belirsizliğini yorumlama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Bilimsel yöntem ve ölçüm konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir deney taslağını bilimsel yöntem basamaklarıyla açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-004",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Atom ve Periyodik Sistem",
+    "topic": "Atom ve Periyodik Sistem",
+    "subtopic": "Atom modelleri",
+    "learning_order": 4,
+    "prerequisites": [
+      "TYT-KIM-003"
+    ],
+    "next_topics": [
+      "TYT-KIM-005"
+    ],
+    "learning_objectives": [
+      "atom modellerinin tarihsel gelişimini ve sınırlılıklarını açıklar"
+    ],
+    "required_skills": [
+      "atom modellerinin katkılarını karşılaştırma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Atom modelleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Atom modellerinin tarihsel gelişimini ve sınırlılıklarını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-005",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Atom ve Periyodik Sistem",
+    "topic": "Atom ve Periyodik Sistem",
+    "subtopic": "Atomun yapısı ve tanecikler",
+    "learning_order": 5,
+    "prerequisites": [
+      "TYT-KIM-004"
+    ],
+    "next_topics": [
+      "TYT-KIM-006"
+    ],
+    "learning_objectives": [
+      "bir atom veya iyonun proton, nötron, elektron sayısını bulur"
+    ],
+    "required_skills": [
+      "atom ve iyon tanecik sayılarını belirleme"
+    ],
+    "formulas": [
+      "kütle numarası = proton + nötron"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Atomun yapısı ve tanecikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir atom veya iyonun proton, nötron, elektron sayısını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-006",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Atom ve Periyodik Sistem",
+    "topic": "Atom ve Periyodik Sistem",
+    "subtopic": "Periyodik tablo ve yerleşim",
+    "learning_order": 6,
+    "prerequisites": [
+      "TYT-KIM-005"
+    ],
+    "next_topics": [
+      "TYT-KIM-007"
+    ],
+    "learning_objectives": [
+      "elektron diziliminden elementin grup ve periyodunu bulur"
+    ],
+    "required_skills": [
+      "elementin periyodik tablodaki yerini belirleme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Periyodik tablo ve yerleşim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Elektron diziliminden elementin grup ve periyodunu bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-007",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Atom ve Periyodik Sistem",
+    "topic": "Atom ve Periyodik Sistem",
+    "subtopic": "Periyodik özellikler",
+    "learning_order": 7,
+    "prerequisites": [
+      "TYT-KIM-006"
+    ],
+    "next_topics": [
+      "TYT-KIM-008"
+    ],
+    "learning_objectives": [
+      "atom yarıçapı ve iyonlaşma enerjisinin değişimini gerekçelendirir"
+    ],
+    "required_skills": [
+      "periyodik özelliklerin değişimini yorumlama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Periyodik özellikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Atom yarıçapı ve iyonlaşma enerjisinin değişimini gerekçelendirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-008",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyasal Türler Arası Etkileşimler",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "subtopic": "İyonik bağ",
+    "learning_order": 8,
+    "prerequisites": [
+      "TYT-KIM-007"
+    ],
+    "next_topics": [
+      "TYT-KIM-009"
+    ],
+    "learning_objectives": [
+      "iyonik bileşiğin formülünü ve oluşumunu açıklar"
+    ],
+    "required_skills": [
+      "iyonik bileşik formülü yazma",
+      "Lewis yapısı çizme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İyonik bağ konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İyonik bileşiğin formülünü ve oluşumunu açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-009",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyasal Türler Arası Etkileşimler",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "subtopic": "Kovalent bağ",
+    "learning_order": 9,
+    "prerequisites": [
+      "TYT-KIM-008"
+    ],
+    "next_topics": [
+      "TYT-KIM-010"
+    ],
+    "learning_objectives": [
+      "molekülün Lewis yapısını çizer ve bağ türünü belirler"
+    ],
+    "required_skills": [
+      "kovalent bağlı molekülün Lewis yapısını çizme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kovalent bağ konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Molekülün Lewis yapısını çizer ve bağ türünü belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-010",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyasal Türler Arası Etkileşimler",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "subtopic": "Metalik bağ",
+    "learning_order": 10,
+    "prerequisites": [
+      "TYT-KIM-009"
+    ],
+    "next_topics": [
+      "TYT-KIM-011"
+    ],
+    "learning_objectives": [
+      "metallerin iletkenlik ve işlenebilirliğini metalik bağla açıklar"
+    ],
+    "required_skills": [
+      "metallerin özelliklerini bağ yapısıyla açıklama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Metalik bağ konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Metallerin iletkenlik ve işlenebilirliğini metalik bağla açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-011",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyasal Türler Arası Etkileşimler",
+    "topic": "Kimyasal Türler Arası Etkileşimler",
+    "subtopic": "Zayıf etkileşimler ve hidrojen bağı",
+    "learning_order": 11,
+    "prerequisites": [
+      "TYT-KIM-010"
+    ],
+    "next_topics": [
+      "TYT-KIM-012"
+    ],
+    "learning_objectives": [
+      "kaynama noktası farklarını etkileşim türleriyle açıklar"
+    ],
+    "required_skills": [
+      "moleküller arası etkileşim türünü belirleme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Zayıf etkileşimler ve hidrojen bağı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kaynama noktası farklarını etkileşim türleriyle açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-012",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Maddenin Halleri",
+    "topic": "Maddenin Halleri",
+    "subtopic": "Katı, sıvı ve gazların özellikleri",
+    "learning_order": 12,
+    "prerequisites": [
+      "TYT-KIM-011"
+    ],
+    "next_topics": [
+      "TYT-KIM-013"
+    ],
+    "learning_objectives": [
+      "maddenin hallerini tanecik hareketiyle karşılaştırır"
+    ],
+    "required_skills": [
+      "halleri tanecik düzeyinde karşılaştırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Katı, sıvı ve gazların özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Maddenin hallerini tanecik hareketiyle karşılaştırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-013",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Maddenin Halleri",
+    "topic": "Maddenin Halleri",
+    "subtopic": "Hal değişimleri ve ısı",
+    "learning_order": 13,
+    "prerequisites": [
+      "TYT-KIM-012"
+    ],
+    "next_topics": [
+      "TYT-KIM-014"
+    ],
+    "learning_objectives": [
+      "hal değişimi grafiğini yorumlar"
+    ],
+    "required_skills": [
+      "ısınma-soğuma eğrisi yorumlama"
+    ],
+    "formulas": [
+      "Q = m·L"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Hal değişimleri ve ısı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Hal değişimi grafiğini yorumlar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-014",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Maddenin Halleri",
+    "topic": "Maddenin Halleri",
+    "subtopic": "Gazlar ve gaz yasaları (temel)",
+    "learning_order": 14,
+    "prerequisites": [
+      "TYT-KIM-013"
+    ],
+    "next_topics": [
+      "TYT-KIM-015"
+    ],
+    "learning_objectives": [
+      "ideal gazın basınç-hacim-sıcaklık ilişkisini kullanır"
+    ],
+    "required_skills": [
+      "gaz yasalarını uygulama"
+    ],
+    "formulas": [
+      "P₁V₁/T₁ = P₂V₂/T₂"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Gazlar ve gaz yasaları (temel) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İdeal gazın basınç-hacim-sıcaklık ilişkisini kullanır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-015",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "subtopic": "Kütlenin korunumu ve sabit oranlar",
+    "learning_order": 15,
+    "prerequisites": [
+      "TYT-KIM-014"
+    ],
+    "next_topics": [
+      "TYT-KIM-016"
+    ],
+    "learning_objectives": [
+      "tepkimelerde kütle korunumunu gösterir"
+    ],
+    "required_skills": [
+      "temel kanunları problemlerde kullanma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kütlenin korunumu ve sabit oranlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Tepkimelerde kütle korunumunu gösterir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-016",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "subtopic": "Mol kavramı",
+    "learning_order": 16,
+    "prerequisites": [
+      "TYT-KIM-015"
+    ],
+    "next_topics": [
+      "TYT-KIM-017"
+    ],
+    "learning_objectives": [
+      "madde miktarını mol cinsinden hesaplar"
+    ],
+    "required_skills": [
+      "mol-kütle-tanecik dönüşümü yapma"
+    ],
+    "formulas": [
+      "n = m/M",
+      "N = n·N_A",
+      "n = V/22,4 (NK)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Mol kavramı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Madde miktarını mol cinsinden hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-017",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "subtopic": "Kimyasal denklemler ve denkleştirme",
+    "learning_order": 17,
+    "prerequisites": [
+      "TYT-KIM-016"
+    ],
+    "next_topics": [
+      "TYT-KIM-018"
+    ],
+    "learning_objectives": [
+      "verilen bir tepkimeyi kütle korunumuna göre denkleştirir"
+    ],
+    "required_skills": [
+      "denklem denkleştirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kimyasal denklemler ve denkleştirme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen bir tepkimeyi kütle korunumuna göre denkleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-018",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "subtopic": "Mol hesaplamaları (stokiyometri)",
+    "learning_order": 18,
+    "prerequisites": [
+      "TYT-KIM-017"
+    ],
+    "next_topics": [
+      "TYT-KIM-019"
+    ],
+    "learning_objectives": [
+      "tepkimede harcanan ve oluşan madde miktarını hesaplar"
+    ],
+    "required_skills": [
+      "denklemden mol oranı kurma"
+    ],
+    "formulas": [
+      "n₁/katsayı₁ = n₂/katsayı₂"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Mol hesaplamaları (stokiyometri) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Tepkimede harcanan ve oluşan madde miktarını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-019",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "topic": "Kimyanın Temel Kanunları ve Hesaplamalar",
+    "subtopic": "Sınırlayıcı bileşen ve yüzde verim",
+    "learning_order": 19,
+    "prerequisites": [
+      "TYT-KIM-018"
+    ],
+    "next_topics": [
+      "TYT-KIM-020"
+    ],
+    "learning_objectives": [
+      "sınırlayıcı bileşeni belirleyip ürün miktarını hesaplar"
+    ],
+    "required_skills": [
+      "sınırlayıcı bileşeni belirleme"
+    ],
+    "formulas": [
+      "%verim = (gerçek/teorik)×100"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Sınırlayıcı bileşen ve yüzde verim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sınırlayıcı bileşeni belirleyip ürün miktarını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-020",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Karışımlar",
+    "topic": "Karışımlar",
+    "subtopic": "Homojen ve heterojen karışımlar",
+    "learning_order": 20,
+    "prerequisites": [
+      "TYT-KIM-019"
+    ],
+    "next_topics": [
+      "TYT-KIM-021"
+    ],
+    "learning_objectives": [
+      "verilen karışımı türüne göre sınıflandırır"
+    ],
+    "required_skills": [
+      "karışım türünü sınıflandırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Homojen ve heterojen karışımlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen karışımı türüne göre sınıflandırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-021",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Karışımlar",
+    "topic": "Karışımlar",
+    "subtopic": "Çözünürlük ve derişim",
+    "learning_order": 21,
+    "prerequisites": [
+      "TYT-KIM-020"
+    ],
+    "next_topics": [
+      "TYT-KIM-022"
+    ],
+    "learning_objectives": [
+      "çözeltinin kütlece yüzde ve molar derişimini hesaplar"
+    ],
+    "required_skills": [
+      "derişim hesaplama",
+      "çözünürlüğü etkileyen faktörleri açıklama"
+    ],
+    "formulas": [
+      "%m/m = (m_çözünen/m_çözelti)×100",
+      "M = n/V"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Çözünürlük ve derişim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çözeltinin kütlece yüzde ve molar derişimini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-022",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Karışımlar",
+    "topic": "Karışımlar",
+    "subtopic": "Ayırma yöntemleri",
+    "learning_order": 22,
+    "prerequisites": [
+      "TYT-KIM-021"
+    ],
+    "next_topics": [
+      "TYT-KIM-023"
+    ],
+    "learning_objectives": [
+      "karışımın bileşenlerine göre ayırma yöntemi seçer"
+    ],
+    "required_skills": [
+      "karışım için uygun ayırma yöntemini seçme"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Ayırma yöntemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Karışımın bileşenlerine göre ayırma yöntemi seçer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-023",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Asit, Baz ve Tuz",
+    "topic": "Asit, Baz ve Tuz",
+    "subtopic": "Asit-baz tanımları",
+    "learning_order": 23,
+    "prerequisites": [
+      "TYT-KIM-022"
+    ],
+    "next_topics": [
+      "TYT-KIM-024"
+    ],
+    "learning_objectives": [
+      "bir maddenin asit mi baz mı olduğunu tanıma göre belirler"
+    ],
+    "required_skills": [
+      "asit-bazları tanımlara göre sınıflandırma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Asit-baz tanımları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir maddenin asit mi baz mı olduğunu tanıma göre belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-024",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Asit, Baz ve Tuz",
+    "topic": "Asit, Baz ve Tuz",
+    "subtopic": "pH ve indikatörler",
+    "learning_order": 24,
+    "prerequisites": [
+      "TYT-KIM-023"
+    ],
+    "next_topics": [
+      "TYT-KIM-025"
+    ],
+    "learning_objectives": [
+      "kuvvetli asit/baz çözeltisinin pH'ını hesaplar"
+    ],
+    "required_skills": [
+      "pH hesaplama",
+      "indikatör rengini yorumlama"
+    ],
+    "formulas": [
+      "pH = -log[H⁺]",
+      "pH + pOH = 14"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "pH ve indikatörler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kuvvetli asit/baz çözeltisinin pH'ını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-025",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Asit, Baz ve Tuz",
+    "topic": "Asit, Baz ve Tuz",
+    "subtopic": "Tuzlar ve nötrleşme tepkimeleri",
+    "learning_order": 25,
+    "prerequisites": [
+      "TYT-KIM-024"
+    ],
+    "next_topics": [
+      "TYT-KIM-026"
+    ],
+    "learning_objectives": [
+      "asit ile bazın nötrleşme denklemini yazar"
+    ],
+    "required_skills": [
+      "nötrleşme denklemi yazma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Tuzlar ve nötrleşme tepkimeleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Asit ile bazın nötrleşme denklemini yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-KIM-026",
+    "course": "Kimya",
+    "exam_type": "TYT",
+    "category": "Kimya Her Yerde",
+    "topic": "Kimya Her Yerde",
+    "subtopic": "Günlük hayatta kimya",
+    "learning_order": 26,
+    "prerequisites": [
+      "TYT-KIM-025"
+    ],
+    "next_topics": [
+      "AYT-KIM-001"
+    ],
+    "learning_objectives": [
+      "temizlik ürünlerinin kullanımında kimyasal riskleri açıklar"
+    ],
+    "required_skills": [
+      "günlük ürünlerin kimyasal içeriğini yorumlama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Günlük hayatta kimya konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Temizlik ürünlerinin kullanımında kimyasal riskleri açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

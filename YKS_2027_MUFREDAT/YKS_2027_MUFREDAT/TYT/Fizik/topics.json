@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "TYT-FIZ-001",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Fizik Bilimine Giriş",
+    "topic": "Fizik Bilimine Giriş",
+    "subtopic": "Fizik biliminin alanları ve yöntemi",
+    "learning_order": 1,
+    "prerequisites": [],
+    "next_topics": [
+      "TYT-FIZ-002"
+    ],
+    "learning_objectives": [
+      "bir olayın hangi fizik dalıyla ilgili olduğunu söyler"
+    ],
+    "required_skills": [
+      "fiziğin alt dallarını ayırt etme",
+      "bilimsel süreci açıklama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Fizik biliminin alanları ve yöntemi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir olayın hangi fizik dalıyla ilgili olduğunu söyler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-002",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Fizik Bilimine Giriş",
+    "topic": "Fizik Bilimine Giriş",
+    "subtopic": "Fiziksel büyüklükler ve birimler",
+    "learning_order": 2,
+    "prerequisites": [
+      "TYT-FIZ-001"
+    ],
+    "next_topics": [
+      "TYT-FIZ-003"
+    ],
+    "learning_objectives": [
+      "fiziksel büyüklükleri SI birimleriyle ifade eder"
+    ],
+    "required_skills": [
+      "birim dönüşümü yapma",
+      "büyüklükleri sınıflandırma"
+    ],
+    "formulas": [
+      "1 km = 1000 m",
+      "1 kg = 1000 g"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Fiziksel büyüklükler ve birimler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Fiziksel büyüklükleri SI birimleriyle ifade eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-003",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Madde ve Özellikleri",
+    "topic": "Madde ve Özellikleri",
+    "subtopic": "Maddenin ortak ve ayırt edici özellikleri",
+    "learning_order": 3,
+    "prerequisites": [
+      "TYT-FIZ-002"
+    ],
+    "next_topics": [
+      "TYT-FIZ-004"
+    ],
+    "learning_objectives": [
+      "maddeleri ayırt edici özelliklerine göre karşılaştırır"
+    ],
+    "required_skills": [
+      "ortak ve ayırt edici özellikleri ayırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Maddenin ortak ve ayırt edici özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Maddeleri ayırt edici özelliklerine göre karşılaştırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-004",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Madde ve Özellikleri",
+    "topic": "Madde ve Özellikleri",
+    "subtopic": "Kütle, hacim ve özkütle",
+    "learning_order": 4,
+    "prerequisites": [
+      "TYT-FIZ-003"
+    ],
+    "next_topics": [
+      "TYT-FIZ-005"
+    ],
+    "learning_objectives": [
+      "düzgün ve düzgünsüz cisimlerin özkütlesini hesaplar"
+    ],
+    "required_skills": [
+      "hacim hesaplama",
+      "özkütle problemi çözme"
+    ],
+    "formulas": [
+      "d = m/V",
+      "d_karışım = (m₁+m₂)/(V₁+V₂)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kütle, hacim ve özkütle konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Düzgün ve düzgünsüz cisimlerin özkütlesini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-005",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Madde ve Özellikleri",
+    "topic": "Madde ve Özellikleri",
+    "subtopic": "Dayanıklılık, yüzey gerilimi ve kılcallık",
+    "learning_order": 5,
+    "prerequisites": [
+      "TYT-FIZ-004"
+    ],
+    "next_topics": [
+      "TYT-FIZ-006"
+    ],
+    "learning_objectives": [
+      "su damlası ve kılcallık olaylarını fiziksel olarak açıklar"
+    ],
+    "required_skills": [
+      "yüzey gerilimini gözlemle açıklama"
+    ],
+    "formulas": [
+      "dayanıklılık ∝ 1/kesit alanı"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Dayanıklılık, yüzey gerilimi ve kılcallık konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Su damlası ve kılcallık olaylarını fiziksel olarak açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-006",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Basınç ve Kaldırma Kuvveti",
+    "topic": "Basınç ve Kaldırma Kuvveti",
+    "subtopic": "Basınç kavramı",
+    "learning_order": 6,
+    "prerequisites": [
+      "TYT-FIZ-005"
+    ],
+    "next_topics": [
+      "TYT-FIZ-007"
+    ],
+    "learning_objectives": [
+      "katı bir cismin zemine uyguladığı basıncı hesaplar"
+    ],
+    "required_skills": [
+      "katı basıncı hesaplama"
+    ],
+    "formulas": [
+      "P = F/A"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Basınç kavramı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Katı bir cismin zemine uyguladığı basıncı hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-007",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Basınç ve Kaldırma Kuvveti",
+    "topic": "Basınç ve Kaldırma Kuvveti",
+    "subtopic": "Sıvı basıncı ve Pascal ilkesi",
+    "learning_order": 7,
+    "prerequisites": [
+      "TYT-FIZ-006"
+    ],
+    "next_topics": [
+      "TYT-FIZ-008"
+    ],
+    "learning_objectives": [
+      "sıvı basıncını ve hidrolik kaldırma kuvvetini hesaplar"
+    ],
+    "required_skills": [
+      "sıvı basıncını derinliğe göre hesaplama",
+      "hidrolik sistem problemi çözme"
+    ],
+    "formulas": [
+      "P = h·d·g",
+      "F₁/A₁ = F₂/A₂"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Sıvı basıncı ve Pascal ilkesi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sıvı basıncını ve hidrolik kaldırma kuvvetini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-008",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Basınç ve Kaldırma Kuvveti",
+    "topic": "Basınç ve Kaldırma Kuvveti",
+    "subtopic": "Kaldırma kuvveti (Arşimet)",
+    "learning_order": 8,
+    "prerequisites": [
+      "TYT-FIZ-007"
+    ],
+    "next_topics": [
+      "TYT-FIZ-009"
+    ],
+    "learning_objectives": [
+      "cismin yüzüp batacağını kaldırma kuvvetiyle açıklar"
+    ],
+    "required_skills": [
+      "kaldırma kuvveti problemi çözme",
+      "yüzme-batma-askıda kalma durumlarını ayırma"
+    ],
+    "formulas": [
+      "F_k = V_batan·d_sıvı·g"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kaldırma kuvveti (Arşimet) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Cismin yüzüp batacağını kaldırma kuvvetiyle açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-009",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Isı ve Sıcaklık",
+    "topic": "Isı ve Sıcaklık",
+    "subtopic": "Isı ve sıcaklık ayrımı",
+    "learning_order": 9,
+    "prerequisites": [
+      "TYT-FIZ-008"
+    ],
+    "next_topics": [
+      "TYT-FIZ-010"
+    ],
+    "learning_objectives": [
+      "ısı alışverişi ile sıcaklık değişimini ayırt eder"
+    ],
+    "required_skills": [
+      "ısı ile sıcaklığı ayırt etme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Isı ve sıcaklık ayrımı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Isı alışverişi ile sıcaklık değişimini ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-010",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Isı ve Sıcaklık",
+    "topic": "Isı ve Sıcaklık",
+    "subtopic": "Isı alışverişi ve öz ısı",
+    "learning_order": 10,
+    "prerequisites": [
+      "TYT-FIZ-009"
+    ],
+    "next_topics": [
+      "TYT-FIZ-011"
+    ],
+    "learning_objectives": [
+      "karışımın denge sıcaklığını hesaplar"
+    ],
+    "required_skills": [
+      "ısı alışverişi denklemi kurma"
+    ],
+    "formulas": [
+      "Q = m·c·ΔT",
+      "Q_verilen = Q_alinan"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Isı alışverişi ve öz ısı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Karışımın denge sıcaklığını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-011",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Isı ve Sıcaklık",
+    "topic": "Isı ve Sıcaklık",
+    "subtopic": "Hal değişimi ve gizli ısı",
+    "learning_order": 11,
+    "prerequisites": [
+      "TYT-FIZ-010"
+    ],
+    "next_topics": [
+      "TYT-FIZ-012"
+    ],
+    "learning_objectives": [
+      "hal değişimi sırasında alınan ısıyı hesaplar"
+    ],
+    "required_skills": [
+      "hal değişimi grafiği yorumlama"
+    ],
+    "formulas": [
+      "Q = m·L"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Hal değişimi ve gizli ısı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Hal değişimi sırasında alınan ısıyı hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-012",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Isı ve Sıcaklık",
+    "topic": "Isı ve Sıcaklık",
+    "subtopic": "Isı iletimi ve genleşme",
+    "learning_order": 12,
+    "prerequisites": [
+      "TYT-FIZ-011"
+    ],
+    "next_topics": [
+      "TYT-FIZ-013"
+    ],
+    "learning_objectives": [
+      "katılarda boyca genleşmeyi hesaplar"
+    ],
+    "required_skills": [
+      "genleşme miktarını hesaplama"
+    ],
+    "formulas": [
+      "ΔL = L₀·α·ΔT"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Isı iletimi ve genleşme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Katılarda boyca genleşmeyi hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-013",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Hareket",
+    "topic": "Hareket",
+    "subtopic": "Konum, yol ve yer değiştirme",
+    "learning_order": 13,
+    "prerequisites": [
+      "TYT-FIZ-012"
+    ],
+    "next_topics": [
+      "TYT-FIZ-014"
+    ],
+    "learning_objectives": [
+      "bir hareketlinin yer değiştirmesini bulur"
+    ],
+    "required_skills": [
+      "yol ve yer değiştirmeyi ayırma"
+    ],
+    "formulas": [
+      "yer değiştirme = son konum - ilk konum"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Konum, yol ve yer değiştirme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir hareketlinin yer değiştirmesini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-014",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Hareket",
+    "topic": "Hareket",
+    "subtopic": "Sabit hızlı hareket",
+    "learning_order": 14,
+    "prerequisites": [
+      "TYT-FIZ-013"
+    ],
+    "next_topics": [
+      "TYT-FIZ-015"
+    ],
+    "learning_objectives": [
+      "sabit hızlı hareketin konum-zaman grafiğini çizer"
+    ],
+    "required_skills": [
+      "sabit hızlı hareket denklemi kurma",
+      "grafik çizme"
+    ],
+    "formulas": [
+      "x = v·t",
+      "v_ort = toplam yol / toplam zaman"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Sabit hızlı hareket konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sabit hızlı hareketin konum-zaman grafiğini çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-015",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Hareket",
+    "topic": "Hareket",
+    "subtopic": "İvmeli hareket ve grafikler",
+    "learning_order": 15,
+    "prerequisites": [
+      "TYT-FIZ-014"
+    ],
+    "next_topics": [
+      "TYT-FIZ-016"
+    ],
+    "learning_objectives": [
+      "ivmeli hareketin hız ve konumunu hesaplar"
+    ],
+    "required_skills": [
+      "ivmeli hareket denklemlerini kullanma",
+      "grafikten ivme ve yol bulma"
+    ],
+    "formulas": [
+      "v = v₀ + a·t",
+      "x = v₀t + ½at²",
+      "v² = v₀² + 2ax"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "İvmeli hareket ve grafikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İvmeli hareketin hız ve konumunu hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-016",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Kuvvet ve Newton Yasaları",
+    "topic": "Kuvvet ve Newton Yasaları",
+    "subtopic": "Kuvvet ve bileşke kuvvet",
+    "learning_order": 16,
+    "prerequisites": [
+      "TYT-FIZ-015"
+    ],
+    "next_topics": [
+      "TYT-FIZ-017"
+    ],
+    "learning_objectives": [
+      "aynı noktaya etki eden kuvvetlerin bileşkesini bulur"
+    ],
+    "required_skills": [
+      "kuvvetleri bileşenlerine ayırma",
+      "bileşke kuvvet bulma"
+    ],
+    "formulas": [
+      "R = √(F₁²+F₂²+2F₁F₂cosθ)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kuvvet ve bileşke kuvvet konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Aynı noktaya etki eden kuvvetlerin bileşkesini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-017",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Kuvvet ve Newton Yasaları",
+    "topic": "Kuvvet ve Newton Yasaları",
+    "subtopic": "Newton'un hareket yasaları",
+    "learning_order": 17,
+    "prerequisites": [
+      "TYT-FIZ-016"
+    ],
+    "next_topics": [
+      "TYT-FIZ-018"
+    ],
+    "learning_objectives": [
+      "cisimlerin ivmesini Newton yasalarıyla hesaplar"
+    ],
+    "required_skills": [
+      "serbest cisim diyagramı çizme",
+      "Newton denklemi kurma"
+    ],
+    "formulas": [
+      "F_net = m·a"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Newton'un hareket yasaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Cisimlerin ivmesini Newton yasalarıyla hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-018",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Kuvvet ve Newton Yasaları",
+    "topic": "Kuvvet ve Newton Yasaları",
+    "subtopic": "Sürtünme kuvveti",
+    "learning_order": 18,
+    "prerequisites": [
+      "TYT-FIZ-017"
+    ],
+    "next_topics": [
+      "TYT-FIZ-019"
+    ],
+    "learning_objectives": [
+      "sürtünmeli yüzeyde cismin hareketini analiz eder"
+    ],
+    "required_skills": [
+      "sürtünme kuvvetini hesaplama"
+    ],
+    "formulas": [
+      "f_s ≤ k_s·N",
+      "f_k = k_k·N"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Sürtünme kuvveti konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sürtünmeli yüzeyde cismin hareketini analiz eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-019",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "İş, Güç ve Enerji",
+    "topic": "İş, Güç ve Enerji",
+    "subtopic": "İş ve güç",
+    "learning_order": 19,
+    "prerequisites": [
+      "TYT-FIZ-018"
+    ],
+    "next_topics": [
+      "TYT-FIZ-020"
+    ],
+    "learning_objectives": [
+      "kuvvetin yaptığı işi ve gücü hesaplar"
+    ],
+    "required_skills": [
+      "iş ve güç hesaplama"
+    ],
+    "formulas": [
+      "W = F·x·cosθ",
+      "P = W/t"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İş ve güç konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kuvvetin yaptığı işi ve gücü hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-020",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "İş, Güç ve Enerji",
+    "topic": "İş, Güç ve Enerji",
+    "subtopic": "Kinetik ve potansiyel enerji",
+    "learning_order": 20,
+    "prerequisites": [
+      "TYT-FIZ-019"
+    ],
+    "next_topics": [
+      "TYT-FIZ-021"
+    ],
+    "learning_objectives": [
+      "cismin kinetik ve potansiyel enerjisini hesaplar"
+    ],
+    "required_skills": [
+      "enerji çeşitlerini hesaplama"
+    ],
+    "formulas": [
+      "E_k = ½mv²",
+      "E_p = mgh",
+      "E_yay = ½kx²"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kinetik ve potansiyel enerji konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Cismin kinetik ve potansiyel enerjisini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-021",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "İş, Güç ve Enerji",
+    "topic": "İş, Güç ve Enerji",
+    "subtopic": "Enerji korunumu ve verim",
+    "learning_order": 21,
+    "prerequisites": [
+      "TYT-FIZ-020"
+    ],
+    "next_topics": [
+      "TYT-FIZ-022"
+    ],
+    "learning_objectives": [
+      "sürtünmesiz sistemde enerji korunumunu uygular"
+    ],
+    "required_skills": [
+      "enerji korunumu denklemi kurma"
+    ],
+    "formulas": [
+      "E_ilk = E_son",
+      "verim = yararlı enerji / toplam enerji"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Enerji korunumu ve verim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sürtünmesiz sistemde enerji korunumunu uygular.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-022",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "İtme ve Momentum",
+    "topic": "İtme ve Momentum",
+    "subtopic": "İtme ve momentum",
+    "learning_order": 22,
+    "prerequisites": [
+      "TYT-FIZ-021"
+    ],
+    "next_topics": [
+      "TYT-FIZ-023"
+    ],
+    "learning_objectives": [
+      "cismin momentumunu ve momentum değişimini hesaplar"
+    ],
+    "required_skills": [
+      "momentum ve itme hesaplama"
+    ],
+    "formulas": [
+      "p = m·v",
+      "İtme = F·Δt = Δp"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İtme ve momentum konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Cismin momentumunu ve momentum değişimini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-023",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "İtme ve Momentum",
+    "topic": "İtme ve Momentum",
+    "subtopic": "Çarpışmalar ve momentum korunumu",
+    "learning_order": 23,
+    "prerequisites": [
+      "TYT-FIZ-022"
+    ],
+    "next_topics": [
+      "TYT-FIZ-024"
+    ],
+    "learning_objectives": [
+      "çarpışma sonrası hızları momentum korunumuyla bulur"
+    ],
+    "required_skills": [
+      "çarpışma öncesi-sonrası momentum yazma"
+    ],
+    "formulas": [
+      "m₁v₁ + m₂v₂ = m₁v₁' + m₂v₂'"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Çarpışmalar ve momentum korunumu konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çarpışma sonrası hızları momentum korunumuyla bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-024",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Elektrostatik ve Elektrik",
+    "topic": "Elektrostatik ve Elektrik",
+    "subtopic": "Elektriklenme ve Coulomb yasası",
+    "learning_order": 24,
+    "prerequisites": [
+      "TYT-FIZ-023"
+    ],
+    "next_topics": [
+      "TYT-FIZ-025"
+    ],
+    "learning_objectives": [
+      "iki yük arasındaki elektriksel kuvveti hesaplar"
+    ],
+    "required_skills": [
+      "yük korunumunu uygulama",
+      "Coulomb kuvveti hesaplama"
+    ],
+    "formulas": [
+      "F = k·q₁q₂/r²"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Elektriklenme ve Coulomb yasası konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki yük arasındaki elektriksel kuvveti hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-025",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Elektrostatik ve Elektrik",
+    "topic": "Elektrostatik ve Elektrik",
+    "subtopic": "Elektrik alan ve potansiyel",
+    "learning_order": 25,
+    "prerequisites": [
+      "TYT-FIZ-024"
+    ],
+    "next_topics": [
+      "TYT-FIZ-026"
+    ],
+    "learning_objectives": [
+      "noktasal yükün oluşturduğu alanı ve potansiyeli bulur"
+    ],
+    "required_skills": [
+      "alan ve potansiyel hesaplama"
+    ],
+    "formulas": [
+      "E = k·q/r²",
+      "V = k·q/r"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Elektrik alan ve potansiyel konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Noktasal yükün oluşturduğu alanı ve potansiyeli bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-026",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Elektrostatik ve Elektrik",
+    "topic": "Elektrostatik ve Elektrik",
+    "subtopic": "Elektrik akımı ve Ohm yasası",
+    "learning_order": 26,
+    "prerequisites": [
+      "TYT-FIZ-025"
+    ],
+    "next_topics": [
+      "TYT-FIZ-027"
+    ],
+    "learning_objectives": [
+      "basit bir devrede akımı ve gerilimi hesaplar"
+    ],
+    "required_skills": [
+      "akım-gerilim-direnç ilişkisini kullanma"
+    ],
+    "formulas": [
+      "V = I·R",
+      "R = ρ·L/A"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Elektrik akımı ve Ohm yasası konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Basit bir devrede akımı ve gerilimi hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-027",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Manyetizma",
+    "topic": "Manyetizma",
+    "subtopic": "Mıknatıslar ve manyetik alan",
+    "learning_order": 27,
+    "prerequisites": [
+      "TYT-FIZ-026"
+    ],
+    "next_topics": [
+      "TYT-FIZ-028"
+    ],
+    "learning_objectives": [
+      "mıknatısların birbirine uyguladığı kuvveti açıklar"
+    ],
+    "required_skills": [
+      "manyetik alan çizgilerini çizme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Mıknatıslar ve manyetik alan konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Mıknatısların birbirine uyguladığı kuvveti açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-028",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Dalgalar",
+    "topic": "Dalgalar",
+    "subtopic": "Dalga hareketi ve temel kavramlar",
+    "learning_order": 28,
+    "prerequisites": [
+      "TYT-FIZ-027"
+    ],
+    "next_topics": [
+      "TYT-FIZ-029"
+    ],
+    "learning_objectives": [
+      "dalganın hızını, frekansını ve dalga boyunu hesaplar"
+    ],
+    "required_skills": [
+      "dalga büyüklükleri arası ilişki kurma"
+    ],
+    "formulas": [
+      "v = λ·f",
+      "T = 1/f"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Dalga hareketi ve temel kavramlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dalganın hızını, frekansını ve dalga boyunu hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-029",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Dalgalar",
+    "topic": "Dalgalar",
+    "subtopic": "Ses dalgaları",
+    "learning_order": 29,
+    "prerequisites": [
+      "TYT-FIZ-028"
+    ],
+    "next_topics": [
+      "TYT-FIZ-030"
+    ],
+    "learning_objectives": [
+      "sesin yayılması ve duyulmasını açıklar"
+    ],
+    "required_skills": [
+      "ses olaylarını açıklama"
+    ],
+    "formulas": [
+      "v_ses ≈ 340 m/s (havada)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Ses dalgaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sesin yayılması ve duyulmasını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-030",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Dalgalar",
+    "topic": "Dalgalar",
+    "subtopic": "Su dalgaları, yansıma ve kırılma",
+    "learning_order": 30,
+    "prerequisites": [
+      "TYT-FIZ-029"
+    ],
+    "next_topics": [
+      "TYT-FIZ-031"
+    ],
+    "learning_objectives": [
+      "su dalgalarının yansıma ve kırılma davranışını açıklar"
+    ],
+    "required_skills": [
+      "su dalgası deneylerini yorumlama"
+    ],
+    "formulas": [
+      "kırılma: sinθ₁/sinθ₂ = v₁/v₂"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Su dalgaları, yansıma ve kırılma konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Su dalgalarının yansıma ve kırılma davranışını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-031",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Optik",
+    "topic": "Optik",
+    "subtopic": "Işığın yayılması, gölge ve düzlem ayna",
+    "learning_order": 31,
+    "prerequisites": [
+      "TYT-FIZ-030"
+    ],
+    "next_topics": [
+      "TYT-FIZ-032"
+    ],
+    "learning_objectives": [
+      "düzlem aynada görüntünün yerini çizer"
+    ],
+    "required_skills": [
+      "gölge ve ayna görüntüsü çizme"
+    ],
+    "formulas": [
+      "gelme açısı = yansıma açısı"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Işığın yayılması, gölge ve düzlem ayna konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Düzlem aynada görüntünün yerini çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-FIZ-032",
+    "course": "Fizik",
+    "exam_type": "TYT",
+    "category": "Optik",
+    "topic": "Optik",
+    "subtopic": "Kırılma, mercekler ve renk",
+    "learning_order": 32,
+    "prerequisites": [
+      "TYT-FIZ-031"
+    ],
+    "next_topics": [
+      "AYT-FIZ-001"
+    ],
+    "learning_objectives": [
+      "ince kenarlı ve kalın kenarlı mercekte görüntüyü bulur"
+    ],
+    "required_skills": [
+      "mercek görüntüsü çizme",
+      "kırılma problemi çözme"
+    ],
+    "formulas": [
+      "n₁sinθ₁ = n₂sinθ₂",
+      "1/f = 1/a + 1/b"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Kırılma, mercekler ve renk konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İnce kenarlı ve kalın kenarlı mercekte görüntüyü bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-FIZ",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

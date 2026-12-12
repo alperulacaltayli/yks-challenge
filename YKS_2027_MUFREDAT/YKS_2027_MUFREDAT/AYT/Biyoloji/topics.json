@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "AYT-BIY-001",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Sinir Sistemi",
+    "topic": "Sinir Sistemi",
+    "subtopic": "Nöron yapısı ve impuls iletimi",
+    "learning_order": 1,
+    "prerequisites": [
+      "TYT-BIY-027"
+    ],
+    "next_topics": [
+      "AYT-BIY-002"
+    ],
+    "learning_objectives": [
+      "bir nöronda aksiyon potansiyelinin oluşumunu açıklar"
+    ],
+    "required_skills": [
+      "impuls oluşumunu ve iletimini açıklama"
+    ],
+    "formulas": [
+      "polarizasyon-depolarizasyon"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Nöron yapısı ve impuls iletimi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir nöronda aksiyon potansiyelinin oluşumunu açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-002",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Sinir Sistemi",
+    "topic": "Sinir Sistemi",
+    "subtopic": "Sinir sisteminin bölümleri",
+    "learning_order": 2,
+    "prerequisites": [
+      "AYT-BIY-001"
+    ],
+    "next_topics": [
+      "AYT-BIY-003"
+    ],
+    "learning_objectives": [
+      "merkezi ve çevresel sinir sisteminin bölümlerini eşleştirir"
+    ],
+    "required_skills": [
+      "sinir sistemini sınıflandırma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Sinir sisteminin bölümleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Merkezi ve çevresel sinir sisteminin bölümlerini eşleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-003",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Sinir Sistemi",
+    "topic": "Sinir Sistemi",
+    "subtopic": "Beyin, omurilik ve refleks",
+    "learning_order": 3,
+    "prerequisites": [
+      "AYT-BIY-002"
+    ],
+    "next_topics": [
+      "AYT-BIY-004"
+    ],
+    "learning_objectives": [
+      "bir refleksin izlediği yolu çizer"
+    ],
+    "required_skills": [
+      "beyin bölgelerinin işlevlerini eşleştirme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Beyin, omurilik ve refleks konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir refleksin izlediği yolu çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-004",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Endokrin Sistem",
+    "topic": "Endokrin Sistem",
+    "subtopic": "Hormon kavramı ve hipofiz",
+    "learning_order": 4,
+    "prerequisites": [
+      "AYT-BIY-003"
+    ],
+    "next_topics": [
+      "AYT-BIY-005"
+    ],
+    "learning_objectives": [
+      "hipotalamus-hipofiz ekseninin çalışmasını açıklar"
+    ],
+    "required_skills": [
+      "hipofiz hormonlarını işlevleriyle eşleştirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Hormon kavramı ve hipofiz konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Hipotalamus-hipofiz ekseninin çalışmasını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-005",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Endokrin Sistem",
+    "topic": "Endokrin Sistem",
+    "subtopic": "Tiroid, adrenal ve pankreas",
+    "learning_order": 5,
+    "prerequisites": [
+      "AYT-BIY-004"
+    ],
+    "next_topics": [
+      "AYT-BIY-006"
+    ],
+    "learning_objectives": [
+      "kan şekeri düzenlenmesinde insülin ve glukagonun rolünü açıklar"
+    ],
+    "required_skills": [
+      "hormon eksikliği-fazlalığı sonuçlarını yorumlama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Tiroid, adrenal ve pankreas konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kan şekeri düzenlenmesinde insülin ve glukagonun rolünü açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-006",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Endokrin Sistem",
+    "topic": "Endokrin Sistem",
+    "subtopic": "Hormonların etki mekanizmaları",
+    "learning_order": 6,
+    "prerequisites": [
+      "AYT-BIY-005"
+    ],
+    "next_topics": [
+      "AYT-BIY-007"
+    ],
+    "learning_objectives": [
+      "steroid ve peptit hormonların etki biçimini ayırt eder"
+    ],
+    "required_skills": [
+      "hormonların hücreye etki yolunu karşılaştırma"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Hormonların etki mekanizmaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Steroid ve peptit hormonların etki biçimini ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-007",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Duyu Organları",
+    "topic": "Duyu Organları",
+    "subtopic": "Göz ve görme",
+    "learning_order": 7,
+    "prerequisites": [
+      "AYT-BIY-006"
+    ],
+    "next_topics": [
+      "AYT-BIY-008"
+    ],
+    "learning_objectives": [
+      "görme kusurlarının nedenini ve düzeltmesini açıklar"
+    ],
+    "required_skills": [
+      "gözün yapısını ve görme olayını açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Göz ve görme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Görme kusurlarının nedenini ve düzeltmesini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-008",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Duyu Organları",
+    "topic": "Duyu Organları",
+    "subtopic": "Kulak, işitme ve denge",
+    "learning_order": 8,
+    "prerequisites": [
+      "AYT-BIY-007"
+    ],
+    "next_topics": [
+      "AYT-BIY-009"
+    ],
+    "learning_objectives": [
+      "sesin kulakta izlediği yolu açıklar"
+    ],
+    "required_skills": [
+      "işitme ve denge organlarını ayırt etme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kulak, işitme ve denge konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sesin kulakta izlediği yolu açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-009",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Duyu Organları",
+    "topic": "Duyu Organları",
+    "subtopic": "Deri, dil ve burun",
+    "learning_order": 9,
+    "prerequisites": [
+      "AYT-BIY-008"
+    ],
+    "next_topics": [
+      "AYT-BIY-010"
+    ],
+    "learning_objectives": [
+      "deri ve kimyasal duyuların çalışmasını açıklar"
+    ],
+    "required_skills": [
+      "duyu reseptörlerini uyaran türüyle eşleştirme"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Deri, dil ve burun konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Deri ve kimyasal duyuların çalışmasını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-010",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Destek ve Hareket Sistemi",
+    "topic": "Destek ve Hareket Sistemi",
+    "subtopic": "Kemik, kıkırdak ve iskelet",
+    "learning_order": 10,
+    "prerequisites": [
+      "AYT-BIY-009"
+    ],
+    "next_topics": [
+      "AYT-BIY-011"
+    ],
+    "learning_objectives": [
+      "eklem çeşitlerini hareket yeteneğine göre sınıflandırır"
+    ],
+    "required_skills": [
+      "kemik çeşitlerini ve eklemleri sınıflandırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kemik, kıkırdak ve iskelet konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Eklem çeşitlerini hareket yeteneğine göre sınıflandırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-011",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Destek ve Hareket Sistemi",
+    "topic": "Destek ve Hareket Sistemi",
+    "subtopic": "Kaslar ve kasılma",
+    "learning_order": 11,
+    "prerequisites": [
+      "AYT-BIY-010"
+    ],
+    "next_topics": [
+      "AYT-BIY-012"
+    ],
+    "learning_objectives": [
+      "kayan iplikler modeliyle kasılmayı açıklar"
+    ],
+    "required_skills": [
+      "kas kasılma mekanizmasını açıklama"
+    ],
+    "formulas": [
+      "kayan iplikler modeli"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kaslar ve kasılma konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kayan iplikler modeliyle kasılmayı açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-012",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Sindirim Sistemi",
+    "topic": "Sindirim Sistemi",
+    "subtopic": "Sindirim kanalı ve organları",
+    "learning_order": 12,
+    "prerequisites": [
+      "AYT-BIY-011"
+    ],
+    "next_topics": [
+      "AYT-BIY-013"
+    ],
+    "learning_objectives": [
+      "besinlerin sindirim kanalında izlediği yolu açıklar"
+    ],
+    "required_skills": [
+      "sindirim organlarını sıralama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Sindirim kanalı ve organları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Besinlerin sindirim kanalında izlediği yolu açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-013",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Sindirim Sistemi",
+    "topic": "Sindirim Sistemi",
+    "subtopic": "Sindirim enzimleri, emilim ve sağlık",
+    "learning_order": 13,
+    "prerequisites": [
+      "AYT-BIY-012"
+    ],
+    "next_topics": [
+      "AYT-BIY-014"
+    ],
+    "learning_objectives": [
+      "her besin grubunun hangi enzimlerle sindirildiğini açıklar"
+    ],
+    "required_skills": [
+      "enzim-besin eşleştirmesi yapma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Sindirim enzimleri, emilim ve sağlık konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Her besin grubunun hangi enzimlerle sindirildiğini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-014",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Dolaşım ve Bağışıklık",
+    "topic": "Dolaşım ve Bağışıklık",
+    "subtopic": "Kalp ve damarlar",
+    "learning_order": 14,
+    "prerequisites": [
+      "AYT-BIY-013"
+    ],
+    "next_topics": [
+      "AYT-BIY-015"
+    ],
+    "learning_objectives": [
+      "küçük ve büyük kan dolaşımının yolunu çizer"
+    ],
+    "required_skills": [
+      "kalbin çalışmasını ve kan dolaşımını açıklama"
+    ],
+    "formulas": [
+      "sistol-diastol"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Kalp ve damarlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Küçük ve büyük kan dolaşımının yolunu çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-015",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Dolaşım ve Bağışıklık",
+    "topic": "Dolaşım ve Bağışıklık",
+    "subtopic": "Kan, kan hücreleri ve grupları",
+    "learning_order": 15,
+    "prerequisites": [
+      "AYT-BIY-014"
+    ],
+    "next_topics": [
+      "AYT-BIY-016"
+    ],
+    "learning_objectives": [
+      "kan grubu uyuşmazlıklarını açıklar"
+    ],
+    "required_skills": [
+      "kan hücrelerinin işlevlerini eşleştirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kan, kan hücreleri ve grupları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kan grubu uyuşmazlıklarını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-016",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Dolaşım ve Bağışıklık",
+    "topic": "Dolaşım ve Bağışıklık",
+    "subtopic": "Lenf sistemi",
+    "learning_order": 16,
+    "prerequisites": [
+      "AYT-BIY-015"
+    ],
+    "next_topics": [
+      "AYT-BIY-017"
+    ],
+    "learning_objectives": [
+      "lenf sisteminin dolaşım ve bağışıklıktaki rolünü açıklar"
+    ],
+    "required_skills": [
+      "lenf sisteminin işlevlerini açıklama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Lenf sistemi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Lenf sisteminin dolaşım ve bağışıklıktaki rolünü açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-017",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Dolaşım ve Bağışıklık",
+    "topic": "Dolaşım ve Bağışıklık",
+    "subtopic": "Bağışıklık ve aşı",
+    "learning_order": 17,
+    "prerequisites": [
+      "AYT-BIY-016"
+    ],
+    "next_topics": [
+      "AYT-BIY-018"
+    ],
+    "learning_objectives": [
+      "birincil ve ikincil bağışık yanıtı karşılaştırır"
+    ],
+    "required_skills": [
+      "bağışıklık türlerini ayırt etme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Bağışıklık ve aşı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Birincil ve ikincil bağışık yanıtı karşılaştırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-018",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Solunum Sistemi",
+    "topic": "Solunum Sistemi",
+    "subtopic": "Solunum organları ve gaz değişimi",
+    "learning_order": 18,
+    "prerequisites": [
+      "AYT-BIY-017"
+    ],
+    "next_topics": [
+      "AYT-BIY-019"
+    ],
+    "learning_objectives": [
+      "alveollerde gaz değişimini açıklar"
+    ],
+    "required_skills": [
+      "solunum organlarını sıralama",
+      "alveol yapısını açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Solunum organları ve gaz değişimi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Alveollerde gaz değişimini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-019",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Solunum Sistemi",
+    "topic": "Solunum Sistemi",
+    "subtopic": "Solunumun düzenlenmesi",
+    "learning_order": 19,
+    "prerequisites": [
+      "AYT-BIY-018"
+    ],
+    "next_topics": [
+      "AYT-BIY-020"
+    ],
+    "learning_objectives": [
+      "kan CO₂ düzeyinin solunumu nasıl etkilediğini açıklar"
+    ],
+    "required_skills": [
+      "solunum hızını etkileyen etkenleri yorumlama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Solunumun düzenlenmesi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kan CO₂ düzeyinin solunumu nasıl etkilediğini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-020",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Boşaltım Sistemi",
+    "topic": "Boşaltım Sistemi",
+    "subtopic": "Böbrek ve idrar oluşumu",
+    "learning_order": 20,
+    "prerequisites": [
+      "AYT-BIY-019"
+    ],
+    "next_topics": [
+      "AYT-BIY-021"
+    ],
+    "learning_objectives": [
+      "nefronda süzülme, geri emilim ve salınımı açıklar"
+    ],
+    "required_skills": [
+      "idrar oluşum basamaklarını açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Böbrek ve idrar oluşumu konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Nefronda süzülme, geri emilim ve salınımı açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-021",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Boşaltım Sistemi",
+    "topic": "Boşaltım Sistemi",
+    "subtopic": "Boşaltımın düzenlenmesi",
+    "learning_order": 21,
+    "prerequisites": [
+      "AYT-BIY-020"
+    ],
+    "next_topics": [
+      "AYT-BIY-022"
+    ],
+    "learning_objectives": [
+      "ADH'nın idrar miktarına etkisini açıklar"
+    ],
+    "required_skills": [
+      "su-tuz dengesini hormonal olarak açıklama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Boşaltımın düzenlenmesi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "ADH'nın idrar miktarına etkisini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-022",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Üreme ve Gelişme",
+    "topic": "Üreme ve Gelişme",
+    "subtopic": "Üreme sistemleri",
+    "learning_order": 22,
+    "prerequisites": [
+      "AYT-BIY-021"
+    ],
+    "next_topics": [
+      "AYT-BIY-023"
+    ],
+    "learning_objectives": [
+      "menstrual döngünün hormonal kontrolünü açıklar"
+    ],
+    "required_skills": [
+      "üreme organlarını ve işlevlerini açıklama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Üreme sistemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Menstrual döngünün hormonal kontrolünü açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-023",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Üreme ve Gelişme",
+    "topic": "Üreme ve Gelişme",
+    "subtopic": "Gametogenez ve döllenme",
+    "learning_order": 23,
+    "prerequisites": [
+      "AYT-BIY-022"
+    ],
+    "next_topics": [
+      "AYT-BIY-024"
+    ],
+    "learning_objectives": [
+      "spermatogenez ve oogenezi karşılaştırır"
+    ],
+    "required_skills": [
+      "gamet oluşumunu karşılaştırma"
+    ],
+    "formulas": [
+      "n → n (gamet)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Gametogenez ve döllenme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Spermatogenez ve oogenezi karşılaştırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-024",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Üreme ve Gelişme",
+    "topic": "Üreme ve Gelişme",
+    "subtopic": "Embriyonik gelişme",
+    "learning_order": 24,
+    "prerequisites": [
+      "AYT-BIY-023"
+    ],
+    "next_topics": [
+      "AYT-BIY-025"
+    ],
+    "learning_objectives": [
+      "zigottan organogeneze kadar evreleri sıralar"
+    ],
+    "required_skills": [
+      "embriyonik evreleri sıralama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Embriyonik gelişme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Zigottan organogeneze kadar evreleri sıralar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-025",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Komünite ve Popülasyon Ekolojisi",
+    "topic": "Komünite ve Popülasyon Ekolojisi",
+    "subtopic": "Popülasyon dinamiği",
+    "learning_order": 25,
+    "prerequisites": [
+      "AYT-BIY-024"
+    ],
+    "next_topics": [
+      "AYT-BIY-026"
+    ],
+    "learning_objectives": [
+      "üstel ve lojistik büyümeyi karşılaştırır"
+    ],
+    "required_skills": [
+      "popülasyon grafiği yorumlama"
+    ],
+    "formulas": [
+      "dN/dt = rN(K-N)/K"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Popülasyon dinamiği konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Üstel ve lojistik büyümeyi karşılaştırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-026",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Komünite ve Popülasyon Ekolojisi",
+    "topic": "Komünite ve Popülasyon Ekolojisi",
+    "subtopic": "Komünite ve süksesyon",
+    "learning_order": 26,
+    "prerequisites": [
+      "AYT-BIY-025"
+    ],
+    "next_topics": [
+      "AYT-BIY-027"
+    ],
+    "learning_objectives": [
+      "birincil ve ikincil süksesyonu ayırt eder"
+    ],
+    "required_skills": [
+      "süksesyon sürecini açıklama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Komünite ve süksesyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Birincil ve ikincil süksesyonu ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-027",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Nükleik Asitler ve Protein Sentezi",
+    "topic": "Nükleik Asitler ve Protein Sentezi",
+    "subtopic": "DNA ve RNA yapısı",
+    "learning_order": 27,
+    "prerequisites": [
+      "AYT-BIY-026"
+    ],
+    "next_topics": [
+      "AYT-BIY-028"
+    ],
+    "learning_objectives": [
+      "DNA ve RNA'nın yapısal farklarını açıklar"
+    ],
+    "required_skills": [
+      "DNA-RNA farklarını karşılaştırma"
+    ],
+    "formulas": [
+      "A-T, G-C eşleşmesi"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "DNA ve RNA yapısı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "DNA ve RNA'nın yapısal farklarını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-028",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Nükleik Asitler ve Protein Sentezi",
+    "topic": "Nükleik Asitler ve Protein Sentezi",
+    "subtopic": "Replikasyon ve transkripsiyon",
+    "learning_order": 28,
+    "prerequisites": [
+      "AYT-BIY-027"
+    ],
+    "next_topics": [
+      "AYT-BIY-029"
+    ],
+    "learning_objectives": [
+      "DNA replikasyonunun yarı korunumlu olduğunu açıklar"
+    ],
+    "required_skills": [
+      "replikasyon ve transkripsiyonu açıklama"
+    ],
+    "formulas": [
+      "5'→3' yönü"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Replikasyon ve transkripsiyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "DNA replikasyonunun yarı korunumlu olduğunu açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-029",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Nükleik Asitler ve Protein Sentezi",
+    "topic": "Nükleik Asitler ve Protein Sentezi",
+    "subtopic": "Translasyon ve genetik şifre",
+    "learning_order": 29,
+    "prerequisites": [
+      "AYT-BIY-028"
+    ],
+    "next_topics": [
+      "AYT-BIY-030"
+    ],
+    "learning_objectives": [
+      "verilen mRNA dizisinden amino asit dizisini yazar"
+    ],
+    "required_skills": [
+      "mRNA'dan protein dizisi çıkarma"
+    ],
+    "formulas": [
+      "1 kodon = 3 baz"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Translasyon ve genetik şifre konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen mRNA dizisinden amino asit dizisini yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-030",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Genetik Mühendisliği ve Biyoteknoloji",
+    "topic": "Genetik Mühendisliği ve Biyoteknoloji",
+    "subtopic": "Gen klonlama ve PCR",
+    "learning_order": 30,
+    "prerequisites": [
+      "AYT-BIY-029"
+    ],
+    "next_topics": [
+      "AYT-BIY-031"
+    ],
+    "learning_objectives": [
+      "PCR'ın hangi amaçla kullanıldığını açıklar"
+    ],
+    "required_skills": [
+      "gen klonlama basamaklarını sıralama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Gen klonlama ve PCR konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "PCR'ın hangi amaçla kullanıldığını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-031",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Genetik Mühendisliği ve Biyoteknoloji",
+    "topic": "Genetik Mühendisliği ve Biyoteknoloji",
+    "subtopic": "Biyoteknoloji uygulamaları",
+    "learning_order": 31,
+    "prerequisites": [
+      "AYT-BIY-030"
+    ],
+    "next_topics": [
+      "AYT-BIY-032"
+    ],
+    "learning_objectives": [
+      "biyoteknolojik bir uygulamanın yarar ve risklerini tartışır"
+    ],
+    "required_skills": [
+      "biyoteknoloji uygulamalarını değerlendirme"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Biyoteknoloji uygulamaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Biyoteknolojik bir uygulamanın yarar ve risklerini tartışır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-032",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Bitki Biyolojisi",
+    "topic": "Bitki Biyolojisi",
+    "subtopic": "Bitki dokuları ve organları",
+    "learning_order": 32,
+    "prerequisites": [
+      "AYT-BIY-031"
+    ],
+    "next_topics": [
+      "AYT-BIY-033"
+    ],
+    "learning_objectives": [
+      "ksilem ve floemin taşıma yönlerini ayırt eder"
+    ],
+    "required_skills": [
+      "bitki dokularını işlevleriyle eşleştirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Bitki dokuları ve organları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Ksilem ve floemin taşıma yönlerini ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-033",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Bitki Biyolojisi",
+    "topic": "Bitki Biyolojisi",
+    "subtopic": "Fotosentez",
+    "learning_order": 33,
+    "prerequisites": [
+      "AYT-BIY-032"
+    ],
+    "next_topics": [
+      "AYT-BIY-034"
+    ],
+    "learning_objectives": [
+      "fotosentezin ışığa bağlı ve bağımsız evrelerini açıklar"
+    ],
+    "required_skills": [
+      "fotosentez evrelerini açıklama",
+      "etkileyen faktörleri yorumlama"
+    ],
+    "formulas": [
+      "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Fotosentez konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Fotosentezin ışığa bağlı ve bağımsız evrelerini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-BIY-034",
+    "course": "Biyoloji",
+    "exam_type": "AYT",
+    "category": "Bitki Biyolojisi",
+    "topic": "Bitki Biyolojisi",
+    "subtopic": "Bitkilerde taşıma ve su dengesi",
+    "learning_order": 34,
+    "prerequisites": [
+      "AYT-BIY-033"
+    ],
+    "next_topics": [],
+    "learning_objectives": [
+      "terleme-kohezyon teorisini açıklar"
+    ],
+    "required_skills": [
+      "su ve besin taşınmasını açıklama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Bitkilerde taşıma ve su dengesi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Terleme-kohezyon teorisini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-BIY",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

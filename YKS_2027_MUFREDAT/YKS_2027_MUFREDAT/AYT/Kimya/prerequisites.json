@@ -1,0 +1,303 @@
+{
+  "AYT-KIM-001": {
+    "onceki_konular": [
+      "TYT-KIM-026"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-002"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Fizik (AYT): Atom modelleri ve spektrumlar"
+    ],
+    "neden_bu_sirada": "Bu konu, Günlük hayatta kimya konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Fizik (AYT): Atom modelleri ve spektrumlar."
+  },
+  "AYT-KIM-002": {
+    "onceki_konular": [
+      "AYT-KIM-001"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kuantum sayıları ve orbitaller konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-003": {
+    "onceki_konular": [
+      "AYT-KIM-002"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Elektron dizilimi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-004": {
+    "onceki_konular": [
+      "AYT-KIM-003"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-005"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Periyodik özelliklerin değişimi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-005": {
+    "onceki_konular": [
+      "AYT-KIM-004"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İyonlaşma enerjisi ve istisnalar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-006": {
+    "onceki_konular": [
+      "AYT-KIM-005"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-007"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Mol kavramı"
+    ],
+    "neden_bu_sirada": "Bu konu, Gaz yasaları (ileri) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Mol kavramı."
+  },
+  "AYT-KIM-007": {
+    "onceki_konular": [
+      "AYT-KIM-006"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-008"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İdeal gaz denklemi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-008": {
+    "onceki_konular": [
+      "AYT-KIM-007"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Gaz karışımları ve kısmi basınç konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-009": {
+    "onceki_konular": [
+      "AYT-KIM-008"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Gerçek gazlar ve difüzyon konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-010": {
+    "onceki_konular": [
+      "AYT-KIM-009"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-011"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çözelti türleri ve derişim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-011": {
+    "onceki_konular": [
+      "AYT-KIM-010"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Koligatif özellikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-012": {
+    "onceki_konular": [
+      "AYT-KIM-011"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-013"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Fotosentez"
+    ],
+    "neden_bu_sirada": "Bu konu, Çözünürlük dengesi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Fotosentez."
+  },
+  "AYT-KIM-013": {
+    "onceki_konular": [
+      "AYT-KIM-012"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Tepkime entalpisi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-014": {
+    "onceki_konular": [
+      "AYT-KIM-013"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-015"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Hess yasası ve bağ enerjisi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-015": {
+    "onceki_konular": [
+      "AYT-KIM-014"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-016"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Enerji diyagramları ve aktifleşme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-016": {
+    "onceki_konular": [
+      "AYT-KIM-015"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-017"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Tepkime hızı ve hız ifadesi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-017": {
+    "onceki_konular": [
+      "AYT-KIM-016"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-018"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Hızı etkileyen faktörler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-018": {
+    "onceki_konular": [
+      "AYT-KIM-017"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Tepkime mekanizması ve katalizör konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-019": {
+    "onceki_konular": [
+      "AYT-KIM-018"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Denge kavramı ve denge sabiti konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-020": {
+    "onceki_konular": [
+      "AYT-KIM-019"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-021"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Boşaltımın düzenlenmesi",
+      "Matematik (AYT): Logaritma tanımı ve özellikleri"
+    ],
+    "neden_bu_sirada": "Bu konu, Le Chatelier ilkesi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Boşaltımın düzenlenmesi; Matematik (AYT): Logaritma tanımı ve özellikleri."
+  },
+  "AYT-KIM-021": {
+    "onceki_konular": [
+      "AYT-KIM-020"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Asit-baz dengesi (Ka, Kb) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-022": {
+    "onceki_konular": [
+      "AYT-KIM-021"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Çözünürlük çarpımı (Kçç) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-023": {
+    "onceki_konular": [
+      "AYT-KIM-022"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Redoks tepkimeleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-024": {
+    "onceki_konular": [
+      "AYT-KIM-023"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-025"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): DNA ve RNA yapısı"
+    ],
+    "neden_bu_sirada": "Bu konu, Elektrokimyasal hücreler ve elektroliz konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): DNA ve RNA yapısı."
+  },
+  "AYT-KIM-025": {
+    "onceki_konular": [
+      "AYT-KIM-024"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-026"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Karbonun özellikleri ve hibritleşme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-026": {
+    "onceki_konular": [
+      "AYT-KIM-025"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-027"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Hidrokarbonlar: alkanlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-027": {
+    "onceki_konular": [
+      "AYT-KIM-026"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-028"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Alkenler ve alkinler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "AYT-KIM-028": {
+    "onceki_konular": [
+      "AYT-KIM-027"
+    ],
+    "sonraki_konular": [
+      "AYT-KIM-029"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Fotosentez"
+    ],
+    "neden_bu_sirada": "Bu konu, Alkoller ve eterler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Fotosentez."
+  },
+  "AYT-KIM-029": {
+    "onceki_konular": [
+      "AYT-KIM-028"
+    ],
+    "sonraki_konular": [],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Karbonil bileşikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

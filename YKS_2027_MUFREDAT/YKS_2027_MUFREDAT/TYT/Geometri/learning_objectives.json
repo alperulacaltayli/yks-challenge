@@ -1,0 +1,365 @@
+{
+  "TYT-GEO-001": {
+    "kavramlar": [
+      "nokta",
+      "doğru",
+      "doğru parçası",
+      "düzlem"
+    ],
+    "beceriler": [
+      "geometrik kavramları tanıma",
+      "şekil üzerinde gösterme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "temel geometrik kavramları ve sembolleri kullanır"
+    ]
+  },
+  "TYT-GEO-002": {
+    "kavramlar": [
+      "açı",
+      "dik açı",
+      "komşu açı",
+      "ters açı",
+      "açıortay"
+    ],
+    "beceriler": [
+      "açı hesaplama",
+      "açıortay özelliklerini kullanma"
+    ],
+    "formuller_kurallar": [
+      "tümler açı toplamı 90°",
+      "bütünler açı toplamı 180°"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "şekil üzerinde bilinmeyen açıyı hesaplar"
+    ]
+  },
+  "TYT-GEO-003": {
+    "kavramlar": [
+      "paralel doğru",
+      "iç ters açı",
+      "yöndeş açı",
+      "karşı durumlu açı"
+    ],
+    "beceriler": [
+      "paralel doğrularda açı bağıntılarını kullanma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "paralel iki doğrunun keseniyle oluşan açıları hesaplar"
+    ]
+  },
+  "TYT-GEO-004": {
+    "kavramlar": [
+      "iç açı",
+      "dış açı",
+      "üçgen eşitsizliği"
+    ],
+    "beceriler": [
+      "iç açılar toplamını kullanma"
+    ],
+    "formuller_kurallar": [
+      "iç açılar toplamı 180°",
+      "dış açı = komşu olmayan iki iç açının toplamı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "üçgende bilinmeyen açıyı bulur"
+    ]
+  },
+  "TYT-GEO-005": {
+    "kavramlar": [
+      "kenar-açı ilişkisi",
+      "üçgen eşitsizliği"
+    ],
+    "beceriler": [
+      "kenar uzunluklarının uygunluğunu test etme"
+    ],
+    "formuller_kurallar": [
+      "|b-c| < a < b+c"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen kenarlarla üçgen çizilip çizilemeyeceğini belirler"
+    ]
+  },
+  "TYT-GEO-006": {
+    "kavramlar": [
+      "taban",
+      "yükseklik",
+      "alan"
+    ],
+    "beceriler": [
+      "farklı alan formüllerini kullanma"
+    ],
+    "formuller_kurallar": [
+      "Alan = (taban×yükseklik)/2",
+      "Heron formülü"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "üçgenin alanını farklı verilerle hesaplar"
+    ]
+  },
+  "TYT-GEO-007": {
+    "kavramlar": [
+      "benzerlik",
+      "benzerlik oranı",
+      "temel benzerlik teoremi"
+    ],
+    "beceriler": [
+      "benzer üçgenleri belirleme",
+      "oran kurma"
+    ],
+    "formuller_kurallar": [
+      "benzerlik oranı k → alan oranı k²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "benzerlik yardımıyla bilinmeyen uzunluğu bulur"
+    ]
+  },
+  "TYT-GEO-008": {
+    "kavramlar": [
+      "eşlik",
+      "kenarortay",
+      "yükseklik",
+      "açıortay",
+      "kenar orta dikme"
+    ],
+    "beceriler": [
+      "eşlik koşullarını uygulama",
+      "temel elemanları çizme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "üçgenlerin eş olup olmadığını belirler"
+    ]
+  },
+  "TYT-GEO-009": {
+    "kavramlar": [
+      "çokgen",
+      "köşegen",
+      "düzgün çokgen"
+    ],
+    "beceriler": [
+      "çokgende açı ve köşegen sayısı hesaplama"
+    ],
+    "formuller_kurallar": [
+      "iç açılar toplamı (n-2)·180°",
+      "köşegen sayısı n(n-3)/2"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "n kenarlı çokgenin açı ve köşegen sayısını bulur"
+    ]
+  },
+  "TYT-GEO-010": {
+    "kavramlar": [
+      "dörtgen",
+      "iç açılar",
+      "köşegen"
+    ],
+    "beceriler": [
+      "dörtgen özelliklerini ayırt etme"
+    ],
+    "formuller_kurallar": [
+      "dörtgen iç açılar toplamı 360°"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dörtgenlerin açı ve kenar özelliklerini kullanır"
+    ]
+  },
+  "TYT-GEO-011": {
+    "kavramlar": [
+      "paralelkenar",
+      "eşkenar dörtgen",
+      "yamuk",
+      "orta taban"
+    ],
+    "beceriler": [
+      "özel dörtgenlerde alan ve uzunluk hesabı"
+    ],
+    "formuller_kurallar": [
+      "paralelkenar alanı = taban×yükseklik",
+      "yamuk alanı = (a+c)/2 × h"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "özel dörtgenlerin alanını ve köşegen özelliklerini kullanır"
+    ]
+  },
+  "TYT-GEO-012": {
+    "kavramlar": [
+      "merkez açı",
+      "çevre açı",
+      "teğet-kiriş açı"
+    ],
+    "beceriler": [
+      "çemberde açı bağıntılarını kullanma"
+    ],
+    "formuller_kurallar": [
+      "çevre açı = gördüğü yayın yarısı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çemberde bilinmeyen açıyı bulur"
+    ]
+  },
+  "TYT-GEO-013": {
+    "kavramlar": [
+      "kiriş",
+      "teğet",
+      "kuvvet bağıntısı"
+    ],
+    "beceriler": [
+      "teğet ve kiriş uzunluğu hesaplama"
+    ],
+    "formuller_kurallar": [
+      "teğet uzunluğu² = dış kesen × dış parça"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çemberde kiriş ve teğet uzunluklarını hesaplar"
+    ]
+  },
+  "TYT-GEO-014": {
+    "kavramlar": [
+      "daire",
+      "daire dilimi",
+      "halka"
+    ],
+    "beceriler": [
+      "daire ve dilim alanı hesaplama"
+    ],
+    "formuller_kurallar": [
+      "Alan = πr²",
+      "dilim alanı = (θ/360)·πr²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "daire, dilim ve halka alanlarını hesaplar"
+    ]
+  },
+  "TYT-GEO-015": {
+    "kavramlar": [
+      "prizma",
+      "taban",
+      "yanal alan",
+      "hacim"
+    ],
+    "beceriler": [
+      "prizma hacmi ve yüzey alanı hesaplama"
+    ],
+    "formuller_kurallar": [
+      "V = taban alanı × yükseklik"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dik prizmanın hacmini ve yüzey alanını bulur"
+    ]
+  },
+  "TYT-GEO-016": {
+    "kavramlar": [
+      "piramit",
+      "yanal yüz",
+      "tepe noktası"
+    ],
+    "beceriler": [
+      "piramit hacmi hesaplama"
+    ],
+    "formuller_kurallar": [
+      "V = (1/3)·taban alanı·h"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "piramidin hacmini hesaplar"
+    ]
+  },
+  "TYT-GEO-017": {
+    "kavramlar": [
+      "silindir",
+      "koni",
+      "küre"
+    ],
+    "beceriler": [
+      "dönel cisimlerin hacim ve yüzey hesabı"
+    ],
+    "formuller_kurallar": [
+      "V(silindir)=πr²h",
+      "V(koni)=⅓πr²h",
+      "V(küre)=4/3πr³",
+      "A(küre)=4πr²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "silindir, koni ve kürenin hacmini hesaplar"
+    ]
+  },
+  "TYT-GEO-018": {
+    "kavramlar": [
+      "koordinat",
+      "apsis",
+      "ordinat",
+      "bölge"
+    ],
+    "beceriler": [
+      "noktayı koordinat düzleminde gösterme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "verilen noktaları koordinat düzleminde işaretler"
+    ]
+  },
+  "TYT-GEO-019": {
+    "kavramlar": [
+      "uzaklık",
+      "orta nokta"
+    ],
+    "beceriler": [
+      "uzaklık ve orta nokta hesaplama"
+    ],
+    "formuller_kurallar": [
+      "|AB|=√((x₂-x₁)²+(y₂-y₁)²)",
+      "orta nokta=((x₁+x₂)/2,(y₁+y₂)/2)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki nokta arası uzaklığı ve orta noktayı bulur"
+    ]
+  },
+  "TYT-GEO-020": {
+    "kavramlar": [
+      "doğru denklemi",
+      "eğim",
+      "eksenleri kesme"
+    ],
+    "beceriler": [
+      "doğru grafiği çizme",
+      "eğim hesaplama"
+    ],
+    "formuller_kurallar": [
+      "m=(y₂-y₁)/(x₂-x₁)",
+      "y=mx+n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "doğrunun eğimini ve denklemini bulur"
+    ]
+  },
+  "TYT-GEO-021": {
+    "kavramlar": [
+      "öteleme",
+      "yansıma",
+      "simetri ekseni"
+    ],
+    "beceriler": [
+      "noktanın ötelenmiş ve yansımış görüntüsünü bulma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir şeklin öteleme ve yansıma altındaki görüntüsünü çizer"
+    ]
+  },
+  "TYT-GEO-022": {
+    "kavramlar": [
+      "dönme",
+      "dönme merkezi",
+      "dönme açısı"
+    ],
+    "beceriler": [
+      "dönme dönüşümünü uygulama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "şekli belirtilen açı kadar döndürür"
+    ]
+  }
+}

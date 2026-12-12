@@ -1,0 +1,1331 @@
+[
+  {
+    "id": "AYT-MAT-001",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Fonksiyonlar",
+    "topic": "Fonksiyonlar",
+    "subtopic": "Fonksiyonlarda tanım ve görüntü kümeleri (ileri)",
+    "learning_order": 1,
+    "prerequisites": [
+      "TYT-MAT-044"
+    ],
+    "next_topics": [
+      "AYT-MAT-002"
+    ],
+    "learning_objectives": [
+      "kök ve kesir içeren fonksiyonların tanım kümesini bulur"
+    ],
+    "required_skills": [
+      "karmaşık tanım kümelerini belirleme"
+    ],
+    "formulas": [
+      "f(x)=√(g(x)) → g(x) ≥ 0"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Fonksiyonlarda tanım ve görüntü kümeleri (ileri) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kök ve kesir içeren fonksiyonların tanım kümesini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-002",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Fonksiyonlar",
+    "topic": "Fonksiyonlar",
+    "subtopic": "Bileşke ve ters fonksiyon uygulamaları",
+    "learning_order": 2,
+    "prerequisites": [
+      "AYT-MAT-001"
+    ],
+    "next_topics": [
+      "AYT-MAT-003"
+    ],
+    "learning_objectives": [
+      "karmaşık bileşke fonksiyonların tersini bulur"
+    ],
+    "required_skills": [
+      "bileşke ve ters işlemlerini birlikte kullanma"
+    ],
+    "formulas": [
+      "(f∘g)⁻¹ = g⁻¹∘f⁻¹"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Bileşke ve ters fonksiyon uygulamaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Karmaşık bileşke fonksiyonların tersini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-003",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Fonksiyonlar",
+    "topic": "Fonksiyonlar",
+    "subtopic": "Grafik dönüşümleri",
+    "learning_order": 3,
+    "prerequisites": [
+      "AYT-MAT-002"
+    ],
+    "next_topics": [
+      "AYT-MAT-004"
+    ],
+    "learning_objectives": [
+      "temel fonksiyon grafiğinden dönüşümle yeni grafik çizer"
+    ],
+    "required_skills": [
+      "f(x)+k, f(x-k), -f(x) dönüşümlerini uygulama"
+    ],
+    "formulas": [
+      "y = f(x-h)+k"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Grafik dönüşümleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Temel fonksiyon grafiğinden dönüşümle yeni grafik çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-004",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Fonksiyonlar",
+    "topic": "Fonksiyonlar",
+    "subtopic": "Özel fonksiyonlar",
+    "learning_order": 4,
+    "prerequisites": [
+      "AYT-MAT-003"
+    ],
+    "next_topics": [
+      "AYT-MAT-005"
+    ],
+    "learning_objectives": [
+      "parçalı fonksiyonun belirtilen aralıktaki değerini hesaplar"
+    ],
+    "required_skills": [
+      "parçalı fonksiyonu parçalarına göre değerlendirme"
+    ],
+    "formulas": [
+      "sgn(x)"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Özel fonksiyonlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Parçalı fonksiyonun belirtilen aralıktaki değerini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-005",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Polinomlar",
+    "topic": "Polinomlar",
+    "subtopic": "Polinomlarda bölme (ileri)",
+    "learning_order": 5,
+    "prerequisites": [
+      "AYT-MAT-004"
+    ],
+    "next_topics": [
+      "AYT-MAT-006"
+    ],
+    "learning_objectives": [
+      "yüksek dereceli polinomu böler"
+    ],
+    "required_skills": [
+      "uzun bölme ve sentetik bölme"
+    ],
+    "formulas": [
+      "P(x)=B(x)Q(x)+K(x), der(K)<der(B)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Polinomlarda bölme (ileri) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Yüksek dereceli polinomu böler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-006",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Polinomlar",
+    "topic": "Polinomlar",
+    "subtopic": "Kalan ve çarpan teoremleri",
+    "learning_order": 6,
+    "prerequisites": [
+      "AYT-MAT-005"
+    ],
+    "next_topics": [
+      "AYT-MAT-007"
+    ],
+    "learning_objectives": [
+      "bölmeden kalanı hesaplar"
+    ],
+    "required_skills": [
+      "kalanı kısa yolla bulma",
+      "çarpan olup olmadığını test etme"
+    ],
+    "formulas": [
+      "P(a)=0 ⇔ (x-a) P(x)'in çarpanıdır"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kalan ve çarpan teoremleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bölmeden kalanı hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-007",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Polinomlar",
+    "topic": "Polinomlar",
+    "subtopic": "Polinom denklemleri ve grafikler",
+    "learning_order": 7,
+    "prerequisites": [
+      "AYT-MAT-006"
+    ],
+    "next_topics": [
+      "AYT-MAT-008"
+    ],
+    "learning_objectives": [
+      "polinomun köklerini ve işaretini grafikle ilişkilendirir"
+    ],
+    "required_skills": [
+      "kökleri kullanarak grafik çizme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Polinom denklemleri ve grafikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Polinomun köklerini ve işaretini grafikle ilişkilendirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-008",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "İkinci Derece Denklem ve Eşitsizlikler",
+    "topic": "İkinci Derece Denklem ve Eşitsizlikler",
+    "subtopic": "Kök-katsayı ilişkileri",
+    "learning_order": 8,
+    "prerequisites": [
+      "AYT-MAT-007"
+    ],
+    "next_topics": [
+      "AYT-MAT-009"
+    ],
+    "learning_objectives": [
+      "verilen köklerden denklem kurar"
+    ],
+    "required_skills": [
+      "kök-katsayı bağıntılarını kullanma"
+    ],
+    "formulas": [
+      "x₁+x₂=-b/a",
+      "x₁x₂=c/a",
+      "|x₁-x₂|=√Δ/|a|"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kök-katsayı ilişkileri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen köklerden denklem kurar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-009",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "İkinci Derece Denklem ve Eşitsizlikler",
+    "topic": "İkinci Derece Denklem ve Eşitsizlikler",
+    "subtopic": "İkinci derece eşitsizlikler",
+    "learning_order": 9,
+    "prerequisites": [
+      "AYT-MAT-008"
+    ],
+    "next_topics": [
+      "AYT-MAT-010"
+    ],
+    "learning_objectives": [
+      "ikinci derece eşitsizliği işaret tablosuyla çözer"
+    ],
+    "required_skills": [
+      "işaret tablosu kurma",
+      "eşitsizlik çözüm kümesini aralık olarak yazma"
+    ],
+    "formulas": [
+      "ax²+bx+c>0 çözümü işaret tablosuyla"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "İkinci derece eşitsizlikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İkinci derece eşitsizliği işaret tablosuyla çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-010",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "İkinci Derece Denklem ve Eşitsizlikler",
+    "topic": "İkinci Derece Denklem ve Eşitsizlikler",
+    "subtopic": "Parabol uygulamaları",
+    "learning_order": 10,
+    "prerequisites": [
+      "AYT-MAT-009"
+    ],
+    "next_topics": [
+      "AYT-MAT-011"
+    ],
+    "learning_objectives": [
+      "maksimum-minimum değer problemlerini çözer"
+    ],
+    "required_skills": [
+      "optimizasyon problemlerini parabolle modelleme"
+    ],
+    "formulas": [
+      "tepe noktası ( -b/2a , f(-b/2a) )"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Parabol uygulamaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Maksimum-minimum değer problemlerini çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-011",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Trigonometri",
+    "topic": "Trigonometri",
+    "subtopic": "Açı ölçü birimleri ve birim çember",
+    "learning_order": 11,
+    "prerequisites": [
+      "AYT-MAT-010"
+    ],
+    "next_topics": [
+      "AYT-MAT-012"
+    ],
+    "learning_objectives": [
+      "açıları radyana çevirir",
+      "birim çemberde trigonometrik değerleri belirler"
+    ],
+    "required_skills": [
+      "derece-radyan dönüşümü",
+      "birim çemberde nokta okuma"
+    ],
+    "formulas": [
+      "180° = π radyan",
+      "1 rad ≈ 57,3°"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Açı ölçü birimleri ve birim çember konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Açıları radyana çevirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-012",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Trigonometri",
+    "topic": "Trigonometri",
+    "subtopic": "Trigonometrik fonksiyonlar ve özdeşlikler",
+    "learning_order": 12,
+    "prerequisites": [
+      "AYT-MAT-011"
+    ],
+    "next_topics": [
+      "AYT-MAT-013"
+    ],
+    "learning_objectives": [
+      "trigonometrik ifadeleri sadeleştirir"
+    ],
+    "required_skills": [
+      "özdeşlik ispatlama",
+      "ifade sadeleştirme"
+    ],
+    "formulas": [
+      "sin²x+cos²x=1",
+      "tanx=sinx/cosx",
+      "1+tan²x=1/cos²x"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Trigonometrik fonksiyonlar ve özdeşlikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Trigonometrik ifadeleri sadeleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-013",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Trigonometri",
+    "topic": "Trigonometri",
+    "subtopic": "Toplam-fark ve yarım açı formülleri",
+    "learning_order": 13,
+    "prerequisites": [
+      "AYT-MAT-012"
+    ],
+    "next_topics": [
+      "AYT-MAT-014"
+    ],
+    "learning_objectives": [
+      "toplam-fark ve yarım açı formüllerini uygular"
+    ],
+    "required_skills": [
+      "formülleri birleşik problemlerde kullanma"
+    ],
+    "formulas": [
+      "sin(a±b)=sina·cosb±cosa·sinb",
+      "cos2x=1-2sin²x",
+      "sin2x=2sinx·cosx"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Toplam-fark ve yarım açı formülleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Toplam-fark ve yarım açı formüllerini uygular.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-014",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Trigonometri",
+    "topic": "Trigonometri",
+    "subtopic": "Trigonometrik denklemler ve üçgende trigonometri",
+    "learning_order": 14,
+    "prerequisites": [
+      "AYT-MAT-013"
+    ],
+    "next_topics": [
+      "AYT-MAT-015"
+    ],
+    "learning_objectives": [
+      "trigonometrik denklemin genel çözüm kümesini bulur",
+      "üçgende bilinmeyen kenarı hesaplar"
+    ],
+    "required_skills": [
+      "denklemin genel çözümünü yazma",
+      "üçgende kenar-açı hesabı"
+    ],
+    "formulas": [
+      "a/sinA = b/sinB = c/sinC",
+      "a²=b²+c²-2bc·cosA",
+      "Alan = ½bc·sinA"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Trigonometrik denklemler ve üçgende trigonometri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Trigonometrik denklemin genel çözüm kümesini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-015",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Logaritma",
+    "topic": "Logaritma",
+    "subtopic": "Logaritma tanımı ve özellikleri",
+    "learning_order": 15,
+    "prerequisites": [
+      "AYT-MAT-014"
+    ],
+    "next_topics": [
+      "AYT-MAT-016"
+    ],
+    "learning_objectives": [
+      "logaritmik ifadeleri sadeleştirir"
+    ],
+    "required_skills": [
+      "logaritma kurallarını uygulama",
+      "taban değiştirme"
+    ],
+    "formulas": [
+      "log_a b = c ⇔ a^c = b",
+      "log(xy)=logx+logy",
+      "log_a b = log b / log a"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Logaritma tanımı ve özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Logaritmik ifadeleri sadeleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-016",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Logaritma",
+    "topic": "Logaritma",
+    "subtopic": "Logaritmik denklemler ve uygulamalar",
+    "learning_order": 16,
+    "prerequisites": [
+      "AYT-MAT-015"
+    ],
+    "next_topics": [
+      "AYT-MAT-017"
+    ],
+    "learning_objectives": [
+      "üstel ve logaritmik denklemleri çözer"
+    ],
+    "required_skills": [
+      "logaritma ile üstel denklem çözme"
+    ],
+    "formulas": [
+      "a^x = b → x = log_a b"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Logaritmik denklemler ve uygulamalar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Üstel ve logaritmik denklemleri çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-017",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Diziler",
+    "topic": "Diziler",
+    "subtopic": "Dizi kavramı ve genel terim",
+    "learning_order": 17,
+    "prerequisites": [
+      "AYT-MAT-016"
+    ],
+    "next_topics": [
+      "AYT-MAT-018"
+    ],
+    "learning_objectives": [
+      "verilen dizinin ilk terimlerini hesaplar"
+    ],
+    "required_skills": [
+      "genel terimden terim hesaplama",
+      "kural bulma"
+    ],
+    "formulas": [
+      "aₙ = f(n)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Dizi kavramı ve genel terim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen dizinin ilk terimlerini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-018",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Diziler",
+    "topic": "Diziler",
+    "subtopic": "Aritmetik dizi",
+    "learning_order": 18,
+    "prerequisites": [
+      "AYT-MAT-017"
+    ],
+    "next_topics": [
+      "AYT-MAT-019"
+    ],
+    "learning_objectives": [
+      "aritmetik dizinin istenen terimini ve ilk n terim toplamını bulur"
+    ],
+    "required_skills": [
+      "ortak farkı bulma",
+      "terim ve toplam hesaplama"
+    ],
+    "formulas": [
+      "aₙ=a₁+(n-1)d",
+      "Sₙ = n(a₁+aₙ)/2"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Aritmetik dizi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Aritmetik dizinin istenen terimini ve ilk n terim toplamını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-019",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Diziler",
+    "topic": "Diziler",
+    "subtopic": "Geometrik dizi",
+    "learning_order": 19,
+    "prerequisites": [
+      "AYT-MAT-018"
+    ],
+    "next_topics": [
+      "AYT-MAT-020"
+    ],
+    "learning_objectives": [
+      "geometrik dizinin istenen terimini ve toplamını bulur"
+    ],
+    "required_skills": [
+      "ortak oranı bulma",
+      "terim ve toplam hesaplama"
+    ],
+    "formulas": [
+      "aₙ=a₁·r^(n-1)",
+      "Sₙ = a₁(1-rⁿ)/(1-r)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Geometrik dizi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Geometrik dizinin istenen terimini ve toplamını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-020",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Toplam-Çarpım Sembolleri",
+    "topic": "Toplam-Çarpım Sembolleri",
+    "subtopic": "Toplam sembolü",
+    "learning_order": 20,
+    "prerequisites": [
+      "AYT-MAT-019"
+    ],
+    "next_topics": [
+      "AYT-MAT-021"
+    ],
+    "learning_objectives": [
+      "verilen toplamı hesaplar"
+    ],
+    "required_skills": [
+      "toplamı açarak yazma",
+      "toplam özelliklerini kullanma"
+    ],
+    "formulas": [
+      "Σ(k=1..n) k = n(n+1)/2",
+      "Σk² = n(n+1)(2n+1)/6"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Toplam sembolü konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen toplamı hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-021",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Toplam-Çarpım Sembolleri",
+    "topic": "Toplam-Çarpım Sembolleri",
+    "subtopic": "Çarpım sembolü ve seriler",
+    "learning_order": 21,
+    "prerequisites": [
+      "AYT-MAT-020"
+    ],
+    "next_topics": [
+      "AYT-MAT-022"
+    ],
+    "learning_objectives": [
+      "çarpım sembolünü ve basit serileri hesaplar"
+    ],
+    "required_skills": [
+      "çarpım sembolünü açma",
+      "seri toplamı hesaplama"
+    ],
+    "formulas": [
+      "Π(k=1..n) k = n!"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Çarpım sembolü ve seriler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çarpım sembolünü ve basit serileri hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-022",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Limit ve Süreklilik",
+    "topic": "Limit ve Süreklilik",
+    "subtopic": "Limit kavramı ve özellikleri",
+    "learning_order": 22,
+    "prerequisites": [
+      "AYT-MAT-021"
+    ],
+    "next_topics": [
+      "AYT-MAT-023"
+    ],
+    "learning_objectives": [
+      "bir fonksiyonun belirtilen noktadaki limitini bulur"
+    ],
+    "required_skills": [
+      "limiti grafikten ve cebirsel olarak bulma"
+    ],
+    "formulas": [
+      "lim(x→a) f(x)=L"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Limit kavramı ve özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir fonksiyonun belirtilen noktadaki limitini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-023",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Limit ve Süreklilik",
+    "topic": "Limit ve Süreklilik",
+    "subtopic": "Belirsizlikler ve limit alma",
+    "learning_order": 23,
+    "prerequisites": [
+      "AYT-MAT-022"
+    ],
+    "next_topics": [
+      "AYT-MAT-024"
+    ],
+    "learning_objectives": [
+      "belirsizlik içeren limitleri hesaplar"
+    ],
+    "required_skills": [
+      "belirsizliği giderme",
+      "çarpanlara ayırma ve eşlenik kullanma"
+    ],
+    "formulas": [
+      "lim(sinx/x)=1 (x→0)",
+      "L'Hôpital kuralı"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Belirsizlikler ve limit alma konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Belirsizlik içeren limitleri hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-024",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Limit ve Süreklilik",
+    "topic": "Limit ve Süreklilik",
+    "subtopic": "Süreklilik",
+    "learning_order": 24,
+    "prerequisites": [
+      "AYT-MAT-023"
+    ],
+    "next_topics": [
+      "AYT-MAT-025"
+    ],
+    "learning_objectives": [
+      "fonksiyonun bir noktada sürekli olup olmadığını belirler"
+    ],
+    "required_skills": [
+      "süreklilik koşullarını test etme"
+    ],
+    "formulas": [
+      "lim f(x)=f(a)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Süreklilik konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Fonksiyonun bir noktada sürekli olup olmadığını belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-025",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Türev",
+    "topic": "Türev",
+    "subtopic": "Türev tanımı ve temel kurallar",
+    "learning_order": 25,
+    "prerequisites": [
+      "AYT-MAT-024"
+    ],
+    "next_topics": [
+      "AYT-MAT-026"
+    ],
+    "learning_objectives": [
+      "polinom ve temel fonksiyonların türevini alır"
+    ],
+    "required_skills": [
+      "tanımdan türev alma",
+      "temel türev kurallarını uygulama"
+    ],
+    "formulas": [
+      "f'(x)=lim(h→0)(f(x+h)-f(x))/h",
+      "(xⁿ)'=n·x^(n-1)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Türev tanımı ve temel kurallar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Polinom ve temel fonksiyonların türevini alır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-026",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Türev",
+    "topic": "Türev",
+    "subtopic": "Zincir kuralı ve bileşke türevi",
+    "learning_order": 26,
+    "prerequisites": [
+      "AYT-MAT-025"
+    ],
+    "next_topics": [
+      "AYT-MAT-027"
+    ],
+    "learning_objectives": [
+      "bileşke fonksiyonların türevini alır"
+    ],
+    "required_skills": [
+      "bileşke fonksiyonun türevini alma"
+    ],
+    "formulas": [
+      "(f(g(x)))' = f'(g(x))·g'(x)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Zincir kuralı ve bileşke türevi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bileşke fonksiyonların türevini alır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-027",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Türev",
+    "topic": "Türev",
+    "subtopic": "Türevin geometrik yorumu ve teğet",
+    "learning_order": 27,
+    "prerequisites": [
+      "AYT-MAT-026"
+    ],
+    "next_topics": [
+      "AYT-MAT-028"
+    ],
+    "learning_objectives": [
+      "bir noktadaki teğet doğrusunun denklemini yazar"
+    ],
+    "required_skills": [
+      "teğet ve normal denklemi yazma"
+    ],
+    "formulas": [
+      "m=f'(a)",
+      "y-f(a)=f'(a)(x-a)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Türevin geometrik yorumu ve teğet konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir noktadaki teğet doğrusunun denklemini yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-028",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Türev",
+    "topic": "Türev",
+    "subtopic": "Ekstremum ve grafik çizimi",
+    "learning_order": 28,
+    "prerequisites": [
+      "AYT-MAT-027"
+    ],
+    "next_topics": [
+      "AYT-MAT-029"
+    ],
+    "learning_objectives": [
+      "fonksiyonun ekstremum noktalarını bulur ve grafiğini çizer"
+    ],
+    "required_skills": [
+      "birinci ve ikinci türevle grafik analizi"
+    ],
+    "formulas": [
+      "f'(x)=0 kritik nokta",
+      "f''(x) işareti konkavlık"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Ekstremum ve grafik çizimi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Fonksiyonun ekstremum noktalarını bulur ve grafiğini çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-029",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Türev",
+    "topic": "Türev",
+    "subtopic": "Türev uygulamaları",
+    "learning_order": 29,
+    "prerequisites": [
+      "AYT-MAT-028"
+    ],
+    "next_topics": [
+      "AYT-MAT-030"
+    ],
+    "learning_objectives": [
+      "maksimum-minimum ve hız problemlerini türevle çözer"
+    ],
+    "required_skills": [
+      "gerçek hayat problemlerini türevle modelleme"
+    ],
+    "formulas": [
+      "v(t)=s'(t)",
+      "a(t)=v'(t)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Türev uygulamaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Maksimum-minimum ve hız problemlerini türevle çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-030",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "İntegral",
+    "topic": "İntegral",
+    "subtopic": "Belirsiz integral ve temel kurallar",
+    "learning_order": 30,
+    "prerequisites": [
+      "AYT-MAT-029"
+    ],
+    "next_topics": [
+      "AYT-MAT-031"
+    ],
+    "learning_objectives": [
+      "temel fonksiyonların belirsiz integralini alır"
+    ],
+    "required_skills": [
+      "temel integral formüllerini uygulama"
+    ],
+    "formulas": [
+      "∫xⁿdx = x^(n+1)/(n+1)+C"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Belirsiz integral ve temel kurallar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Temel fonksiyonların belirsiz integralini alır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-031",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "İntegral",
+    "topic": "İntegral",
+    "subtopic": "Değişken değiştirme",
+    "learning_order": 31,
+    "prerequisites": [
+      "AYT-MAT-030"
+    ],
+    "next_topics": [
+      "AYT-MAT-032"
+    ],
+    "learning_objectives": [
+      "değişken değiştirerek integral alır"
+    ],
+    "required_skills": [
+      "u yerine koyma yöntemini uygulama"
+    ],
+    "formulas": [
+      "∫f(g(x))g'(x)dx = ∫f(u)du"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Değişken değiştirme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Değişken değiştirerek integral alır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-032",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "İntegral",
+    "topic": "İntegral",
+    "subtopic": "Belirli integral ve alan",
+    "learning_order": 32,
+    "prerequisites": [
+      "AYT-MAT-031"
+    ],
+    "next_topics": [
+      "AYT-MAT-033"
+    ],
+    "learning_objectives": [
+      "belirli integralle alan hesaplar"
+    ],
+    "required_skills": [
+      "belirli integral hesaplama",
+      "eğri altında kalan alanı bulma"
+    ],
+    "formulas": [
+      "∫(a..b) f(x)dx = F(b)-F(a)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Belirli integral ve alan konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Belirli integralle alan hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-033",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "İntegral",
+    "topic": "İntegral",
+    "subtopic": "İntegral uygulamaları",
+    "learning_order": 33,
+    "prerequisites": [
+      "AYT-MAT-032"
+    ],
+    "next_topics": [
+      "AYT-MAT-034"
+    ],
+    "learning_objectives": [
+      "dönel cisim hacmi ve ortalama değer hesaplar"
+    ],
+    "required_skills": [
+      "integrali hacim ve toplam nicelik için kullanma"
+    ],
+    "formulas": [
+      "V=π∫y²dx"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İntegral uygulamaları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dönel cisim hacmi ve ortalama değer hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-034",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Olasılık ve İstatistik",
+    "topic": "Olasılık ve İstatistik",
+    "subtopic": "Koşullu olasılık ve bağımsızlık",
+    "learning_order": 34,
+    "prerequisites": [
+      "AYT-MAT-033"
+    ],
+    "next_topics": [
+      "AYT-MAT-035"
+    ],
+    "learning_objectives": [
+      "koşullu olasılık problemlerini çözer"
+    ],
+    "required_skills": [
+      "koşullu olasılık hesaplama",
+      "bağımsızlık testi"
+    ],
+    "formulas": [
+      "P(A|B)=P(A∩B)/P(B)",
+      "P(A∩B)=P(A)P(B) (bağımsız)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Koşullu olasılık ve bağımsızlık konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Koşullu olasılık problemlerini çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-MAT-035",
+    "course": "Matematik",
+    "exam_type": "AYT",
+    "category": "Olasılık ve İstatistik",
+    "topic": "Olasılık ve İstatistik",
+    "subtopic": "Binom olasılık ve beklenen değer",
+    "learning_order": 35,
+    "prerequisites": [
+      "AYT-MAT-034"
+    ],
+    "next_topics": [],
+    "learning_objectives": [
+      "binom dağılımıyla olasılık hesaplar"
+    ],
+    "required_skills": [
+      "binom olasılık hesaplama"
+    ],
+    "formulas": [
+      "P(X=k)=C(n,k)p^k(1-p)^(n-k)",
+      "E(X)=np"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Binom olasılık ve beklenen değer konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Binom dağılımıyla olasılık hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

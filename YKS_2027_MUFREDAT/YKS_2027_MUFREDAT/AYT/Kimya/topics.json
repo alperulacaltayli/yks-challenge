@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "AYT-KIM-001",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Modern Atom Teorisi",
+    "topic": "Modern Atom Teorisi",
+    "subtopic": "Kuantum sayıları ve orbitaller",
+    "learning_order": 1,
+    "prerequisites": [
+      "TYT-KIM-026"
+    ],
+    "next_topics": [
+      "AYT-KIM-002"
+    ],
+    "learning_objectives": [
+      "verilen kuantum sayılarının geçerliliğini test eder"
+    ],
+    "required_skills": [
+      "kuantum sayılarını ilişkilendirme",
+      "orbital gösterimi yazma"
+    ],
+    "formulas": [
+      "2n² kuralı"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kuantum sayıları ve orbitaller konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen kuantum sayılarının geçerliliğini test eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-002",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Modern Atom Teorisi",
+    "topic": "Modern Atom Teorisi",
+    "subtopic": "Elektron dizilimi",
+    "learning_order": 2,
+    "prerequisites": [
+      "AYT-KIM-001"
+    ],
+    "next_topics": [
+      "AYT-KIM-003"
+    ],
+    "learning_objectives": [
+      "atom ve iyonların elektron dizilimini yazar"
+    ],
+    "required_skills": [
+      "elementin elektron dizilimini yazma"
+    ],
+    "formulas": [
+      "1s²2s²2p⁶...",
+      "(n+l) kuralı"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Elektron dizilimi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Atom ve iyonların elektron dizilimini yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-003",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Modern Atom Teorisi",
+    "topic": "Modern Atom Teorisi",
+    "subtopic": "Periyodik özelliklerin değişimi",
+    "learning_order": 3,
+    "prerequisites": [
+      "AYT-KIM-002"
+    ],
+    "next_topics": [
+      "AYT-KIM-004"
+    ],
+    "learning_objectives": [
+      "izoelektronik taneciklerin yarıçaplarını sıralar"
+    ],
+    "required_skills": [
+      "periyodik eğilimleri gerekçelendirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Periyodik özelliklerin değişimi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İzoelektronik taneciklerin yarıçaplarını sıralar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-004",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Modern Atom Teorisi",
+    "topic": "Modern Atom Teorisi",
+    "subtopic": "İyonlaşma enerjisi ve istisnalar",
+    "learning_order": 4,
+    "prerequisites": [
+      "AYT-KIM-003"
+    ],
+    "next_topics": [
+      "AYT-KIM-005"
+    ],
+    "learning_objectives": [
+      "ardışık iyonlaşma enerjilerinden elementin grubunu tahmin eder"
+    ],
+    "required_skills": [
+      "iyonlaşma enerjisi grafiğini yorumlama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İyonlaşma enerjisi ve istisnalar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Ardışık iyonlaşma enerjilerinden elementin grubunu tahmin eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-005",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Gazlar",
+    "topic": "Gazlar",
+    "subtopic": "Gaz yasaları (ileri)",
+    "learning_order": 5,
+    "prerequisites": [
+      "AYT-KIM-004"
+    ],
+    "next_topics": [
+      "AYT-KIM-006"
+    ],
+    "learning_objectives": [
+      "gazın son basınç, hacim ve sıcaklığını hesaplar"
+    ],
+    "required_skills": [
+      "gaz yasalarını birleşik kullanma"
+    ],
+    "formulas": [
+      "P₁V₁/T₁=P₂V₂/T₂"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Gaz yasaları (ileri) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Gazın son basınç, hacim ve sıcaklığını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-006",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Gazlar",
+    "topic": "Gazlar",
+    "subtopic": "İdeal gaz denklemi",
+    "learning_order": 6,
+    "prerequisites": [
+      "AYT-KIM-005"
+    ],
+    "next_topics": [
+      "AYT-KIM-007"
+    ],
+    "learning_objectives": [
+      "ideal gaz denklemiyle mol ve yoğunluk hesaplar"
+    ],
+    "required_skills": [
+      "ideal gaz denklemini uygulama",
+      "molekül kütlesi bulma"
+    ],
+    "formulas": [
+      "PV = nRT",
+      "d = PM/RT"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İdeal gaz denklemi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İdeal gaz denklemiyle mol ve yoğunluk hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-007",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Gazlar",
+    "topic": "Gazlar",
+    "subtopic": "Gaz karışımları ve kısmi basınç",
+    "learning_order": 7,
+    "prerequisites": [
+      "AYT-KIM-006"
+    ],
+    "next_topics": [
+      "AYT-KIM-008"
+    ],
+    "learning_objectives": [
+      "karışımdaki gazların kısmi basıncını bulur"
+    ],
+    "required_skills": [
+      "kısmi basınç hesaplama"
+    ],
+    "formulas": [
+      "P_toplam = P₁+P₂+...",
+      "P_i = X_i·P_toplam"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Gaz karışımları ve kısmi basınç konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Karışımdaki gazların kısmi basıncını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-008",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Gazlar",
+    "topic": "Gazlar",
+    "subtopic": "Gerçek gazlar ve difüzyon",
+    "learning_order": 8,
+    "prerequisites": [
+      "AYT-KIM-007"
+    ],
+    "next_topics": [
+      "AYT-KIM-009"
+    ],
+    "learning_objectives": [
+      "gerçek gazların hangi koşullarda ideale yaklaştığını açıklar"
+    ],
+    "required_skills": [
+      "gerçek gaz sapmasını açıklama"
+    ],
+    "formulas": [
+      "(P+an²/V²)(V-nb)=nRT"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Gerçek gazlar ve difüzyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Gerçek gazların hangi koşullarda ideale yaklaştığını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-009",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Sıvı Çözeltiler ve Çözünürlük",
+    "topic": "Sıvı Çözeltiler ve Çözünürlük",
+    "subtopic": "Çözelti türleri ve derişim",
+    "learning_order": 9,
+    "prerequisites": [
+      "AYT-KIM-008"
+    ],
+    "next_topics": [
+      "AYT-KIM-010"
+    ],
+    "learning_objectives": [
+      "çözeltinin molarite ve molalitesini hesaplar"
+    ],
+    "required_skills": [
+      "farklı derişim birimlerine dönüşüm yapma"
+    ],
+    "formulas": [
+      "m = n/kg çözücü",
+      "M = n/V"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Çözelti türleri ve derişim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çözeltinin molarite ve molalitesini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-010",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Sıvı Çözeltiler ve Çözünürlük",
+    "topic": "Sıvı Çözeltiler ve Çözünürlük",
+    "subtopic": "Koligatif özellikler",
+    "learning_order": 10,
+    "prerequisites": [
+      "AYT-KIM-009"
+    ],
+    "next_topics": [
+      "AYT-KIM-011"
+    ],
+    "learning_objectives": [
+      "çözeltinin kaynama ve donma noktası değişimini hesaplar"
+    ],
+    "required_skills": [
+      "koligatif özellikleri hesaplama"
+    ],
+    "formulas": [
+      "ΔT_k = K_k·m·i",
+      "ΔT_d = K_d·m·i"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Koligatif özellikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çözeltinin kaynama ve donma noktası değişimini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-011",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Sıvı Çözeltiler ve Çözünürlük",
+    "topic": "Sıvı Çözeltiler ve Çözünürlük",
+    "subtopic": "Çözünürlük dengesi",
+    "learning_order": 11,
+    "prerequisites": [
+      "AYT-KIM-010"
+    ],
+    "next_topics": [
+      "AYT-KIM-012"
+    ],
+    "learning_objectives": [
+      "sıcaklık ve basıncın çözünürlüğe etkisini açıklar"
+    ],
+    "required_skills": [
+      "çözünürlüğü etkileyen etkenleri yorumlama"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Çözünürlük dengesi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sıcaklık ve basıncın çözünürlüğe etkisini açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-012",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Tepkimelerde Enerji",
+    "topic": "Kimyasal Tepkimelerde Enerji",
+    "subtopic": "Tepkime entalpisi",
+    "learning_order": 12,
+    "prerequisites": [
+      "AYT-KIM-011"
+    ],
+    "next_topics": [
+      "AYT-KIM-013"
+    ],
+    "learning_objectives": [
+      "tepkimenin entalpi değişimini hesaplar"
+    ],
+    "required_skills": [
+      "entalpi değişimini hesaplama"
+    ],
+    "formulas": [
+      "ΔH = ΣH_ürün - ΣH_giren"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Tepkime entalpisi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Tepkimenin entalpi değişimini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-013",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Tepkimelerde Enerji",
+    "topic": "Kimyasal Tepkimelerde Enerji",
+    "subtopic": "Hess yasası ve bağ enerjisi",
+    "learning_order": 13,
+    "prerequisites": [
+      "AYT-KIM-012"
+    ],
+    "next_topics": [
+      "AYT-KIM-014"
+    ],
+    "learning_objectives": [
+      "Hess yasasıyla bilinmeyen entalpiyi bulur"
+    ],
+    "required_skills": [
+      "dolaylı yoldan entalpi hesaplama"
+    ],
+    "formulas": [
+      "ΔH = Σbağ(giren) - Σbağ(ürün)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Hess yasası ve bağ enerjisi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Hess yasasıyla bilinmeyen entalpiyi bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-014",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Tepkimelerde Enerji",
+    "topic": "Kimyasal Tepkimelerde Enerji",
+    "subtopic": "Enerji diyagramları ve aktifleşme",
+    "learning_order": 14,
+    "prerequisites": [
+      "AYT-KIM-013"
+    ],
+    "next_topics": [
+      "AYT-KIM-015"
+    ],
+    "learning_objectives": [
+      "enerji diyagramından ΔH ve Ea değerlerini okur"
+    ],
+    "required_skills": [
+      "enerji diyagramı çizme ve yorumlama"
+    ],
+    "formulas": [
+      "ΔH = E_a(ileri) - E_a(geri)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Enerji diyagramları ve aktifleşme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Enerji diyagramından ΔH ve Ea değerlerini okur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-015",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Tepkimelerde Hız",
+    "topic": "Kimyasal Tepkimelerde Hız",
+    "subtopic": "Tepkime hızı ve hız ifadesi",
+    "learning_order": 15,
+    "prerequisites": [
+      "AYT-KIM-014"
+    ],
+    "next_topics": [
+      "AYT-KIM-016"
+    ],
+    "learning_objectives": [
+      "deneysel verilerden hız ifadesini çıkarır"
+    ],
+    "required_skills": [
+      "hız ifadesi yazma",
+      "hız hesaplama"
+    ],
+    "formulas": [
+      "r = k[A]^m[B]^n"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Tepkime hızı ve hız ifadesi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Deneysel verilerden hız ifadesini çıkarır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-016",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Tepkimelerde Hız",
+    "topic": "Kimyasal Tepkimelerde Hız",
+    "subtopic": "Hızı etkileyen faktörler",
+    "learning_order": 16,
+    "prerequisites": [
+      "AYT-KIM-015"
+    ],
+    "next_topics": [
+      "AYT-KIM-017"
+    ],
+    "learning_objectives": [
+      "sıcaklık ve derişimin hıza etkisini gerekçelendirir"
+    ],
+    "required_skills": [
+      "faktörlerin hıza etkisini açıklama"
+    ],
+    "formulas": [
+      "sıcaklık artışı k'yı artırır"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Hızı etkileyen faktörler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sıcaklık ve derişimin hıza etkisini gerekçelendirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-017",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Tepkimelerde Hız",
+    "topic": "Kimyasal Tepkimelerde Hız",
+    "subtopic": "Tepkime mekanizması ve katalizör",
+    "learning_order": 17,
+    "prerequisites": [
+      "AYT-KIM-016"
+    ],
+    "next_topics": [
+      "AYT-KIM-018"
+    ],
+    "learning_objectives": [
+      "çok basamaklı tepkimenin hız belirleyen basamağını belirler"
+    ],
+    "required_skills": [
+      "mekanizmadan hız ifadesi çıkarma"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Tepkime mekanizması ve katalizör konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çok basamaklı tepkimenin hız belirleyen basamağını belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-018",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Denge",
+    "topic": "Kimyasal Denge",
+    "subtopic": "Denge kavramı ve denge sabiti",
+    "learning_order": 18,
+    "prerequisites": [
+      "AYT-KIM-017"
+    ],
+    "next_topics": [
+      "AYT-KIM-019"
+    ],
+    "learning_objectives": [
+      "denge sabitini ve denge derişimlerini hesaplar"
+    ],
+    "required_skills": [
+      "denge sabiti yazma",
+      "denge hesaplaması"
+    ],
+    "formulas": [
+      "Kc = [ürün]^k/[giren]^k",
+      "Kp = Kc(RT)^Δn"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Denge kavramı ve denge sabiti konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Denge sabitini ve denge derişimlerini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-019",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Denge",
+    "topic": "Kimyasal Denge",
+    "subtopic": "Le Chatelier ilkesi",
+    "learning_order": 19,
+    "prerequisites": [
+      "AYT-KIM-018"
+    ],
+    "next_topics": [
+      "AYT-KIM-020"
+    ],
+    "learning_objectives": [
+      "derişim, basınç ve sıcaklık değişiminde denge kaymasını açıklar"
+    ],
+    "required_skills": [
+      "dengeye etki eden değişiklikleri yorumlama"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Le Chatelier ilkesi konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Derişim, basınç ve sıcaklık değişiminde denge kaymasını açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-020",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Denge",
+    "topic": "Kimyasal Denge",
+    "subtopic": "Asit-baz dengesi (Ka, Kb)",
+    "learning_order": 20,
+    "prerequisites": [
+      "AYT-KIM-019"
+    ],
+    "next_topics": [
+      "AYT-KIM-021"
+    ],
+    "learning_objectives": [
+      "zayıf asit çözeltisinin pH'ını hesaplar"
+    ],
+    "required_skills": [
+      "zayıf asit pH'ı hesaplama"
+    ],
+    "formulas": [
+      "Ka = [H⁺][A⁻]/[HA]",
+      "pH = ½(pKa - logC)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Asit-baz dengesi (Ka, Kb) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Zayıf asit çözeltisinin pH'ını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-021",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Kimyasal Denge",
+    "topic": "Kimyasal Denge",
+    "subtopic": "Çözünürlük çarpımı (Kçç)",
+    "learning_order": 21,
+    "prerequisites": [
+      "AYT-KIM-020"
+    ],
+    "next_topics": [
+      "AYT-KIM-022"
+    ],
+    "learning_objectives": [
+      "az çözünen tuzun çözünürlüğünü hesaplar"
+    ],
+    "required_skills": [
+      "çözünürlük ve Kçç ilişkisini kullanma"
+    ],
+    "formulas": [
+      "Kçç = [A⁺]^m[B⁻]^n"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Çözünürlük çarpımı (Kçç) konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Az çözünen tuzun çözünürlüğünü hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-022",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Elektrokimya",
+    "topic": "Elektrokimya",
+    "subtopic": "Redoks tepkimeleri",
+    "learning_order": 22,
+    "prerequisites": [
+      "AYT-KIM-021"
+    ],
+    "next_topics": [
+      "AYT-KIM-023"
+    ],
+    "learning_objectives": [
+      "redoks tepkimesini asidik/bazik ortamda denkleştirir"
+    ],
+    "required_skills": [
+      "yükseltgenme basamağı belirleme",
+      "redoks denkleştirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Redoks tepkimeleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Redoks tepkimesini asidik/bazik ortamda denkleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-023",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Elektrokimya",
+    "topic": "Elektrokimya",
+    "subtopic": "Elektrokimyasal hücreler ve elektroliz",
+    "learning_order": 23,
+    "prerequisites": [
+      "AYT-KIM-022"
+    ],
+    "next_topics": [
+      "AYT-KIM-024"
+    ],
+    "learning_objectives": [
+      "bir hücrenin potansiyelini ve elektroliz ürününü hesaplar"
+    ],
+    "required_skills": [
+      "hücre potansiyeli hesaplama",
+      "elektrolizde madde miktarı bulma"
+    ],
+    "formulas": [
+      "E°_hücre = E°_katot - E°_anot",
+      "m = (Q·M)/(n·F)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Elektrokimyasal hücreler ve elektroliz konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir hücrenin potansiyelini ve elektroliz ürününü hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-024",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Organik Kimyaya Giriş",
+    "topic": "Organik Kimyaya Giriş",
+    "subtopic": "Karbonun özellikleri ve hibritleşme",
+    "learning_order": 24,
+    "prerequisites": [
+      "AYT-KIM-023"
+    ],
+    "next_topics": [
+      "AYT-KIM-025"
+    ],
+    "learning_objectives": [
+      "bir organik molekülde karbonun hibritleşmesini belirler"
+    ],
+    "required_skills": [
+      "hibritleşme türünü belirleme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Karbonun özellikleri ve hibritleşme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir organik molekülde karbonun hibritleşmesini belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-025",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Organik Kimyaya Giriş",
+    "topic": "Organik Kimyaya Giriş",
+    "subtopic": "Hidrokarbonlar: alkanlar",
+    "learning_order": 25,
+    "prerequisites": [
+      "AYT-KIM-024"
+    ],
+    "next_topics": [
+      "AYT-KIM-026"
+    ],
+    "learning_objectives": [
+      "dallı alkanları IUPAC kurallarına göre adlandırır"
+    ],
+    "required_skills": [
+      "alkan adlandırma",
+      "izomer sayma"
+    ],
+    "formulas": [
+      "C_nH_(2n+2)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Hidrokarbonlar: alkanlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dallı alkanları IUPAC kurallarına göre adlandırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-026",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Organik Kimyaya Giriş",
+    "topic": "Organik Kimyaya Giriş",
+    "subtopic": "Alkenler ve alkinler",
+    "learning_order": 26,
+    "prerequisites": [
+      "AYT-KIM-025"
+    ],
+    "next_topics": [
+      "AYT-KIM-027"
+    ],
+    "learning_objectives": [
+      "alken ve alkinlerin katılma tepkimelerini yazar"
+    ],
+    "required_skills": [
+      "katılma tepkimesi yazma",
+      "adlandırma"
+    ],
+    "formulas": [
+      "C_nH_(2n)",
+      "C_nH_(2n-2)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Alkenler ve alkinler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Alken ve alkinlerin katılma tepkimelerini yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-027",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Organik Kimyaya Giriş",
+    "topic": "Organik Kimyaya Giriş",
+    "subtopic": "Alkoller ve eterler",
+    "learning_order": 27,
+    "prerequisites": [
+      "AYT-KIM-026"
+    ],
+    "next_topics": [
+      "AYT-KIM-028"
+    ],
+    "learning_objectives": [
+      "alkollerin birincil-ikincil-üçüncül olduğunu ayırt eder"
+    ],
+    "required_skills": [
+      "alkol adlandırma",
+      "yükseltgenme ürününü belirleme"
+    ],
+    "formulas": [
+      "-OH fonksiyonel grubu"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Alkoller ve eterler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Alkollerin birincil-ikincil-üçüncül olduğunu ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-028",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Organik Kimyaya Giriş",
+    "topic": "Organik Kimyaya Giriş",
+    "subtopic": "Karbonil bileşikleri",
+    "learning_order": 28,
+    "prerequisites": [
+      "AYT-KIM-027"
+    ],
+    "next_topics": [
+      "AYT-KIM-029"
+    ],
+    "learning_objectives": [
+      "aldehit ve ketonları ayırt eden testi açıklar"
+    ],
+    "required_skills": [
+      "karbonil bileşiklerini ayırt etme",
+      "tepkime yazma"
+    ],
+    "formulas": [
+      "-CHO",
+      "-CO-",
+      "-COOH"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Karbonil bileşikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Aldehit ve ketonları ayırt eden testi açıklar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "AYT-KIM-029",
+    "course": "Kimya",
+    "exam_type": "AYT",
+    "category": "Organik Kimyaya Giriş",
+    "topic": "Organik Kimyaya Giriş",
+    "subtopic": "Esterler, aminler ve polimerler",
+    "learning_order": 29,
+    "prerequisites": [
+      "AYT-KIM-028"
+    ],
+    "next_topics": [],
+    "learning_objectives": [
+      "esterleşme tepkimesini yazar ve polimer türlerini sınıflandırır"
+    ],
+    "required_skills": [
+      "yoğuşma polimeri açıklama"
+    ],
+    "formulas": [
+      "esterleşme: asit + alkol"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Esterler, aminler ve polimerler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Esterleşme tepkimesini yazar ve polimer türlerini sınıflandırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-AYT-KIM",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

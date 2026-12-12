@@ -1,0 +1,1843 @@
+{
+  "schema_version": "1.0",
+  "description": "Tüm dersleri kapsayan, ön koşul grafiğine göre üretilmiş tek bir genel öğrenme sırası.",
+  "phase_thresholds": {
+    "temel_ilk_kayit": 1,
+    "temel_son_kayit": 101,
+    "orta_son_kayit": 203,
+    "aciklama": "Fazlar genel sıranın ilk, orta ve son üçte birine göre atanır; sıra ön koşul grafiğinin topolojik sırasıdır."
+  },
+  "total": 305,
+  "entries": [
+    {
+      "global_order": 1,
+      "id": "TYT-MAT-001",
+      "phase": "temel",
+      "rationale": "Bu dersin giriş konusudur; ön koşulu yoktur."
+    },
+    {
+      "global_order": 2,
+      "id": "TYT-GEO-001",
+      "phase": "temel",
+      "rationale": "Bu dersin giriş konusudur; ön koşulu yoktur."
+    },
+    {
+      "global_order": 3,
+      "id": "TYT-FIZ-001",
+      "phase": "temel",
+      "rationale": "Bu dersin giriş konusudur; ön koşulu yoktur."
+    },
+    {
+      "global_order": 4,
+      "id": "TYT-KIM-001",
+      "phase": "temel",
+      "rationale": "Bu dersin giriş konusudur; ön koşulu yoktur."
+    },
+    {
+      "global_order": 5,
+      "id": "TYT-BIY-001",
+      "phase": "temel",
+      "rationale": "Bu dersin giriş konusudur; ön koşulu yoktur."
+    },
+    {
+      "global_order": 6,
+      "id": "TYT-MAT-002",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sayı kümeleri ve temel kavramlar."
+    },
+    {
+      "global_order": 7,
+      "id": "TYT-GEO-002",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Nokta, doğru ve düzlem."
+    },
+    {
+      "global_order": 8,
+      "id": "TYT-FIZ-002",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fizik biliminin alanları ve yöntemi."
+    },
+    {
+      "global_order": 9,
+      "id": "TYT-KIM-002",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kimyanın alt dalları ve uğraş alanları."
+    },
+    {
+      "global_order": 10,
+      "id": "TYT-BIY-002",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Biyolojinin alt dalları ve bilimsel yöntem."
+    },
+    {
+      "global_order": 11,
+      "id": "TYT-MAT-003",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sayı basamakları ve çözümleme."
+    },
+    {
+      "global_order": 12,
+      "id": "TYT-GEO-003",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Açılar ve açı özellikleri."
+    },
+    {
+      "global_order": 13,
+      "id": "TYT-FIZ-003",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fiziksel büyüklükler ve birimler."
+    },
+    {
+      "global_order": 14,
+      "id": "TYT-KIM-003",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Laboratuvar güvenliği ve malzemeler."
+    },
+    {
+      "global_order": 15,
+      "id": "TYT-MAT-004",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sayı kümeleri ve temel kavramlar, Sayı basamakları ve çözümleme, Bölme ve bölünebilme kuralları."
+    },
+    {
+      "global_order": 16,
+      "id": "TYT-GEO-004",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Paralel doğrular ve açılar."
+    },
+    {
+      "global_order": 17,
+      "id": "TYT-KIM-004",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bilimsel yöntem ve ölçüm."
+    },
+    {
+      "global_order": 18,
+      "id": "TYT-MAT-005",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: EBOB ve EKOK."
+    },
+    {
+      "global_order": 19,
+      "id": "TYT-GEO-005",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üçgende açılar."
+    },
+    {
+      "global_order": 20,
+      "id": "TYT-MAT-006",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Rasyonel sayılar ve ondalık gösterim."
+    },
+    {
+      "global_order": 21,
+      "id": "TYT-GEO-006",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kenar-açı ilişkileri ve eşitsizlik."
+    },
+    {
+      "global_order": 22,
+      "id": "TYT-MAT-007",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üslü sayılar ve özellikleri."
+    },
+    {
+      "global_order": 23,
+      "id": "TYT-GEO-007",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üçgende alan."
+    },
+    {
+      "global_order": 24,
+      "id": "TYT-KIM-005",
+      "phase": "temel",
+      "rationale": "Matematik dersindeki 'Üslü sayılar ve özellikleri' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 25,
+      "id": "TYT-MAT-008",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Köklü sayılar ve özellikleri."
+    },
+    {
+      "global_order": 26,
+      "id": "TYT-GEO-008",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üçgende benzerlik."
+    },
+    {
+      "global_order": 27,
+      "id": "TYT-KIM-006",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Atomun yapısı ve tanecikler."
+    },
+    {
+      "global_order": 28,
+      "id": "TYT-MAT-009",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üslü-köklü denklemler ve sıralama."
+    },
+    {
+      "global_order": 29,
+      "id": "TYT-GEO-009",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üçgende eşlik ve temel çizimler."
+    },
+    {
+      "global_order": 30,
+      "id": "TYT-KIM-007",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Periyodik tablo ve yerleşim."
+    },
+    {
+      "global_order": 31,
+      "id": "TYT-MAT-010",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bilimsel gösterim ve çok büyük/küçük sayılar."
+    },
+    {
+      "global_order": 32,
+      "id": "TYT-GEO-010",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çokgenler."
+    },
+    {
+      "global_order": 33,
+      "id": "TYT-MAT-011",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Özdeşlikler."
+    },
+    {
+      "global_order": 34,
+      "id": "TYT-GEO-011",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Dörtgenler ve özellikleri."
+    },
+    {
+      "global_order": 35,
+      "id": "TYT-MAT-012",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çarpanlara ayırma yöntemleri."
+    },
+    {
+      "global_order": 36,
+      "id": "TYT-GEO-012",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Paralelkenar, eşkenar dörtgen ve yamuk."
+    },
+    {
+      "global_order": 37,
+      "id": "TYT-MAT-013",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sadeleştirme ve oran."
+    },
+    {
+      "global_order": 38,
+      "id": "TYT-GEO-013",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çemberde açılar."
+    },
+    {
+      "global_order": 39,
+      "id": "TYT-MAT-014",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bir bilinmeyenli denklemler."
+    },
+    {
+      "global_order": 40,
+      "id": "TYT-GEO-014",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çemberde uzunluk ve teğet."
+    },
+    {
+      "global_order": 41,
+      "id": "TYT-MAT-015",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İki bilinmeyenli denklem sistemleri."
+    },
+    {
+      "global_order": 42,
+      "id": "TYT-GEO-015",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Dairede alan."
+    },
+    {
+      "global_order": 43,
+      "id": "TYT-MAT-016",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mutlak değer."
+    },
+    {
+      "global_order": 44,
+      "id": "TYT-GEO-016",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Prizmalar."
+    },
+    {
+      "global_order": 45,
+      "id": "TYT-MAT-017",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Birinci dereceden eşitsizlikler."
+    },
+    {
+      "global_order": 46,
+      "id": "TYT-GEO-017",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Piramitler."
+    },
+    {
+      "global_order": 47,
+      "id": "TYT-MAT-018",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Aralık gösterimi ve sıralama."
+    },
+    {
+      "global_order": 48,
+      "id": "TYT-GEO-018",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Silindir, koni ve küre."
+    },
+    {
+      "global_order": 49,
+      "id": "TYT-MAT-019",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Birinci dereceden eşitsizlikler, Oran ve orantı."
+    },
+    {
+      "global_order": 50,
+      "id": "TYT-GEO-019",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Koordinat sistemi ve nokta."
+    },
+    {
+      "global_order": 51,
+      "id": "TYT-FIZ-004",
+      "phase": "temel",
+      "rationale": "Matematik dersindeki 'Oran ve orantı' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 52,
+      "id": "TYT-MAT-020",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sadeleştirme ve oran, Birinci dereceden eşitsizlikler, Doğru ve ters orantı."
+    },
+    {
+      "global_order": 53,
+      "id": "TYT-GEO-020",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İki nokta arası uzaklık ve orta nokta."
+    },
+    {
+      "global_order": 54,
+      "id": "TYT-FIZ-005",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kütle, hacim ve özkütle."
+    },
+    {
+      "global_order": 55,
+      "id": "TYT-MAT-021",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Rasyonel sayılar ve ondalık gösterim, Birinci dereceden eşitsizlikler, Sayı problemleri."
+    },
+    {
+      "global_order": 56,
+      "id": "TYT-GEO-021",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Doğru grafikleri ve eğim."
+    },
+    {
+      "global_order": 57,
+      "id": "TYT-FIZ-006",
+      "phase": "temel",
+      "rationale": "Geometri dersindeki 'Dairede alan' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 58,
+      "id": "TYT-MAT-022",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sadeleştirme ve oran, Kesir problemleri."
+    },
+    {
+      "global_order": 59,
+      "id": "TYT-GEO-022",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Öteleme ve yansıma."
+    },
+    {
+      "global_order": 60,
+      "id": "TYT-FIZ-007",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Basınç kavramı."
+    },
+    {
+      "global_order": 61,
+      "id": "TYT-MAT-023",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Rasyonel sayılar ve ondalık gösterim, Birinci dereceden eşitsizlikler, Yaş problemleri."
+    },
+    {
+      "global_order": 62,
+      "id": "TYT-FIZ-008",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sıvı basıncı ve Pascal ilkesi."
+    },
+    {
+      "global_order": 63,
+      "id": "TYT-MAT-024",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sadeleştirme ve oran, Birinci dereceden eşitsizlikler, İşçi ve havuz problemleri."
+    },
+    {
+      "global_order": 64,
+      "id": "TYT-FIZ-009",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kaldırma kuvveti (Arşimet)."
+    },
+    {
+      "global_order": 65,
+      "id": "TYT-MAT-025",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Birinci dereceden eşitsizlikler, Hareket problemleri."
+    },
+    {
+      "global_order": 66,
+      "id": "TYT-FIZ-010",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Isı ve sıcaklık ayrımı."
+    },
+    {
+      "global_order": 67,
+      "id": "TYT-MAT-026",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Yüzde, kâr-zarar problemleri."
+    },
+    {
+      "global_order": 68,
+      "id": "TYT-FIZ-011",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Isı alışverişi ve öz ısı."
+    },
+    {
+      "global_order": 69,
+      "id": "TYT-MAT-027",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Grafik ve tablo problemleri."
+    },
+    {
+      "global_order": 70,
+      "id": "TYT-FIZ-012",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Hal değişimi ve gizli ısı."
+    },
+    {
+      "global_order": 71,
+      "id": "TYT-MAT-028",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Rutin olmayan problemler."
+    },
+    {
+      "global_order": 72,
+      "id": "TYT-FIZ-013",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Isı iletimi ve genleşme."
+    },
+    {
+      "global_order": 73,
+      "id": "TYT-MAT-029",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kümelerde temel kavramlar."
+    },
+    {
+      "global_order": 74,
+      "id": "TYT-FIZ-014",
+      "phase": "temel",
+      "rationale": "Matematik dersindeki 'Bir bilinmeyenli denklemler' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 75,
+      "id": "TYT-MAT-030",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kümelerde işlemler."
+    },
+    {
+      "global_order": 76,
+      "id": "TYT-FIZ-015",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sabit hızlı hareket."
+    },
+    {
+      "global_order": 77,
+      "id": "TYT-MAT-031",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kümelerle problemler."
+    },
+    {
+      "global_order": 78,
+      "id": "TYT-FIZ-016",
+      "phase": "temel",
+      "rationale": "Matematik dersindeki 'Köklü sayılar ve özellikleri' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 79,
+      "id": "TYT-MAT-032",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fonksiyon kavramı ve gösterim."
+    },
+    {
+      "global_order": 80,
+      "id": "TYT-FIZ-017",
+      "phase": "temel",
+      "rationale": "Matematik dersindeki 'İki bilinmeyenli denklem sistemleri' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 81,
+      "id": "TYT-MAT-033",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fonksiyon çeşitleri ve grafikleri."
+    },
+    {
+      "global_order": 82,
+      "id": "TYT-FIZ-018",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Newton'un hareket yasaları."
+    },
+    {
+      "global_order": 83,
+      "id": "TYT-MAT-034",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bileşke ve ters fonksiyon."
+    },
+    {
+      "global_order": 84,
+      "id": "TYT-FIZ-019",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sürtünme kuvveti."
+    },
+    {
+      "global_order": 85,
+      "id": "TYT-MAT-035",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fonksiyon çeşitleri ve grafikleri, Polinom tanımı ve işlemler."
+    },
+    {
+      "global_order": 86,
+      "id": "TYT-FIZ-020",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İş ve güç."
+    },
+    {
+      "global_order": 87,
+      "id": "TYT-MAT-036",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bir bilinmeyenli denklemler, Fonksiyon kavramı ve gösterim, Polinomlarda bölme ve kalan."
+    },
+    {
+      "global_order": 88,
+      "id": "TYT-FIZ-021",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kinetik ve potansiyel enerji."
+    },
+    {
+      "global_order": 89,
+      "id": "TYT-MAT-037",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İkinci dereceden denklemler."
+    },
+    {
+      "global_order": 90,
+      "id": "TYT-FIZ-022",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Enerji korunumu ve verim."
+    },
+    {
+      "global_order": 91,
+      "id": "TYT-MAT-038",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Diskriminant ve kökler."
+    },
+    {
+      "global_order": 92,
+      "id": "TYT-FIZ-023",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İtme ve momentum."
+    },
+    {
+      "global_order": 93,
+      "id": "TYT-MAT-039",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Parabolün temel özellikleri."
+    },
+    {
+      "global_order": 94,
+      "id": "TYT-FIZ-024",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çarpışmalar ve momentum korunumu."
+    },
+    {
+      "global_order": 95,
+      "id": "TYT-MAT-040",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Saymanın temel ilkeleri."
+    },
+    {
+      "global_order": 96,
+      "id": "TYT-FIZ-025",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Elektriklenme ve Coulomb yasası."
+    },
+    {
+      "global_order": 97,
+      "id": "TYT-KIM-008",
+      "phase": "temel",
+      "rationale": "Fizik dersindeki 'Elektriklenme ve Coulomb yasası' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 98,
+      "id": "TYT-MAT-041",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Permütasyon."
+    },
+    {
+      "global_order": 99,
+      "id": "TYT-FIZ-026",
+      "phase": "temel",
+      "rationale": "Matematik dersindeki 'Üslü sayılar ve özellikleri' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 100,
+      "id": "TYT-KIM-009",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İyonik bağ."
+    },
+    {
+      "global_order": 101,
+      "id": "TYT-MAT-042",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kombinasyon."
+    },
+    {
+      "global_order": 102,
+      "id": "TYT-FIZ-027",
+      "phase": "temel",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Elektrik akımı ve Ohm yasası."
+    },
+    {
+      "global_order": 103,
+      "id": "TYT-KIM-010",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kovalent bağ."
+    },
+    {
+      "global_order": 104,
+      "id": "TYT-MAT-043",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Olasılık temel kavramları."
+    },
+    {
+      "global_order": 105,
+      "id": "TYT-FIZ-028",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mıknatıslar ve manyetik alan."
+    },
+    {
+      "global_order": 106,
+      "id": "TYT-KIM-011",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Metalik bağ."
+    },
+    {
+      "global_order": 107,
+      "id": "TYT-MAT-044",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Merkezi eğilim ölçüleri."
+    },
+    {
+      "global_order": 108,
+      "id": "TYT-FIZ-029",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Dalga hareketi ve temel kavramlar."
+    },
+    {
+      "global_order": 109,
+      "id": "TYT-KIM-012",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Zayıf etkileşimler ve hidrojen bağı."
+    },
+    {
+      "global_order": 110,
+      "id": "TYT-BIY-003",
+      "phase": "orta",
+      "rationale": "Kimya dersindeki 'Zayıf etkileşimler ve hidrojen bağı' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 111,
+      "id": "TYT-FIZ-030",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Ses dalgaları."
+    },
+    {
+      "global_order": 112,
+      "id": "TYT-KIM-013",
+      "phase": "orta",
+      "rationale": "Fizik dersindeki 'Isı alışverişi ve öz ısı' konusuna dayanır (ortak_kavram); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 113,
+      "id": "TYT-BIY-004",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İnorganik bileşikler: su ve mineraller."
+    },
+    {
+      "global_order": 114,
+      "id": "TYT-FIZ-031",
+      "phase": "orta",
+      "rationale": "Geometri dersindeki 'Açılar ve açı özellikleri' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 115,
+      "id": "TYT-KIM-014",
+      "phase": "orta",
+      "rationale": "Matematik dersindeki 'Doğru ve ters orantı' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 116,
+      "id": "TYT-BIY-005",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Karbonhidratlar."
+    },
+    {
+      "global_order": 117,
+      "id": "TYT-FIZ-032",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Işığın yayılması, gölge ve düzlem ayna."
+    },
+    {
+      "global_order": 118,
+      "id": "TYT-KIM-015",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Gazlar ve gaz yasaları (temel)."
+    },
+    {
+      "global_order": 119,
+      "id": "TYT-BIY-006",
+      "phase": "orta",
+      "rationale": "Kimya dersindeki 'Kovalent bağ' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 120,
+      "id": "TYT-KIM-016",
+      "phase": "orta",
+      "rationale": "Matematik dersindeki 'Oran ve orantı' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 121,
+      "id": "TYT-KIM-017",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mol kavramı."
+    },
+    {
+      "global_order": 122,
+      "id": "TYT-KIM-018",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kimyasal denklemler ve denkleştirme."
+    },
+    {
+      "global_order": 123,
+      "id": "TYT-KIM-019",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mol hesaplamaları (stokiyometri)."
+    },
+    {
+      "global_order": 124,
+      "id": "TYT-KIM-020",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sınırlayıcı bileşen ve yüzde verim."
+    },
+    {
+      "global_order": 125,
+      "id": "TYT-KIM-021",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Homojen ve heterojen karışımlar."
+    },
+    {
+      "global_order": 126,
+      "id": "TYT-KIM-022",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çözünürlük ve derişim."
+    },
+    {
+      "global_order": 127,
+      "id": "TYT-KIM-023",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Ayırma yöntemleri."
+    },
+    {
+      "global_order": 128,
+      "id": "TYT-KIM-024",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Asit-baz tanımları."
+    },
+    {
+      "global_order": 129,
+      "id": "TYT-KIM-025",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: pH ve indikatörler."
+    },
+    {
+      "global_order": 130,
+      "id": "TYT-BIY-007",
+      "phase": "orta",
+      "rationale": "Kimya dersindeki 'pH ve indikatörler' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 131,
+      "id": "TYT-KIM-026",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Tuzlar ve nötrleşme tepkimeleri."
+    },
+    {
+      "global_order": 132,
+      "id": "TYT-BIY-008",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Enzimler."
+    },
+    {
+      "global_order": 133,
+      "id": "TYT-BIY-009",
+      "phase": "orta",
+      "rationale": "Kimya dersindeki 'Çözünürlük ve derişim' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 134,
+      "id": "TYT-BIY-010",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Hücre zarı ve madde geçişi."
+    },
+    {
+      "global_order": 135,
+      "id": "TYT-BIY-011",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sitoplazma ve organeller."
+    },
+    {
+      "global_order": 136,
+      "id": "TYT-BIY-012",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çekirdek ve kalıtım materyali."
+    },
+    {
+      "global_order": 137,
+      "id": "TYT-BIY-013",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mitoz bölünme."
+    },
+    {
+      "global_order": 138,
+      "id": "TYT-BIY-014",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mayoz bölünme."
+    },
+    {
+      "global_order": 139,
+      "id": "TYT-BIY-015",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Eşeyli ve eşeysiz üreme."
+    },
+    {
+      "global_order": 140,
+      "id": "TYT-BIY-016",
+      "phase": "orta",
+      "rationale": "Matematik dersindeki 'Saymanın temel ilkeleri' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 141,
+      "id": "TYT-BIY-017",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çaprazlamalar."
+    },
+    {
+      "global_order": 142,
+      "id": "TYT-BIY-018",
+      "phase": "orta",
+      "rationale": "Matematik dersindeki 'Olasılık temel kavramları' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 143,
+      "id": "TYT-BIY-019",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Soy ağacı ve kalıtsal hastalıklar."
+    },
+    {
+      "global_order": 144,
+      "id": "TYT-BIY-020",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Ekosistemin bileşenleri."
+    },
+    {
+      "global_order": 145,
+      "id": "TYT-BIY-021",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Enerji akışı ve besin zinciri."
+    },
+    {
+      "global_order": 146,
+      "id": "TYT-BIY-022",
+      "phase": "orta",
+      "rationale": "Matematik dersindeki 'Merkezi eğilim ölçüleri' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 147,
+      "id": "TYT-BIY-023",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Popülasyon dinamiği ve çevre sorunları."
+    },
+    {
+      "global_order": 148,
+      "id": "TYT-BIY-024",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Küresel ısınma ve biyolojik çeşitlilik."
+    },
+    {
+      "global_order": 149,
+      "id": "TYT-BIY-025",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sınıflandırmanın temelleri ve ikili adlandırma."
+    },
+    {
+      "global_order": 150,
+      "id": "TYT-BIY-026",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bakteriler, arkeler ve protistler."
+    },
+    {
+      "global_order": 151,
+      "id": "TYT-BIY-027",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mantarlar ve bitkiler."
+    },
+    {
+      "global_order": 152,
+      "id": "AYT-GEO-001",
+      "phase": "orta",
+      "rationale": "AYT dizisine geçiş için Geometri dersinin TYT aşamasının tamamlanması ('Dönme ve temel dönüşümler' son konu) ön koşuldur; bu nedenle TYT konularından sonra gelir."
+    },
+    {
+      "global_order": 153,
+      "id": "AYT-GEO-002",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çemberde kuvvet bağıntıları."
+    },
+    {
+      "global_order": 154,
+      "id": "AYT-GEO-003",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İki çemberin konumu."
+    },
+    {
+      "global_order": 155,
+      "id": "AYT-GEO-004",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çemberde açı ve yay (ileri)."
+    },
+    {
+      "global_order": 156,
+      "id": "AYT-GEO-005",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Dairede alan (ileri)."
+    },
+    {
+      "global_order": 157,
+      "id": "AYT-GEO-006",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Prizma ve piramit (ileri)."
+    },
+    {
+      "global_order": 158,
+      "id": "AYT-GEO-007",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Silindir, koni ve küre (ileri)."
+    },
+    {
+      "global_order": 159,
+      "id": "AYT-GEO-008",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Katı cisimlerde kesit."
+    },
+    {
+      "global_order": 160,
+      "id": "AYT-GEO-009",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Doğru denklemi."
+    },
+    {
+      "global_order": 161,
+      "id": "AYT-GEO-010",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İki doğrunun kesişimi ve açı."
+    },
+    {
+      "global_order": 162,
+      "id": "AYT-GEO-011",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Noktanın doğruya uzaklığı."
+    },
+    {
+      "global_order": 163,
+      "id": "AYT-GEO-012",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çember denklemi."
+    },
+    {
+      "global_order": 164,
+      "id": "AYT-GEO-013",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Elips."
+    },
+    {
+      "global_order": 165,
+      "id": "AYT-GEO-014",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Hiperbol."
+    },
+    {
+      "global_order": 166,
+      "id": "AYT-GEO-015",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Geometrik yer problemleri."
+    },
+    {
+      "global_order": 167,
+      "id": "AYT-GEO-016",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Vektör kavramı ve işlemler."
+    },
+    {
+      "global_order": 168,
+      "id": "AYT-GEO-017",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Skaler çarpım ve uygulamalar."
+    },
+    {
+      "global_order": 169,
+      "id": "AYT-GEO-018",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Uzayda doğru ve düzlem."
+    },
+    {
+      "global_order": 170,
+      "id": "AYT-GEO-019",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Uzayda açı ve uzaklık."
+    },
+    {
+      "global_order": 171,
+      "id": "AYT-GEO-020",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Uzayda katı cisim problemleri."
+    },
+    {
+      "global_order": 172,
+      "id": "AYT-GEO-021",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Dönüşüm matrisleri."
+    },
+    {
+      "global_order": 173,
+      "id": "AYT-GEO-022",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Homoteti ve bileşik dönüşümler."
+    },
+    {
+      "global_order": 174,
+      "id": "AYT-MAT-001",
+      "phase": "orta",
+      "rationale": "AYT dizisine geçiş için Matematik dersinin TYT aşamasının tamamlanması ('Veri grafikleri ve yorumlama' son konu) ön koşuldur; bu nedenle TYT konularından sonra gelir."
+    },
+    {
+      "global_order": 175,
+      "id": "AYT-GEO-023",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üçgende trigonometrik bağıntılar."
+    },
+    {
+      "global_order": 176,
+      "id": "AYT-MAT-002",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fonksiyonlarda tanım ve görüntü kümeleri (ileri)."
+    },
+    {
+      "global_order": 177,
+      "id": "AYT-GEO-024",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üçgende alan (ileri)."
+    },
+    {
+      "global_order": 178,
+      "id": "AYT-MAT-003",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bileşke ve ters fonksiyon uygulamaları."
+    },
+    {
+      "global_order": 179,
+      "id": "AYT-MAT-004",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Grafik dönüşümleri."
+    },
+    {
+      "global_order": 180,
+      "id": "AYT-MAT-005",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Özel fonksiyonlar."
+    },
+    {
+      "global_order": 181,
+      "id": "AYT-MAT-006",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Polinomlarda bölme (ileri)."
+    },
+    {
+      "global_order": 182,
+      "id": "AYT-MAT-007",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kalan ve çarpan teoremleri."
+    },
+    {
+      "global_order": 183,
+      "id": "AYT-MAT-008",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Polinom denklemleri ve grafikler."
+    },
+    {
+      "global_order": 184,
+      "id": "AYT-MAT-009",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kök-katsayı ilişkileri."
+    },
+    {
+      "global_order": 185,
+      "id": "AYT-MAT-010",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İkinci derece eşitsizlikler."
+    },
+    {
+      "global_order": 186,
+      "id": "AYT-MAT-011",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Parabol uygulamaları."
+    },
+    {
+      "global_order": 187,
+      "id": "AYT-MAT-012",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Açı ölçü birimleri ve birim çember."
+    },
+    {
+      "global_order": 188,
+      "id": "AYT-MAT-013",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Trigonometrik fonksiyonlar ve özdeşlikler."
+    },
+    {
+      "global_order": 189,
+      "id": "AYT-FIZ-001",
+      "phase": "orta",
+      "rationale": "AYT dizisine geçiş için Fizik dersinin TYT aşamasının tamamlanması ('Kırılma, mercekler ve renk' son konu) ön koşuldur; bu nedenle TYT konularından sonra gelir."
+    },
+    {
+      "global_order": 190,
+      "id": "AYT-MAT-014",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Toplam-fark ve yarım açı formülleri."
+    },
+    {
+      "global_order": 191,
+      "id": "AYT-FIZ-002",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Vektörlerde toplama ve bileşenler."
+    },
+    {
+      "global_order": 192,
+      "id": "AYT-MAT-015",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Trigonometrik denklemler ve üçgende trigonometri."
+    },
+    {
+      "global_order": 193,
+      "id": "AYT-MAT-016",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Logaritma tanımı ve özellikleri."
+    },
+    {
+      "global_order": 194,
+      "id": "AYT-MAT-017",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Logaritmik denklemler ve uygulamalar."
+    },
+    {
+      "global_order": 195,
+      "id": "AYT-MAT-018",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Dizi kavramı ve genel terim."
+    },
+    {
+      "global_order": 196,
+      "id": "AYT-MAT-019",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Aritmetik dizi."
+    },
+    {
+      "global_order": 197,
+      "id": "AYT-MAT-020",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Geometrik dizi."
+    },
+    {
+      "global_order": 198,
+      "id": "AYT-MAT-021",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Toplam sembolü."
+    },
+    {
+      "global_order": 199,
+      "id": "AYT-MAT-022",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çarpım sembolü ve seriler."
+    },
+    {
+      "global_order": 200,
+      "id": "AYT-MAT-023",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Limit kavramı ve özellikleri."
+    },
+    {
+      "global_order": 201,
+      "id": "AYT-MAT-024",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Belirsizlikler ve limit alma."
+    },
+    {
+      "global_order": 202,
+      "id": "AYT-MAT-025",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Süreklilik."
+    },
+    {
+      "global_order": 203,
+      "id": "AYT-MAT-026",
+      "phase": "orta",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Türev tanımı ve temel kurallar."
+    },
+    {
+      "global_order": 204,
+      "id": "AYT-FIZ-003",
+      "phase": "orta",
+      "rationale": "Geometri dersindeki 'Doğru grafikleri ve eğim' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 205,
+      "id": "AYT-MAT-027",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Zincir kuralı ve bileşke türevi."
+    },
+    {
+      "global_order": 206,
+      "id": "AYT-FIZ-004",
+      "phase": "ileri",
+      "rationale": "Matematik dersindeki 'İkinci dereceden denklemler' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 207,
+      "id": "AYT-MAT-028",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Türevin geometrik yorumu ve teğet."
+    },
+    {
+      "global_order": 208,
+      "id": "AYT-FIZ-005",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İki boyutta hareket ve atışlar."
+    },
+    {
+      "global_order": 209,
+      "id": "AYT-MAT-029",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Ekstremum ve grafik çizimi."
+    },
+    {
+      "global_order": 210,
+      "id": "AYT-FIZ-006",
+      "phase": "ileri",
+      "rationale": "Geometri dersindeki 'Çemberde açılar' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 211,
+      "id": "AYT-MAT-030",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Türev uygulamaları."
+    },
+    {
+      "global_order": 212,
+      "id": "AYT-MAT-031",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Belirsiz integral ve temel kurallar."
+    },
+    {
+      "global_order": 213,
+      "id": "AYT-MAT-032",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Değişken değiştirme."
+    },
+    {
+      "global_order": 214,
+      "id": "AYT-MAT-033",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Belirli integral ve alan."
+    },
+    {
+      "global_order": 215,
+      "id": "AYT-FIZ-007",
+      "phase": "ileri",
+      "rationale": "Matematik dersindeki 'Belirli integral ve alan' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 216,
+      "id": "AYT-MAT-034",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İntegral uygulamaları."
+    },
+    {
+      "global_order": 217,
+      "id": "AYT-FIZ-008",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İş-enerji teoremi."
+    },
+    {
+      "global_order": 218,
+      "id": "AYT-BIY-001",
+      "phase": "ileri",
+      "rationale": "AYT dizisine geçiş için Biyoloji dersinin TYT aşamasının tamamlanması ('Hayvanlar ve virüsler' son konu) ön koşuldur; bu nedenle TYT konularından sonra gelir."
+    },
+    {
+      "global_order": 219,
+      "id": "AYT-MAT-035",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Koşullu olasılık ve bağımsızlık."
+    },
+    {
+      "global_order": 220,
+      "id": "AYT-FIZ-009",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Yay ve esneklik enerjisi."
+    },
+    {
+      "global_order": 221,
+      "id": "AYT-BIY-002",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Nöron yapısı ve impuls iletimi."
+    },
+    {
+      "global_order": 222,
+      "id": "AYT-FIZ-010",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Momentum korunumu ve patlamalar."
+    },
+    {
+      "global_order": 223,
+      "id": "AYT-BIY-003",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sinir sisteminin bölümleri."
+    },
+    {
+      "global_order": 224,
+      "id": "AYT-FIZ-011",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Basit harmonik hareket kavramları."
+    },
+    {
+      "global_order": 225,
+      "id": "AYT-BIY-004",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Beyin, omurilik ve refleks."
+    },
+    {
+      "global_order": 226,
+      "id": "AYT-FIZ-012",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Yay ve sarkaç."
+    },
+    {
+      "global_order": 227,
+      "id": "AYT-BIY-005",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Hormon kavramı ve hipofiz."
+    },
+    {
+      "global_order": 228,
+      "id": "AYT-FIZ-013",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Açısal büyüklükler."
+    },
+    {
+      "global_order": 229,
+      "id": "AYT-BIY-006",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Tiroid, adrenal ve pankreas."
+    },
+    {
+      "global_order": 230,
+      "id": "AYT-FIZ-014",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Tork ve denge."
+    },
+    {
+      "global_order": 231,
+      "id": "AYT-BIY-007",
+      "phase": "ileri",
+      "rationale": "Fizik dersindeki 'Işığın yayılması, gölge ve düzlem ayna' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 232,
+      "id": "AYT-FIZ-015",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Eylemsizlik momenti ve açısal momentum."
+    },
+    {
+      "global_order": 233,
+      "id": "AYT-BIY-008",
+      "phase": "ileri",
+      "rationale": "Fizik dersindeki 'Dalga hareketi ve temel kavramlar' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 234,
+      "id": "AYT-FIZ-016",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Coulomb yasası ve süperpozisyon."
+    },
+    {
+      "global_order": 235,
+      "id": "AYT-BIY-009",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kulak, işitme ve denge."
+    },
+    {
+      "global_order": 236,
+      "id": "AYT-FIZ-017",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Elektrik alan ve potansiyel (ileri)."
+    },
+    {
+      "global_order": 237,
+      "id": "AYT-BIY-010",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Deri, dil ve burun."
+    },
+    {
+      "global_order": 238,
+      "id": "AYT-FIZ-018",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sığaçlar (kondansatörler)."
+    },
+    {
+      "global_order": 239,
+      "id": "AYT-BIY-011",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kemik, kıkırdak ve iskelet."
+    },
+    {
+      "global_order": 240,
+      "id": "AYT-FIZ-019",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Ohm yasası, direnç ve EMK."
+    },
+    {
+      "global_order": 241,
+      "id": "AYT-BIY-012",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kaslar ve kasılma."
+    },
+    {
+      "global_order": 242,
+      "id": "AYT-FIZ-020",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Seri-paralel devreler."
+    },
+    {
+      "global_order": 243,
+      "id": "AYT-BIY-013",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sindirim kanalı ve organları."
+    },
+    {
+      "global_order": 244,
+      "id": "AYT-FIZ-021",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Akımın manyetik alanı."
+    },
+    {
+      "global_order": 245,
+      "id": "AYT-BIY-014",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Sindirim enzimleri, emilim ve sağlık."
+    },
+    {
+      "global_order": 246,
+      "id": "AYT-FIZ-022",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Manyetik kuvvet."
+    },
+    {
+      "global_order": 247,
+      "id": "AYT-BIY-015",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kalp ve damarlar."
+    },
+    {
+      "global_order": 248,
+      "id": "AYT-FIZ-023",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İndüksiyon ve Lenz yasası."
+    },
+    {
+      "global_order": 249,
+      "id": "AYT-BIY-016",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kan, kan hücreleri ve grupları."
+    },
+    {
+      "global_order": 250,
+      "id": "AYT-FIZ-024",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Dalga hareketi ve girişim."
+    },
+    {
+      "global_order": 251,
+      "id": "AYT-BIY-017",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Lenf sistemi."
+    },
+    {
+      "global_order": 252,
+      "id": "AYT-FIZ-025",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Ses, deprem ve elektromanyetik dalgalar."
+    },
+    {
+      "global_order": 253,
+      "id": "AYT-BIY-018",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Bağışıklık ve aşı."
+    },
+    {
+      "global_order": 254,
+      "id": "AYT-FIZ-026",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Küresel aynalar."
+    },
+    {
+      "global_order": 255,
+      "id": "AYT-BIY-019",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Solunum organları ve gaz değişimi."
+    },
+    {
+      "global_order": 256,
+      "id": "AYT-FIZ-027",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Mercekler ve görüntü."
+    },
+    {
+      "global_order": 257,
+      "id": "AYT-BIY-020",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Solunumun düzenlenmesi."
+    },
+    {
+      "global_order": 258,
+      "id": "AYT-FIZ-028",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kırılma (ileri) ve prizma."
+    },
+    {
+      "global_order": 259,
+      "id": "AYT-FIZ-029",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Girişim, kırınım ve polarizasyon."
+    },
+    {
+      "global_order": 260,
+      "id": "AYT-FIZ-030",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fotoelektrik olay."
+    },
+    {
+      "global_order": 261,
+      "id": "AYT-FIZ-031",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Compton olayı ve de Broglie."
+    },
+    {
+      "global_order": 262,
+      "id": "AYT-FIZ-032",
+      "phase": "ileri",
+      "rationale": "Kimya dersindeki 'Atomun yapısı ve tanecikler' konusuna dayanır (on_kosul); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 263,
+      "id": "AYT-KIM-001",
+      "phase": "ileri",
+      "rationale": "AYT dizisine geçiş için Kimya dersinin TYT aşamasının tamamlanması ('Günlük hayatta kimya' son konu) ön koşuldur; bu nedenle TYT konularından sonra gelir."
+    },
+    {
+      "global_order": 264,
+      "id": "AYT-KIM-002",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Kuantum sayıları ve orbitaller."
+    },
+    {
+      "global_order": 265,
+      "id": "AYT-KIM-003",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Elektron dizilimi."
+    },
+    {
+      "global_order": 266,
+      "id": "AYT-KIM-004",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Periyodik özelliklerin değişimi."
+    },
+    {
+      "global_order": 267,
+      "id": "AYT-KIM-005",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İyonlaşma enerjisi ve istisnalar."
+    },
+    {
+      "global_order": 268,
+      "id": "AYT-KIM-006",
+      "phase": "ileri",
+      "rationale": "Kimya dersindeki 'Mol kavramı' konusuna dayanır (on_kosul); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 269,
+      "id": "AYT-KIM-007",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: İdeal gaz denklemi."
+    },
+    {
+      "global_order": 270,
+      "id": "AYT-KIM-008",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Gaz karışımları ve kısmi basınç."
+    },
+    {
+      "global_order": 271,
+      "id": "AYT-KIM-009",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Gerçek gazlar ve difüzyon."
+    },
+    {
+      "global_order": 272,
+      "id": "AYT-KIM-010",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çözelti türleri ve derişim."
+    },
+    {
+      "global_order": 273,
+      "id": "AYT-KIM-011",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Koligatif özellikler."
+    },
+    {
+      "global_order": 274,
+      "id": "AYT-KIM-012",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çözünürlük dengesi."
+    },
+    {
+      "global_order": 275,
+      "id": "AYT-KIM-013",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Tepkime entalpisi."
+    },
+    {
+      "global_order": 276,
+      "id": "AYT-KIM-014",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Hess yasası ve bağ enerjisi."
+    },
+    {
+      "global_order": 277,
+      "id": "AYT-KIM-015",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Enerji diyagramları ve aktifleşme."
+    },
+    {
+      "global_order": 278,
+      "id": "AYT-KIM-016",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Tepkime hızı ve hız ifadesi."
+    },
+    {
+      "global_order": 279,
+      "id": "AYT-KIM-017",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Hızı etkileyen faktörler."
+    },
+    {
+      "global_order": 280,
+      "id": "AYT-KIM-018",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Tepkime mekanizması ve katalizör."
+    },
+    {
+      "global_order": 281,
+      "id": "AYT-KIM-019",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Denge kavramı ve denge sabiti."
+    },
+    {
+      "global_order": 282,
+      "id": "AYT-KIM-020",
+      "phase": "ileri",
+      "rationale": "Matematik dersindeki 'Logaritma tanımı ve özellikleri' konusuna dayanır (arac_gerekli); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 283,
+      "id": "AYT-KIM-021",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Asit-baz dengesi (Ka, Kb)."
+    },
+    {
+      "global_order": 284,
+      "id": "AYT-BIY-021",
+      "phase": "ileri",
+      "rationale": "Kimya dersindeki 'Asit-baz dengesi (Ka, Kb)' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 285,
+      "id": "AYT-KIM-022",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Çözünürlük çarpımı (Kçç)."
+    },
+    {
+      "global_order": 286,
+      "id": "AYT-BIY-022",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Boşaltımın düzenlenmesi."
+    },
+    {
+      "global_order": 287,
+      "id": "AYT-KIM-023",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Redoks tepkimeleri."
+    },
+    {
+      "global_order": 288,
+      "id": "AYT-BIY-023",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Üreme sistemleri."
+    },
+    {
+      "global_order": 289,
+      "id": "AYT-KIM-024",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Elektrokimyasal hücreler ve elektroliz."
+    },
+    {
+      "global_order": 290,
+      "id": "AYT-BIY-024",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Gametogenez ve döllenme."
+    },
+    {
+      "global_order": 291,
+      "id": "AYT-KIM-025",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Karbonun özellikleri ve hibritleşme."
+    },
+    {
+      "global_order": 292,
+      "id": "AYT-BIY-025",
+      "phase": "ileri",
+      "rationale": "Matematik dersindeki 'Veri grafikleri ve yorumlama' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 293,
+      "id": "AYT-KIM-026",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Hidrokarbonlar: alkanlar."
+    },
+    {
+      "global_order": 294,
+      "id": "AYT-BIY-026",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Popülasyon dinamiği."
+    },
+    {
+      "global_order": 295,
+      "id": "AYT-KIM-027",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Alkenler ve alkinler."
+    },
+    {
+      "global_order": 296,
+      "id": "AYT-BIY-027",
+      "phase": "ileri",
+      "rationale": "Kimya dersindeki 'Karbonun özellikleri ve hibritleşme' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 297,
+      "id": "AYT-KIM-028",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Alkoller ve eterler."
+    },
+    {
+      "global_order": 298,
+      "id": "AYT-BIY-028",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: DNA ve RNA yapısı."
+    },
+    {
+      "global_order": 299,
+      "id": "AYT-KIM-029",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Karbonil bileşikleri."
+    },
+    {
+      "global_order": 300,
+      "id": "AYT-BIY-029",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Replikasyon ve transkripsiyon."
+    },
+    {
+      "global_order": 301,
+      "id": "AYT-BIY-030",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Translasyon ve genetik şifre."
+    },
+    {
+      "global_order": 302,
+      "id": "AYT-BIY-031",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Gen klonlama ve PCR."
+    },
+    {
+      "global_order": 303,
+      "id": "AYT-BIY-032",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Biyoteknoloji uygulamaları."
+    },
+    {
+      "global_order": 304,
+      "id": "AYT-BIY-033",
+      "phase": "ileri",
+      "rationale": "Kimya dersindeki 'Kütlenin korunumu ve sabit oranlar' konusuna dayanır (kavramsal_destek); bu bağ, sıralamada öne alınmasını zorunlu kılar."
+    },
+    {
+      "global_order": 305,
+      "id": "AYT-BIY-034",
+      "phase": "ileri",
+      "rationale": "Ön koşulları tamamlandığı için sıraya girmiştir: Fotosentez."
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "TYT-MAT-001": {
+    "kavramlar": [
+      "doğal sayılar",
+      "tam sayılar",
+      "rasyonel sayılar",
+      "gerçek sayılar"
+    ],
+    "beceriler": [
+      "sayı kümelerini birbirinden ayırma",
+      "işlem önceliğini uygulama"
+    ],
+    "formuller_kurallar": [
+      "N ⊂ Z ⊂ Q ⊂ R"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen bir sayının hangi sayı kümesine ait olduğunu belirler",
+      "işlem önceliğine uygun aritmetik hesap yapar"
+    ]
+  },
+  "TYT-MAT-002": {
+    "kavramlar": [
+      "basamak",
+      "basamak değeri",
+      "çözümleme",
+      "rakam"
+    ],
+    "beceriler": [
+      "sayıyı basamaklarına göre çözümleme",
+      "basamaklı sayılarla denklem kurma"
+    ],
+    "formuller_kurallar": [
+      "ab = 10a + b",
+      "abc = 100a + 10b + c"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki basamaklı bir sayıyı 10a+b biçiminde yazar",
+      "basamak değiştirme sorularında denklem kurar"
+    ]
+  },
+  "TYT-MAT-003": {
+    "kavramlar": [
+      "bölünen",
+      "bölen",
+      "bölüm",
+      "kalan",
+      "bölünebilme kuralları"
+    ],
+    "beceriler": [
+      "kalanlı bölme bağıntısını kullanma",
+      "2, 3, 4, 5, 6, 8, 9, 10, 11 ile bölünebilmeyi uygulama"
+    ],
+    "formuller_kurallar": [
+      "Bölünen = Bölen × Bölüm + Kalan",
+      "0 ≤ Kalan < Bölen"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir sayının verilen bölenlerle bölümünden kalanı bulur",
+      "bölünebilme kurallarıyla bilinmeyen rakamı belirler"
+    ]
+  },
+  "TYT-MAT-004": {
+    "kavramlar": [
+      "ortak bölen",
+      "ortak kat",
+      "asal çarpanlara ayırma"
+    ],
+    "beceriler": [
+      "asal çarpanlara ayırma",
+      "EBOB-EKOK problemlerini modelleme"
+    ],
+    "formuller_kurallar": [
+      "EBOB(a,b) × EKOK(a,b) = a × b"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki sayının EBOB ve EKOK değerlerini hesaplar",
+      "paylaştırma ve birleştirme problemlerini çözer"
+    ]
+  },
+  "TYT-MAT-005": {
+    "kavramlar": [
+      "kesir",
+      "payda",
+      "ondalık sayı",
+      "devirli ondalık"
+    ],
+    "beceriler": [
+      "kesirlerle dört işlem",
+      "devirli ondalığı kesre çevirme"
+    ],
+    "formuller_kurallar": [
+      "a/b + c/d = (ad+bc)/bd"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "rasyonel sayılarla işlem yapar",
+      "devirli ondalık sayıyı kesir olarak yazar"
+    ]
+  },
+  "TYT-MAT-006": {
+    "kavramlar": [
+      "taban",
+      "üs",
+      "negatif üs",
+      "üs kuralları"
+    ],
+    "beceriler": [
+      "üs kurallarını uygulama",
+      "üslü ifadeleri sadeleştirme"
+    ],
+    "formuller_kurallar": [
+      "a^m · a^n = a^(m+n)",
+      "a^0 = 1",
+      "a^(-n) = 1/a^n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "üslü ifadelerle işlem yapar",
+      "üslü denklemlerde tabanı eşitleyerek çözer"
+    ]
+  },
+  "TYT-MAT-007": {
+    "kavramlar": [
+      "karekök",
+      "kök derecesi",
+      "köklü ifade",
+      "eşlenik"
+    ],
+    "beceriler": [
+      "köklü ifadeleri sadeleştirme",
+      "paydayı kökten kurtarma"
+    ],
+    "formuller_kurallar": [
+      "√(a·b) = √a·√b",
+      "√(a²) = |a|",
+      "1/√a = √a/a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "köklü ifadeleri toplar ve çarpar",
+      "eşlenikle paydayı rasyonelleştirir"
+    ]
+  },
+  "TYT-MAT-008": {
+    "kavramlar": [
+      "kök denklemi",
+      "üs denklemi",
+      "sıralama"
+    ],
+    "beceriler": [
+      "kök ve üs içeren denklem çözme",
+      "ifadeleri büyüklük sırasına koyma"
+    ],
+    "formuller_kurallar": [
+      "x^(1/n) = ⁿ√x"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "köklü denklemleri çözer ve sağlamasını yapar",
+      "üslü ifadeleri karşılaştırır"
+    ]
+  },
+  "TYT-MAT-009": {
+    "kavramlar": [
+      "bilimsel gösterim",
+      "10'un kuvvetleri"
+    ],
+    "beceriler": [
+      "sayıyı bilimsel gösterime çevirme",
+      "büyüklük mertebesi tahmin etme"
+    ],
+    "formuller_kurallar": [
+      "a × 10^n, 1 ≤ a < 10"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çok büyük ve çok küçük sayıları bilimsel gösterimle yazar"
+    ]
+  },
+  "TYT-MAT-010": {
+    "kavramlar": [
+      "özdeşlik",
+      "tam kare",
+      "iki kare farkı"
+    ],
+    "beceriler": [
+      "özdeşlikleri tanıma ve uygulama"
+    ],
+    "formuller_kurallar": [
+      "(a+b)² = a²+2ab+b²",
+      "a²-b² = (a-b)(a+b)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen ifadeyi özdeşlik yardımıyla açıp sadeleştirir"
+    ]
+  },
+  "TYT-MAT-011": {
+    "kavramlar": [
+      "ortak çarpan",
+      "gruplama",
+      "iki kare farkı",
+      "tam kareye tamamlama"
+    ],
+    "beceriler": [
+      "ortak paranteze alma",
+      "gruplayarak çarpanlara ayırma"
+    ],
+    "formuller_kurallar": [
+      "ax²+bx+c = a(x-r1)(x-r2)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "polinom biçimindeki ifadeyi çarpanlarına ayırır"
+    ]
+  },
+  "TYT-MAT-012": {
+    "kavramlar": [
+      "sadeleştirme",
+      "cebirsel kesir"
+    ],
+    "beceriler": [
+      "cebirsel kesirleri sadeleştirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "pay ve paydası çarpanlarına ayrılabilen kesirleri sadeleştirir"
+    ]
+  },
+  "TYT-MAT-013": {
+    "kavramlar": [
+      "denklem",
+      "bilinmeyen",
+      "kök",
+      "denklem çözme"
+    ],
+    "beceriler": [
+      "denklem kurma ve çözme",
+      "çözümü kontrol etme"
+    ],
+    "formuller_kurallar": [
+      "ax + b = 0 → x = -b/a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "birinci dereceden denklemi çözer",
+      "sözel ifadeyi denkleme dönüştürür"
+    ]
+  },
+  "TYT-MAT-014": {
+    "kavramlar": [
+      "denklem sistemi",
+      "yok etme",
+      "yerine koyma"
+    ],
+    "beceriler": [
+      "yok etme ve yerine koyma yöntemlerini kullanma"
+    ],
+    "formuller_kurallar": [
+      "a₁x+b₁y=c₁ ; a₂x+b₂y=c₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki bilinmeyenli sistemi çözer",
+      "sistemin çözümünü geometrik olarak yorumlar"
+    ]
+  },
+  "TYT-MAT-015": {
+    "kavramlar": [
+      "mutlak değer",
+      "mutlak değerli denklem",
+      "mutlak değerli eşitsizlik"
+    ],
+    "beceriler": [
+      "mutlak değerin özelliklerini kullanma",
+      "mutlak değerli denklem çözme"
+    ],
+    "formuller_kurallar": [
+      "|a| = a (a≥0), |a| = -a (a<0)",
+      "|x| = a → x = a veya x = -a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "mutlak değerli ifadeleri sadeleştirir",
+      "mutlak değerli denklemin çözüm kümesini bulur"
+    ]
+  },
+  "TYT-MAT-016": {
+    "kavramlar": [
+      "eşitsizlik",
+      "çözüm aralığı",
+      "yön değiştirme"
+    ],
+    "beceriler": [
+      "eşitsizlik çözme",
+      "sayı doğrusunda gösterme"
+    ],
+    "formuller_kurallar": [
+      "a < b ise a+c < b+c",
+      "a < b ve c < 0 ise ac > bc"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "birinci dereceden eşitsizliği çözer",
+      "çözüm kümesini aralık olarak yazar"
+    ]
+  },
+  "TYT-MAT-017": {
+    "kavramlar": [
+      "açık aralık",
+      "kapalı aralık",
+      "sıralama"
+    ],
+    "beceriler": [
+      "aralıkları birleştirme",
+      "değişkenin alabileceği değerleri sınırlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "eşitsizlik çözümünü [a,b) gibi aralıkla ifade eder"
+    ]
+  },
+  "TYT-MAT-018": {
+    "kavramlar": [
+      "oran",
+      "orantı",
+      "orantı sabiti"
+    ],
+    "beceriler": [
+      "oran kurma",
+      "orantı sabitini bulma"
+    ],
+    "formuller_kurallar": [
+      "a/b = c/d → ad = bc"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen nicelikler arasında oran kurar",
+      "orantı sabitini hesaplar"
+    ]
+  },
+  "TYT-MAT-019": {
+    "kavramlar": [
+      "doğru orantı",
+      "ters orantı",
+      "bileşik orantı"
+    ],
+    "beceriler": [
+      "orantı türünü belirleme",
+      "bileşik orantı problemlerini çözme"
+    ],
+    "formuller_kurallar": [
+      "doğru: y = kx",
+      "ters: y = k/x"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "problemin doğru mu ters mi orantı olduğunu ayırt eder"
+    ]
+  },
+  "TYT-MAT-020": {
+    "kavramlar": [
+      "bilinmeyen seçimi",
+      "denklem kurma"
+    ],
+    "beceriler": [
+      "sözel problemi matematik diline çevirme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "sayı problemlerinde denklem kurup çözer"
+    ]
+  },
+  "TYT-MAT-021": {
+    "kavramlar": [
+      "kesir",
+      "kalanın kesri"
+    ],
+    "beceriler": [
+      "kesirli ifadelerle model kurma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir bütünün kesirlerini adım adım hesaplar"
+    ]
+  },
+  "TYT-MAT-022": {
+    "kavramlar": [
+      "şimdiki yaş",
+      "yaş farkı"
+    ],
+    "beceriler": [
+      "zaman değişimini denkleme yansıtma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "geçmiş ve gelecek yaş problemlerini çözer"
+    ]
+  },
+  "TYT-MAT-023": {
+    "kavramlar": [
+      "birim zamanda iş",
+      "ortak iş"
+    ],
+    "beceriler": [
+      "iş oranı kurma"
+    ],
+    "formuller_kurallar": [
+      "1/t = 1/t₁ + 1/t₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "birlikte çalışan işçilerin bitirme süresini hesaplar"
+    ]
+  },
+  "TYT-MAT-024": {
+    "kavramlar": [
+      "yol",
+      "hız",
+      "zaman",
+      "bağıl hız"
+    ],
+    "beceriler": [
+      "hareket denklemi kurma",
+      "karşılaşma ve yetişme çözümlemesi"
+    ],
+    "formuller_kurallar": [
+      "yol = hız × zaman"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki hareketlinin karşılaşma ve yetişme problemlerini çözer"
+    ]
+  },
+  "TYT-MAT-025": {
+    "kavramlar": [
+      "yüzde",
+      "maliyet",
+      "satış fiyatı",
+      "kâr oranı"
+    ],
+    "beceriler": [
+      "yüzde hesabı",
+      "kâr-zarar oranı kurma"
+    ],
+    "formuller_kurallar": [
+      "kâr = satış - maliyet",
+      "%kâr = (kâr/maliyet)×100"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "indirim, zam ve kâr-zarar hesaplarını yapar"
+    ]
+  },
+  "TYT-MAT-026": {
+    "kavramlar": [
+      "grafik okuma",
+      "tablo yorumlama"
+    ],
+    "beceriler": [
+      "grafikten veri okuma",
+      "tabloyu yorumlama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "grafik ve tablodaki verileri kullanarak problem çözer"
+    ]
+  },
+  "TYT-MAT-027": {
+    "kavramlar": [
+      "model kurma",
+      "mantık yürütme"
+    ],
+    "beceriler": [
+      "alışılmadık problemi parçalara ayırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "daha önce görmediği bir problemi mantıksal adımlarla çözer"
+    ]
+  },
+  "TYT-MAT-028": {
+    "kavramlar": [
+      "küme",
+      "eleman",
+      "alt küme",
+      "boş küme"
+    ],
+    "beceriler": [
+      "kümeyi liste ve ortak özellik yöntemiyle yazma",
+      "alt küme sayısını bulma"
+    ],
+    "formuller_kurallar": [
+      "n elemanlı kümenin alt küme sayısı = 2^n"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir kümenin alt küme sayısını hesaplar"
+    ]
+  },
+  "TYT-MAT-029": {
+    "kavramlar": [
+      "birleşim",
+      "kesişim",
+      "fark",
+      "tümleyen"
+    ],
+    "beceriler": [
+      "Venn şeması üzerinde işlem yapma"
+    ],
+    "formuller_kurallar": [
+      "s(A∪B) = s(A)+s(B)-s(A∩B)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kümelerde birleşim, kesişim ve fark işlemlerini yapar"
+    ]
+  },
+  "TYT-MAT-030": {
+    "kavramlar": [
+      "Venn şeması",
+      "sınıflandırma"
+    ],
+    "beceriler": [
+      "küme problemlerini Venn şemasıyla modelleme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "iki veya üç küme içeren sözel problemleri çözer"
+    ]
+  },
+  "TYT-MAT-031": {
+    "kavramlar": [
+      "fonksiyon",
+      "tanım kümesi",
+      "görüntü kümesi",
+      "değer kümesi"
+    ],
+    "beceriler": [
+      "fonksiyonun tanım kümesini belirleme",
+      "fonksiyon değeri hesaplama"
+    ],
+    "formuller_kurallar": [
+      "f: A → B, x ↦ f(x)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir bağıntının fonksiyon olup olmadığını belirler",
+      "f(a) değerini hesaplar"
+    ]
+  },
+  "TYT-MAT-032": {
+    "kavramlar": [
+      "doğrusal fonksiyon",
+      "sabit fonksiyon",
+      "grafik"
+    ],
+    "beceriler": [
+      "fonksiyon grafiği çizme",
+      "grafikten özellik okuma"
+    ],
+    "formuller_kurallar": [
+      "f(x) = ax + b"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "doğrusal fonksiyonun grafiğini çizer"
+    ]
+  },
+  "TYT-MAT-033": {
+    "kavramlar": [
+      "bileşke fonksiyon",
+      "ters fonksiyon",
+      "bire bir örten"
+    ],
+    "beceriler": [
+      "bileşke hesaplama",
+      "ters fonksiyon bulma"
+    ],
+    "formuller_kurallar": [
+      "(f∘g)(x) = f(g(x))",
+      "(f⁻¹)⁻¹ = f"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bileşke fonksiyonun kuralını yazar",
+      "bire bir örten fonksiyonun tersini bulur"
+    ]
+  },
+  "TYT-MAT-034": {
+    "kavramlar": [
+      "polinom",
+      "derece",
+      "katsayı",
+      "baş katsayı"
+    ],
+    "beceriler": [
+      "polinomlarda toplama, çıkarma, çarpma"
+    ],
+    "formuller_kurallar": [
+      "P(x) = aₙxⁿ + ... + a₀"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "polinomun derecesini ve katsayılarını belirler"
+    ]
+  },
+  "TYT-MAT-035": {
+    "kavramlar": [
+      "polinom bölmesi",
+      "kalan",
+      "bölen"
+    ],
+    "beceriler": [
+      "polinom bölmesi yapma",
+      "kalan teoremini uygulama"
+    ],
+    "formuller_kurallar": [
+      "P(x) = B(x)·Q(x) + K(x)",
+      "P(a) = kalan (x-a ile bölümde)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "polinomu bir polinoma böler",
+      "kalanı kalan teoremiyle bulur"
+    ]
+  },
+  "TYT-MAT-036": {
+    "kavramlar": [
+      "ikinci derece denklem",
+      "kök",
+      "çözüm yöntemi"
+    ],
+    "beceriler": [
+      "çarpanlara ayırarak çözme",
+      "formülle çözme"
+    ],
+    "formuller_kurallar": [
+      "ax²+bx+c=0",
+      "x = (-b ± √(b²-4ac)) / 2a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "ikinci dereceden denklemi çözer",
+      "köklerin varlığını diskriminantla belirler"
+    ]
+  },
+  "TYT-MAT-037": {
+    "kavramlar": [
+      "diskriminant",
+      "kökler toplamı",
+      "kökler çarpımı"
+    ],
+    "beceriler": [
+      "diskriminant yorumlama",
+      "kök-katsayı ilişkisi kurma"
+    ],
+    "formuller_kurallar": [
+      "Δ = b²-4ac",
+      "x₁+x₂ = -b/a",
+      "x₁·x₂ = c/a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "diskriminantın işaretine göre kök sayısını söyler"
+    ]
+  },
+  "TYT-MAT-038": {
+    "kavramlar": [
+      "parabol",
+      "tepe noktası",
+      "simetri ekseni"
+    ],
+    "beceriler": [
+      "parabol grafiğini çizme"
+    ],
+    "formuller_kurallar": [
+      "tepe noktası x = -b/2a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "parabolün tepe noktasını ve eksenini bulur"
+    ]
+  },
+  "TYT-MAT-039": {
+    "kavramlar": [
+      "sayma",
+      "toplama kuralı",
+      "çarpma kuralı"
+    ],
+    "beceriler": [
+      "sayma problemlerini modelleme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bağımsız seçimlerde çarpma kuralını uygular"
+    ]
+  },
+  "TYT-MAT-040": {
+    "kavramlar": [
+      "permütasyon",
+      "sıralama",
+      "tekrarlı permütasyon"
+    ],
+    "beceriler": [
+      "sıralama sayısını hesaplama"
+    ],
+    "formuller_kurallar": [
+      "P(n,r) = n!/(n-r)!"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "verilen nesnelerin farklı sıralanış sayısını hesaplar"
+    ]
+  },
+  "TYT-MAT-041": {
+    "kavramlar": [
+      "kombinasyon",
+      "seçme",
+      "grup"
+    ],
+    "beceriler": [
+      "seçme sayısını hesaplama",
+      "permütasyon ile kombinasyonu ayırma"
+    ],
+    "formuller_kurallar": [
+      "C(n,r) = n!/(r!(n-r)!)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sırasız seçim sayısını hesaplar"
+    ]
+  },
+  "TYT-MAT-042": {
+    "kavramlar": [
+      "deney",
+      "olay",
+      "örnek uzay",
+      "olasılık"
+    ],
+    "beceriler": [
+      "olasılık hesaplama",
+      "birbirini dışlayan olayları ayırma"
+    ],
+    "formuller_kurallar": [
+      "P(A) = istenen durum / tüm durumlar"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "basit olayların olasılığını hesaplar"
+    ]
+  },
+  "TYT-MAT-043": {
+    "kavramlar": [
+      "aritmetik ortalama",
+      "medyan",
+      "mod",
+      "açıklık"
+    ],
+    "beceriler": [
+      "merkezi eğilim ölçülerini hesaplama"
+    ],
+    "formuller_kurallar": [
+      "ortalama = toplam / veri sayısı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "veri grubunun ortalama, medyan ve modunu bulur"
+    ]
+  },
+  "TYT-MAT-044": {
+    "kavramlar": [
+      "histogram",
+      "daire grafiği",
+      "kutu grafiği"
+    ],
+    "beceriler": [
+      "grafikten dağılım okuma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "veriyi uygun grafikle gösterir ve yorumlar"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "kontrol": "Konu ve alt konu tekrarları",
+  "benzersiz_uculu_sayisi": 305,
+  "tekrar_sayisi": 0,
+  "tekrarlar": [],
+  "aciklama": "Aynı (sınav türü, ders, ana konu, alt konu) dörtlüsü birden fazla kez geçmemelidir."
+}

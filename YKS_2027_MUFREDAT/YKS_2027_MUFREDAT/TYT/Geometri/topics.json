@@ -1,0 +1,818 @@
+[
+  {
+    "id": "TYT-GEO-001",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Temel Geometrik Kavramlar",
+    "topic": "Temel Geometrik Kavramlar",
+    "subtopic": "Nokta, doğru ve düzlem",
+    "learning_order": 1,
+    "prerequisites": [],
+    "next_topics": [
+      "TYT-GEO-002"
+    ],
+    "learning_objectives": [
+      "temel geometrik kavramları ve sembolleri kullanır"
+    ],
+    "required_skills": [
+      "geometrik kavramları tanıma",
+      "şekil üzerinde gösterme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Nokta, doğru ve düzlem konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Temel geometrik kavramları ve sembolleri kullanır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-002",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Temel Geometrik Kavramlar",
+    "topic": "Temel Geometrik Kavramlar",
+    "subtopic": "Açılar ve açı özellikleri",
+    "learning_order": 2,
+    "prerequisites": [
+      "TYT-GEO-001"
+    ],
+    "next_topics": [
+      "TYT-GEO-003"
+    ],
+    "learning_objectives": [
+      "şekil üzerinde bilinmeyen açıyı hesaplar"
+    ],
+    "required_skills": [
+      "açı hesaplama",
+      "açıortay özelliklerini kullanma"
+    ],
+    "formulas": [
+      "tümler açı toplamı 90°",
+      "bütünler açı toplamı 180°"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Açılar ve açı özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Şekil üzerinde bilinmeyen açıyı hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-003",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Temel Geometrik Kavramlar",
+    "topic": "Temel Geometrik Kavramlar",
+    "subtopic": "Paralel doğrular ve açılar",
+    "learning_order": 3,
+    "prerequisites": [
+      "TYT-GEO-002"
+    ],
+    "next_topics": [
+      "TYT-GEO-004"
+    ],
+    "learning_objectives": [
+      "paralel iki doğrunun keseniyle oluşan açıları hesaplar"
+    ],
+    "required_skills": [
+      "paralel doğrularda açı bağıntılarını kullanma"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Paralel doğrular ve açılar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Paralel iki doğrunun keseniyle oluşan açıları hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-004",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Üçgenler",
+    "topic": "Üçgenler",
+    "subtopic": "Üçgende açılar",
+    "learning_order": 4,
+    "prerequisites": [
+      "TYT-GEO-003"
+    ],
+    "next_topics": [
+      "TYT-GEO-005"
+    ],
+    "learning_objectives": [
+      "üçgende bilinmeyen açıyı bulur"
+    ],
+    "required_skills": [
+      "iç açılar toplamını kullanma"
+    ],
+    "formulas": [
+      "iç açılar toplamı 180°",
+      "dış açı = komşu olmayan iki iç açının toplamı"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Üçgende açılar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Üçgende bilinmeyen açıyı bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-005",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Üçgenler",
+    "topic": "Üçgenler",
+    "subtopic": "Kenar-açı ilişkileri ve eşitsizlik",
+    "learning_order": 5,
+    "prerequisites": [
+      "TYT-GEO-004"
+    ],
+    "next_topics": [
+      "TYT-GEO-006"
+    ],
+    "learning_objectives": [
+      "verilen kenarlarla üçgen çizilip çizilemeyeceğini belirler"
+    ],
+    "required_skills": [
+      "kenar uzunluklarının uygunluğunu test etme"
+    ],
+    "formulas": [
+      "|b-c| < a < b+c"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kenar-açı ilişkileri ve eşitsizlik konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen kenarlarla üçgen çizilip çizilemeyeceğini belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-006",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Üçgenler",
+    "topic": "Üçgenler",
+    "subtopic": "Üçgende alan",
+    "learning_order": 6,
+    "prerequisites": [
+      "TYT-GEO-005"
+    ],
+    "next_topics": [
+      "TYT-GEO-007"
+    ],
+    "learning_objectives": [
+      "üçgenin alanını farklı verilerle hesaplar"
+    ],
+    "required_skills": [
+      "farklı alan formüllerini kullanma"
+    ],
+    "formulas": [
+      "Alan = (taban×yükseklik)/2",
+      "Heron formülü"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Üçgende alan konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Üçgenin alanını farklı verilerle hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-007",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Üçgenler",
+    "topic": "Üçgenler",
+    "subtopic": "Üçgende benzerlik",
+    "learning_order": 7,
+    "prerequisites": [
+      "TYT-GEO-006"
+    ],
+    "next_topics": [
+      "TYT-GEO-008"
+    ],
+    "learning_objectives": [
+      "benzerlik yardımıyla bilinmeyen uzunluğu bulur"
+    ],
+    "required_skills": [
+      "benzer üçgenleri belirleme",
+      "oran kurma"
+    ],
+    "formulas": [
+      "benzerlik oranı k → alan oranı k²"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Üçgende benzerlik konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Benzerlik yardımıyla bilinmeyen uzunluğu bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-008",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Üçgenler",
+    "topic": "Üçgenler",
+    "subtopic": "Üçgende eşlik ve temel çizimler",
+    "learning_order": 8,
+    "prerequisites": [
+      "TYT-GEO-007"
+    ],
+    "next_topics": [
+      "TYT-GEO-009"
+    ],
+    "learning_objectives": [
+      "üçgenlerin eş olup olmadığını belirler"
+    ],
+    "required_skills": [
+      "eşlik koşullarını uygulama",
+      "temel elemanları çizme"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Üçgende eşlik ve temel çizimler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Üçgenlerin eş olup olmadığını belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-009",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Çokgenler ve Dörtgenler",
+    "topic": "Çokgenler ve Dörtgenler",
+    "subtopic": "Çokgenler",
+    "learning_order": 9,
+    "prerequisites": [
+      "TYT-GEO-008"
+    ],
+    "next_topics": [
+      "TYT-GEO-010"
+    ],
+    "learning_objectives": [
+      "n kenarlı çokgenin açı ve köşegen sayısını bulur"
+    ],
+    "required_skills": [
+      "çokgende açı ve köşegen sayısı hesaplama"
+    ],
+    "formulas": [
+      "iç açılar toplamı (n-2)·180°",
+      "köşegen sayısı n(n-3)/2"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Çokgenler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "N kenarlı çokgenin açı ve köşegen sayısını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-010",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Çokgenler ve Dörtgenler",
+    "topic": "Çokgenler ve Dörtgenler",
+    "subtopic": "Dörtgenler ve özellikleri",
+    "learning_order": 10,
+    "prerequisites": [
+      "TYT-GEO-009"
+    ],
+    "next_topics": [
+      "TYT-GEO-011"
+    ],
+    "learning_objectives": [
+      "dörtgenlerin açı ve kenar özelliklerini kullanır"
+    ],
+    "required_skills": [
+      "dörtgen özelliklerini ayırt etme"
+    ],
+    "formulas": [
+      "dörtgen iç açılar toplamı 360°"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Dörtgenler ve özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dörtgenlerin açı ve kenar özelliklerini kullanır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-011",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Çokgenler ve Dörtgenler",
+    "topic": "Çokgenler ve Dörtgenler",
+    "subtopic": "Paralelkenar, eşkenar dörtgen ve yamuk",
+    "learning_order": 11,
+    "prerequisites": [
+      "TYT-GEO-010"
+    ],
+    "next_topics": [
+      "TYT-GEO-012"
+    ],
+    "learning_objectives": [
+      "özel dörtgenlerin alanını ve köşegen özelliklerini kullanır"
+    ],
+    "required_skills": [
+      "özel dörtgenlerde alan ve uzunluk hesabı"
+    ],
+    "formulas": [
+      "paralelkenar alanı = taban×yükseklik",
+      "yamuk alanı = (a+c)/2 × h"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Paralelkenar, eşkenar dörtgen ve yamuk konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Özel dörtgenlerin alanını ve köşegen özelliklerini kullanır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-012",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Çember ve Daire",
+    "topic": "Çember ve Daire",
+    "subtopic": "Çemberde açılar",
+    "learning_order": 12,
+    "prerequisites": [
+      "TYT-GEO-011"
+    ],
+    "next_topics": [
+      "TYT-GEO-013"
+    ],
+    "learning_objectives": [
+      "çemberde bilinmeyen açıyı bulur"
+    ],
+    "required_skills": [
+      "çemberde açı bağıntılarını kullanma"
+    ],
+    "formulas": [
+      "çevre açı = gördüğü yayın yarısı"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Çemberde açılar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çemberde bilinmeyen açıyı bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-013",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Çember ve Daire",
+    "topic": "Çember ve Daire",
+    "subtopic": "Çemberde uzunluk ve teğet",
+    "learning_order": 13,
+    "prerequisites": [
+      "TYT-GEO-012"
+    ],
+    "next_topics": [
+      "TYT-GEO-014"
+    ],
+    "learning_objectives": [
+      "çemberde kiriş ve teğet uzunluklarını hesaplar"
+    ],
+    "required_skills": [
+      "teğet ve kiriş uzunluğu hesaplama"
+    ],
+    "formulas": [
+      "teğet uzunluğu² = dış kesen × dış parça"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Çemberde uzunluk ve teğet konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çemberde kiriş ve teğet uzunluklarını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-014",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Çember ve Daire",
+    "topic": "Çember ve Daire",
+    "subtopic": "Dairede alan",
+    "learning_order": 14,
+    "prerequisites": [
+      "TYT-GEO-013"
+    ],
+    "next_topics": [
+      "TYT-GEO-015"
+    ],
+    "learning_objectives": [
+      "daire, dilim ve halka alanlarını hesaplar"
+    ],
+    "required_skills": [
+      "daire ve dilim alanı hesaplama"
+    ],
+    "formulas": [
+      "Alan = πr²",
+      "dilim alanı = (θ/360)·πr²"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Dairede alan konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Daire, dilim ve halka alanlarını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-015",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Katı Cisimler",
+    "topic": "Katı Cisimler",
+    "subtopic": "Prizmalar",
+    "learning_order": 15,
+    "prerequisites": [
+      "TYT-GEO-014"
+    ],
+    "next_topics": [
+      "TYT-GEO-016"
+    ],
+    "learning_objectives": [
+      "dik prizmanın hacmini ve yüzey alanını bulur"
+    ],
+    "required_skills": [
+      "prizma hacmi ve yüzey alanı hesaplama"
+    ],
+    "formulas": [
+      "V = taban alanı × yükseklik"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Prizmalar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Dik prizmanın hacmini ve yüzey alanını bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-016",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Katı Cisimler",
+    "topic": "Katı Cisimler",
+    "subtopic": "Piramitler",
+    "learning_order": 16,
+    "prerequisites": [
+      "TYT-GEO-015"
+    ],
+    "next_topics": [
+      "TYT-GEO-017"
+    ],
+    "learning_objectives": [
+      "piramidin hacmini hesaplar"
+    ],
+    "required_skills": [
+      "piramit hacmi hesaplama"
+    ],
+    "formulas": [
+      "V = (1/3)·taban alanı·h"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Piramitler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Piramidin hacmini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-017",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Katı Cisimler",
+    "topic": "Katı Cisimler",
+    "subtopic": "Silindir, koni ve küre",
+    "learning_order": 17,
+    "prerequisites": [
+      "TYT-GEO-016"
+    ],
+    "next_topics": [
+      "TYT-GEO-018"
+    ],
+    "learning_objectives": [
+      "silindir, koni ve kürenin hacmini hesaplar"
+    ],
+    "required_skills": [
+      "dönel cisimlerin hacim ve yüzey hesabı"
+    ],
+    "formulas": [
+      "V(silindir)=πr²h",
+      "V(koni)=⅓πr²h",
+      "V(küre)=4/3πr³",
+      "A(küre)=4πr²"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Silindir, koni ve küre konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Silindir, koni ve kürenin hacmini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-018",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Analitik Geometri",
+    "topic": "Analitik Geometri",
+    "subtopic": "Koordinat sistemi ve nokta",
+    "learning_order": 18,
+    "prerequisites": [
+      "TYT-GEO-017"
+    ],
+    "next_topics": [
+      "TYT-GEO-019"
+    ],
+    "learning_objectives": [
+      "verilen noktaları koordinat düzleminde işaretler"
+    ],
+    "required_skills": [
+      "noktayı koordinat düzleminde gösterme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Koordinat sistemi ve nokta konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen noktaları koordinat düzleminde işaretler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-019",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Analitik Geometri",
+    "topic": "Analitik Geometri",
+    "subtopic": "İki nokta arası uzaklık ve orta nokta",
+    "learning_order": 19,
+    "prerequisites": [
+      "TYT-GEO-018"
+    ],
+    "next_topics": [
+      "TYT-GEO-020"
+    ],
+    "learning_objectives": [
+      "iki nokta arası uzaklığı ve orta noktayı bulur"
+    ],
+    "required_skills": [
+      "uzaklık ve orta nokta hesaplama"
+    ],
+    "formulas": [
+      "|AB|=√((x₂-x₁)²+(y₂-y₁)²)",
+      "orta nokta=((x₁+x₂)/2,(y₁+y₂)/2)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İki nokta arası uzaklık ve orta nokta konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki nokta arası uzaklığı ve orta noktayı bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-020",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Analitik Geometri",
+    "topic": "Analitik Geometri",
+    "subtopic": "Doğru grafikleri ve eğim",
+    "learning_order": 20,
+    "prerequisites": [
+      "TYT-GEO-019"
+    ],
+    "next_topics": [
+      "TYT-GEO-021"
+    ],
+    "learning_objectives": [
+      "doğrunun eğimini ve denklemini bulur"
+    ],
+    "required_skills": [
+      "doğru grafiği çizme",
+      "eğim hesaplama"
+    ],
+    "formulas": [
+      "m=(y₂-y₁)/(x₂-x₁)",
+      "y=mx+n"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Doğru grafikleri ve eğim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Doğrunun eğimini ve denklemini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-021",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Dönüşümler",
+    "topic": "Dönüşümler",
+    "subtopic": "Öteleme ve yansıma",
+    "learning_order": 21,
+    "prerequisites": [
+      "TYT-GEO-020"
+    ],
+    "next_topics": [
+      "TYT-GEO-022"
+    ],
+    "learning_objectives": [
+      "bir şeklin öteleme ve yansıma altındaki görüntüsünü çizer"
+    ],
+    "required_skills": [
+      "noktanın ötelenmiş ve yansımış görüntüsünü bulma"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Öteleme ve yansıma konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir şeklin öteleme ve yansıma altındaki görüntüsünü çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-GEO-022",
+    "course": "Geometri",
+    "exam_type": "TYT",
+    "category": "Dönüşümler",
+    "topic": "Dönüşümler",
+    "subtopic": "Dönme ve temel dönüşümler",
+    "learning_order": 22,
+    "prerequisites": [
+      "TYT-GEO-021"
+    ],
+    "next_topics": [
+      "AYT-GEO-001"
+    ],
+    "learning_objectives": [
+      "şekli belirtilen açı kadar döndürür"
+    ],
+    "required_skills": [
+      "dönme dönüşümünü uygulama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Dönme ve temel dönüşümler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Şekli belirtilen açı kadar döndürür.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-GEO",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

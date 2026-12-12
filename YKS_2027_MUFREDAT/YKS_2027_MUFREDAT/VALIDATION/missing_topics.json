@@ -1,0 +1,259 @@
+{
+  "kontrol": "Kapsam ve eksik konu kontrolü",
+  "hedef_araliklar": {
+    "TYT Matematik": [
+      40,
+      48
+    ],
+    "TYT Geometri": [
+      20,
+      24
+    ],
+    "TYT Fizik": [
+      26,
+      32
+    ],
+    "TYT Kimya": [
+      24,
+      28
+    ],
+    "TYT Biyoloji": [
+      24,
+      30
+    ],
+    "AYT Matematik": [
+      30,
+      38
+    ],
+    "AYT Geometri": [
+      22,
+      26
+    ],
+    "AYT Fizik": [
+      28,
+      34
+    ],
+    "AYT Kimya": [
+      26,
+      32
+    ],
+    "AYT Biyoloji": [
+      28,
+      34
+    ]
+  },
+  "ders_bazinda": [
+    {
+      "exam_type": "TYT",
+      "course": "Matematik",
+      "topic_count": 44,
+      "target_min": 40,
+      "target_max": 48,
+      "durum": "uygun",
+      "ana_konu_sayisi": 13,
+      "ana_konu_dagilimi": {
+        "Temel Kavramlar": 5,
+        "Üslü ve Köklü Sayılar": 4,
+        "Çarpanlara Ayırma ve Özdeşlikler": 3,
+        "Birinci Dereceden Denklemler": 3,
+        "Basit Eşitsizlikler": 2,
+        "Oran-Orantı": 2,
+        "Problemler": 8,
+        "Kümeler": 3,
+        "Fonksiyonlar": 3,
+        "Polinomlar": 2,
+        "İkinci Dereceden Denklemler": 3,
+        "Permütasyon-Kombinasyon-Olasılık": 4,
+        "Veri ve İstatistik": 2
+      }
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Geometri",
+      "topic_count": 22,
+      "target_min": 20,
+      "target_max": 24,
+      "durum": "uygun",
+      "ana_konu_sayisi": 7,
+      "ana_konu_dagilimi": {
+        "Temel Geometrik Kavramlar": 3,
+        "Üçgenler": 5,
+        "Çokgenler ve Dörtgenler": 3,
+        "Çember ve Daire": 3,
+        "Katı Cisimler": 3,
+        "Analitik Geometri": 3,
+        "Dönüşümler": 2
+      }
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Fizik",
+      "topic_count": 32,
+      "target_min": 26,
+      "target_max": 32,
+      "durum": "uygun",
+      "ana_konu_sayisi": 12,
+      "ana_konu_dagilimi": {
+        "Fizik Bilimine Giriş": 2,
+        "Madde ve Özellikleri": 3,
+        "Basınç ve Kaldırma Kuvveti": 3,
+        "Isı ve Sıcaklık": 4,
+        "Hareket": 3,
+        "Kuvvet ve Newton Yasaları": 3,
+        "İş, Güç ve Enerji": 3,
+        "İtme ve Momentum": 2,
+        "Elektrostatik ve Elektrik": 3,
+        "Manyetizma": 1,
+        "Dalgalar": 3,
+        "Optik": 2
+      }
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Kimya",
+      "topic_count": 26,
+      "target_min": 24,
+      "target_max": 28,
+      "durum": "uygun",
+      "ana_konu_sayisi": 8,
+      "ana_konu_dagilimi": {
+        "Kimya Bilimi": 3,
+        "Atom ve Periyodik Sistem": 4,
+        "Kimyasal Türler Arası Etkileşimler": 4,
+        "Maddenin Halleri": 3,
+        "Kimyanın Temel Kanunları ve Hesaplamalar": 5,
+        "Karışımlar": 3,
+        "Asit, Baz ve Tuz": 3,
+        "Kimya Her Yerde": 1
+      }
+    },
+    {
+      "exam_type": "TYT",
+      "course": "Biyoloji",
+      "topic_count": 27,
+      "target_min": 24,
+      "target_max": 30,
+      "durum": "uygun",
+      "ana_konu_sayisi": 8,
+      "ana_konu_dagilimi": {
+        "Canlıların Ortak Özellikleri": 2,
+        "Temel Bileşikler": 5,
+        "Hücre": 4,
+        "Hücre Bölünmeleri": 3,
+        "Kalıtım": 4,
+        "Ekosistem Ekolojisi": 4,
+        "Güncel Çevre Sorunları": 1,
+        "Canlıların Sınıflandırılması": 4
+      }
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Matematik",
+      "topic_count": 35,
+      "target_min": 30,
+      "target_max": 38,
+      "durum": "uygun",
+      "ana_konu_sayisi": 11,
+      "ana_konu_dagilimi": {
+        "Fonksiyonlar": 4,
+        "Polinomlar": 3,
+        "İkinci Derece Denklem ve Eşitsizlikler": 3,
+        "Trigonometri": 4,
+        "Logaritma": 2,
+        "Diziler": 3,
+        "Toplam-Çarpım Sembolleri": 2,
+        "Limit ve Süreklilik": 3,
+        "Türev": 5,
+        "İntegral": 4,
+        "Olasılık ve İstatistik": 2
+      }
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Geometri",
+      "topic_count": 24,
+      "target_min": 22,
+      "target_max": 26,
+      "durum": "uygun",
+      "ana_konu_sayisi": 8,
+      "ana_konu_dagilimi": {
+        "Çember ve Daire (İleri)": 4,
+        "Katı Cisimler (İleri)": 3,
+        "Analitik Geometri": 7,
+        "Vektörler": 2,
+        "Uzay Geometri": 3,
+        "Dönüşümler (İleri)": 2,
+        "Üçgende İleri Bağıntılar": 2,
+        "Çokgenler (İleri)": 1
+      }
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Fizik",
+      "topic_count": 32,
+      "target_min": 28,
+      "target_max": 34,
+      "durum": "uygun",
+      "ana_konu_sayisi": 11,
+      "ana_konu_dagilimi": {
+        "Vektörler": 2,
+        "Kuvvet ve Hareket": 4,
+        "Enerji ve Momentum": 3,
+        "Basit Harmonik Hareket": 2,
+        "Dönme Hareketi": 3,
+        "Elektrostatik": 3,
+        "Elektrik Akımı ve Devreler": 2,
+        "Manyetizma": 3,
+        "Dalgalar (İleri)": 2,
+        "Optik (İleri)": 4,
+        "Modern Fizik": 4
+      }
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Kimya",
+      "topic_count": 29,
+      "target_min": 26,
+      "target_max": 32,
+      "durum": "uygun",
+      "ana_konu_sayisi": 8,
+      "ana_konu_dagilimi": {
+        "Modern Atom Teorisi": 4,
+        "Gazlar": 4,
+        "Sıvı Çözeltiler ve Çözünürlük": 3,
+        "Kimyasal Tepkimelerde Enerji": 3,
+        "Kimyasal Tepkimelerde Hız": 3,
+        "Kimyasal Denge": 4,
+        "Elektrokimya": 2,
+        "Organik Kimyaya Giriş": 6
+      }
+    },
+    {
+      "exam_type": "AYT",
+      "course": "Biyoloji",
+      "topic_count": 34,
+      "target_min": 28,
+      "target_max": 34,
+      "durum": "uygun",
+      "ana_konu_sayisi": 13,
+      "ana_konu_dagilimi": {
+        "Sinir Sistemi": 3,
+        "Endokrin Sistem": 3,
+        "Duyu Organları": 3,
+        "Destek ve Hareket Sistemi": 2,
+        "Sindirim Sistemi": 2,
+        "Dolaşım ve Bağışıklık": 4,
+        "Solunum Sistemi": 2,
+        "Boşaltım Sistemi": 2,
+        "Üreme ve Gelişme": 3,
+        "Komünite ve Popülasyon Ekolojisi": 2,
+        "Nükleik Asitler ve Protein Sentezi": 3,
+        "Genetik Mühendisliği ve Biyoteknoloji": 2,
+        "Bitki Biyolojisi": 3
+      }
+    }
+  ],
+  "eksik_ders_sayisi": 0,
+  "eksikler": [],
+  "aciklama": "Sayımlar hedef aralıkların altında kalan dersleri işaretler; bu arşivde hiçbir ders alt sınırın altında değildir."
+}

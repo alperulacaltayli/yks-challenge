@@ -1,0 +1,345 @@
+{
+  "TYT-FIZ-001": {
+    "onceki_konular": [],
+    "sonraki_konular": [
+      "TYT-FIZ-002"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu dersin giriş konusudur; kendisinden önce gelen zorunlu bir ön koşul bulunmaz."
+  },
+  "TYT-FIZ-002": {
+    "onceki_konular": [
+      "TYT-FIZ-001"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-003"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fizik biliminin alanları ve yöntemi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-003": {
+    "onceki_konular": [
+      "TYT-FIZ-002"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-004"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Fiziksel büyüklükler ve birimler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-004": {
+    "onceki_konular": [
+      "TYT-FIZ-003"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-005"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Oran ve orantı",
+      "Geometri (TYT): Prizmalar"
+    ],
+    "neden_bu_sirada": "Bu konu, Maddenin ortak ve ayırt edici özellikleri konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Oran ve orantı; Geometri (TYT): Prizmalar."
+  },
+  "TYT-FIZ-005": {
+    "onceki_konular": [
+      "TYT-FIZ-004"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-006"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kütle, hacim ve özkütle konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-006": {
+    "onceki_konular": [
+      "TYT-FIZ-005"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-007"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Gazlar ve gaz yasaları (temel)",
+      "Geometri (TYT): Dairede alan"
+    ],
+    "neden_bu_sirada": "Bu konu, Dayanıklılık, yüzey gerilimi ve kılcallık konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Gazlar ve gaz yasaları (temel); Geometri (TYT): Dairede alan."
+  },
+  "TYT-FIZ-007": {
+    "onceki_konular": [
+      "TYT-FIZ-006"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-008"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Basınç kavramı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-008": {
+    "onceki_konular": [
+      "TYT-FIZ-007"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-009"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sıvı basıncı ve Pascal ilkesi konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-009": {
+    "onceki_konular": [
+      "TYT-FIZ-008"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-010"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kaldırma kuvveti (Arşimet) konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-010": {
+    "onceki_konular": [
+      "TYT-FIZ-009"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-011"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): Hal değişimleri ve ısı"
+    ],
+    "neden_bu_sirada": "Bu konu, Isı ve sıcaklık ayrımı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): Hal değişimleri ve ısı."
+  },
+  "TYT-FIZ-011": {
+    "onceki_konular": [
+      "TYT-FIZ-010"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-012"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Isı alışverişi ve öz ısı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-012": {
+    "onceki_konular": [
+      "TYT-FIZ-011"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-013"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Hal değişimi ve gizli ısı konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-013": {
+    "onceki_konular": [
+      "TYT-FIZ-012"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-014"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Isı iletimi ve genleşme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-014": {
+    "onceki_konular": [
+      "TYT-FIZ-013"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-015"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Bir bilinmeyenli denklemler"
+    ],
+    "neden_bu_sirada": "Bu konu, Konum, yol ve yer değiştirme konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Bir bilinmeyenli denklemler."
+  },
+  "TYT-FIZ-015": {
+    "onceki_konular": [
+      "TYT-FIZ-014"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-016"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sabit hızlı hareket konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-016": {
+    "onceki_konular": [
+      "TYT-FIZ-015"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-017"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): Köklü sayılar ve özellikleri",
+      "Geometri (TYT): Üçgende benzerlik"
+    ],
+    "neden_bu_sirada": "Bu konu, İvmeli hareket ve grafikler konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): Köklü sayılar ve özellikleri; Geometri (TYT): Üçgende benzerlik."
+  },
+  "TYT-FIZ-017": {
+    "onceki_konular": [
+      "TYT-FIZ-016"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-018"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Matematik (TYT): İki bilinmeyenli denklem sistemleri"
+    ],
+    "neden_bu_sirada": "Bu konu, Kuvvet ve bileşke kuvvet konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Matematik (TYT): İki bilinmeyenli denklem sistemleri."
+  },
+  "TYT-FIZ-018": {
+    "onceki_konular": [
+      "TYT-FIZ-017"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-019"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Newton'un hareket yasaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-019": {
+    "onceki_konular": [
+      "TYT-FIZ-018"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-020"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Sürtünme kuvveti konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-020": {
+    "onceki_konular": [
+      "TYT-FIZ-019"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-021"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İş ve güç konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-021": {
+    "onceki_konular": [
+      "TYT-FIZ-020"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-022"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Kinetik ve potansiyel enerji konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-022": {
+    "onceki_konular": [
+      "TYT-FIZ-021"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-023"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Enerji korunumu ve verim konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-023": {
+    "onceki_konular": [
+      "TYT-FIZ-022"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-024"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, İtme ve momentum konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-024": {
+    "onceki_konular": [
+      "TYT-FIZ-023"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-025"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Kimya (TYT): İyonik bağ"
+    ],
+    "neden_bu_sirada": "Bu konu, Çarpışmalar ve momentum korunumu konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Kimya (TYT): İyonik bağ."
+  },
+  "TYT-FIZ-025": {
+    "onceki_konular": [
+      "TYT-FIZ-024"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-026"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Elektriklenme ve Coulomb yasası konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-026": {
+    "onceki_konular": [
+      "TYT-FIZ-025"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-027"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Nöron yapısı ve impuls iletimi",
+      "Matematik (TYT): Üslü sayılar ve özellikleri"
+    ],
+    "neden_bu_sirada": "Bu konu, Elektrik alan ve potansiyel konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Nöron yapısı ve impuls iletimi; Matematik (TYT): Üslü sayılar ve özellikleri."
+  },
+  "TYT-FIZ-027": {
+    "onceki_konular": [
+      "TYT-FIZ-026"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-028"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Elektrik akımı ve Ohm yasası konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-028": {
+    "onceki_konular": [
+      "TYT-FIZ-027"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-029"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Kulak, işitme ve denge"
+    ],
+    "neden_bu_sirada": "Bu konu, Mıknatıslar ve manyetik alan konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Kulak, işitme ve denge."
+  },
+  "TYT-FIZ-029": {
+    "onceki_konular": [
+      "TYT-FIZ-028"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-030"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Dalga hareketi ve temel kavramlar konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-030": {
+    "onceki_konular": [
+      "TYT-FIZ-029"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-031"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Ses dalgaları konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  },
+  "TYT-FIZ-031": {
+    "onceki_konular": [
+      "TYT-FIZ-030"
+    ],
+    "sonraki_konular": [
+      "TYT-FIZ-032"
+    ],
+    "diger_derslerle_iliskiler": [
+      "Biyoloji (AYT): Göz ve görme",
+      "Geometri (TYT): Açılar ve açı özellikleri"
+    ],
+    "neden_bu_sirada": "Bu konu, Su dalgaları, yansıma ve kırılma konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar. Dersler arası bağlantı: Biyoloji (AYT): Göz ve görme; Geometri (TYT): Açılar ve açı özellikleri."
+  },
+  "TYT-FIZ-032": {
+    "onceki_konular": [
+      "TYT-FIZ-031"
+    ],
+    "sonraki_konular": [
+      "AYT-FIZ-001"
+    ],
+    "diger_derslerle_iliskiler": [],
+    "neden_bu_sirada": "Bu konu, Işığın yayılması, gölge ve düzlem ayna konularının üzerine kuruludur; bu bağımlılık dizideki sıralamayı zorunlu kılar."
+  }
+}

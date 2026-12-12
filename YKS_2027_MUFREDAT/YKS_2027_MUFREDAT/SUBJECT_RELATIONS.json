@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "description": "Dersler ve konular arasındaki ön koşul/kavramsal destek bağlantıları.",
+  "subjects_level": [
+    {
+      "from_subject": "Matematik",
+      "to_subject": "Fizik",
+      "aciklama": "Fizikteki hesaplamaların tamamı cebir, oran-orantı, trigonometri ve türev-integral becerilerine dayanır."
+    },
+    {
+      "from_subject": "Matematik",
+      "to_subject": "Kimya",
+      "aciklama": "Mol, derişim, gaz yasaları ve pH hesapları oran-orantı ve logaritma bilgisi gerektirir."
+    },
+    {
+      "from_subject": "Matematik",
+      "to_subject": "Biyoloji",
+      "aciklama": "Kalıtım olasılıkları, popülasyon istatistikleri ve grafik yorumu matematiksel okuryazarlık ister."
+    },
+    {
+      "from_subject": "Geometri",
+      "to_subject": "Fizik",
+      "aciklama": "Açı, benzerlik, alan ve hacim bağıntıları optik, basınç ve kuvvet konularında doğrudan kullanılır."
+    },
+    {
+      "from_subject": "Geometri",
+      "to_subject": "Kimya",
+      "aciklama": "Gaz hacmi ve kristal yapı hesaplarında geometrik bağıntılar kullanılır."
+    },
+    {
+      "from_subject": "Fizik",
+      "to_subject": "Kimya",
+      "aciklama": "Basınç, ısı, elektrik ve atom modelleri iki dersin ortak kavram alanıdır."
+    },
+    {
+      "from_subject": "Fizik",
+      "to_subject": "Biyoloji",
+      "aciklama": "Görme, işitme, impuls iletimi ve kas hareketi fizik ilkeleriyle açıklanır."
+    },
+    {
+      "from_subject": "Kimya",
+      "to_subject": "Biyoloji",
+      "aciklama": "Biyomoleküller, enzim kinetiği, hücre zarı geçişi ve metabolizma kimyasal temellidir."
+    }
+  ],
+  "edge_count": 44,
+  "edges": [
+    {
+      "from_id": "TYT-MAT-013",
+      "to_id": "TYT-FIZ-014",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Hareket denklemlerinde bilinmeyenin çözülmesi birinci dereceden denklem bilgisi gerektirir."
+    },
+    {
+      "from_id": "TYT-MAT-014",
+      "to_id": "TYT-FIZ-017",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Bağlı cisim ve kuvvet problemleri iki bilinmeyenli denklem sistemine dönüşür."
+    },
+    {
+      "from_id": "TYT-MAT-018",
+      "to_id": "TYT-FIZ-004",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Özkütle ve karışım hesapları oran kurmayı gerektirir."
+    },
+    {
+      "from_id": "TYT-MAT-018",
+      "to_id": "TYT-KIM-016",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Mol-kütle-tanecik dönüşümleri orantı ile yapılır."
+    },
+    {
+      "from_id": "TYT-MAT-019",
+      "to_id": "TYT-KIM-014",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Gaz yasalarında basınç-hacim ilişkisi ters orantı olarak yorumlanır."
+    },
+    {
+      "from_id": "TYT-MAT-007",
+      "to_id": "TYT-FIZ-016",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Dik bileşenli kuvvetlerin bileşkesi Pisagor bağıntısıyla hesaplanır."
+    },
+    {
+      "from_id": "TYT-MAT-006",
+      "to_id": "TYT-FIZ-026",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Akım, gerilim ve direnç hesaplarında üslü gösterim ve birim dönüşümü kullanılır."
+    },
+    {
+      "from_id": "TYT-MAT-006",
+      "to_id": "TYT-KIM-005",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Tanecik sayıları ve Avogadro sayısı 10'un kuvvetleriyle ifade edilir."
+    },
+    {
+      "from_id": "TYT-MAT-036",
+      "to_id": "AYT-FIZ-004",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Atış hareketinde maksimum yükseklik ve menzil ikinci derece bağıntılarla çözülür."
+    },
+    {
+      "from_id": "TYT-GEO-020",
+      "to_id": "AYT-FIZ-003",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Konum-zaman ve hız-zaman grafiklerinin eğim yorumu doğru eğimi bilgisine dayanır."
+    },
+    {
+      "from_id": "TYT-MAT-044",
+      "to_id": "AYT-BIY-025",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Popülasyon büyüme grafiklerinin okunması veri grafiği yorumlama becerisi gerektirir."
+    },
+    {
+      "from_id": "TYT-MAT-043",
+      "to_id": "TYT-BIY-022",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Popülasyon büyüklüğü verileri ortalama ve dağılım ölçüleriyle yorumlanır."
+    },
+    {
+      "from_id": "TYT-MAT-042",
+      "to_id": "TYT-BIY-018",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Kalıtsal hastalık olasılıkları temel olasılık kurallarıyla hesaplanır."
+    },
+    {
+      "from_id": "TYT-MAT-039",
+      "to_id": "TYT-BIY-016",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Bağımsız karakterlerin dağılımı saymanın çarpma kuralıyla modellenir."
+    },
+    {
+      "from_id": "AYT-MAT-012",
+      "to_id": "AYT-FIZ-001",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Vektör bileşenleri sinüs ve kosinüs ile ifade edilir."
+    },
+    {
+      "from_id": "AYT-MAT-025",
+      "to_id": "AYT-FIZ-003",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Hız ve ivme, konumun türevi olarak yorumlanır."
+    },
+    {
+      "from_id": "AYT-MAT-032",
+      "to_id": "AYT-FIZ-007",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Değişken kuvvetin yaptığı iş, kuvvet-yol grafiğinin alanı olarak hesaplanır."
+    },
+    {
+      "from_id": "AYT-MAT-015",
+      "to_id": "AYT-KIM-020",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Ka, Kb ve pH hesapları logaritmik ölçek kullanır."
+    },
+    {
+      "from_id": "TYT-GEO-012",
+      "to_id": "AYT-FIZ-006",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Açısal yer değiştirme ve merkez açı bağıntıları dairesel hareketin temelini oluşturur."
+    },
+    {
+      "from_id": "TYT-GEO-002",
+      "to_id": "TYT-FIZ-031",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Yansıma yasası gelme ve yansıma açılarının eşitliğine dayanır."
+    },
+    {
+      "from_id": "TYT-GEO-007",
+      "to_id": "TYT-FIZ-016",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Kuvvet üçgenlerinde benzerlik oranlarıyla bileşke bulunur."
+    },
+    {
+      "from_id": "TYT-GEO-014",
+      "to_id": "TYT-FIZ-006",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Basınç hesabı P=F/A olduğundan alan hesabı gerekir."
+    },
+    {
+      "from_id": "TYT-GEO-015",
+      "to_id": "TYT-FIZ-004",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Düzgün cisimlerin hacmi prizma hacim bağıntısıyla bulunur."
+    },
+    {
+      "from_id": "TYT-GEO-017",
+      "to_id": "TYT-KIM-014",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Kapalı kaplarda gaz hacmi silindir/küre geometrisiyle hesaplanır."
+    },
+    {
+      "from_id": "AYT-GEO-015",
+      "to_id": "AYT-FIZ-001",
+      "relation_type": "ortak_kavram",
+      "aciklama": "Vektör toplama ve bileşen ayrıştırma her iki derste aynı matematiksel dille ele alınır."
+    },
+    {
+      "from_id": "AYT-GEO-022",
+      "to_id": "AYT-FIZ-004",
+      "relation_type": "arac_gerekli",
+      "aciklama": "Eğik atışta menzil ve yükseklik üçgen trigonometrisiyle çözülür."
+    },
+    {
+      "from_id": "TYT-FIZ-010",
+      "to_id": "TYT-KIM-013",
+      "relation_type": "ortak_kavram",
+      "aciklama": "Isı alışverişi ve gizli ısı kavramları fizik ve kimyada ortak kullanılır."
+    },
+    {
+      "from_id": "TYT-FIZ-006",
+      "to_id": "TYT-KIM-014",
+      "relation_type": "ortak_kavram",
+      "aciklama": "Gaz basıncı, basınç kavramının kimya tarafındaki uygulamasıdır."
+    },
+    {
+      "from_id": "TYT-FIZ-024",
+      "to_id": "TYT-KIM-008",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "İyonik bağ, zıt yükler arasındaki elektrostatik çekimle açıklanır."
+    },
+    {
+      "from_id": "TYT-FIZ-028",
+      "to_id": "AYT-BIY-008",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Sesin duyulması dalga frekansı ve genliğiyle ilişkilidir."
+    },
+    {
+      "from_id": "TYT-FIZ-031",
+      "to_id": "AYT-BIY-007",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Görme olayı ışığın kırılması ve odaklanmasıyla açıklanır."
+    },
+    {
+      "from_id": "TYT-FIZ-026",
+      "to_id": "AYT-BIY-001",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Aksiyon potansiyeli zar potansiyeli ve iyon akışıyla açıklanır."
+    },
+    {
+      "from_id": "AYT-FIZ-031",
+      "to_id": "AYT-KIM-001",
+      "relation_type": "ortak_kavram",
+      "aciklama": "Atomun enerji seviyeleri ve spektrumlar iki dersin ortak konusudur."
+    },
+    {
+      "from_id": "TYT-KIM-005",
+      "to_id": "AYT-FIZ-032",
+      "relation_type": "on_kosul",
+      "aciklama": "Radyoaktif bozunma, atom çekirdeği ve tanecik yapısı bilgisine dayanır."
+    },
+    {
+      "from_id": "TYT-KIM-009",
+      "to_id": "TYT-BIY-006",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Peptit bağı kovalent bir bağdır; protein yapısı bağ bilgisiyle açıklanır."
+    },
+    {
+      "from_id": "TYT-KIM-011",
+      "to_id": "TYT-BIY-003",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Suyun kohezyon ve yüzey gerilimi hidrojen bağlarıyla açıklanır."
+    },
+    {
+      "from_id": "TYT-KIM-021",
+      "to_id": "TYT-BIY-009",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Ozmoz ve difüzyon derişim farkı kavramına dayanır."
+    },
+    {
+      "from_id": "TYT-KIM-024",
+      "to_id": "TYT-BIY-007",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Enzimlerin optimum pH'da çalışması pH kavramıyla açıklanır."
+    },
+    {
+      "from_id": "TYT-KIM-015",
+      "to_id": "AYT-BIY-033",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Fotosentez denklemi kütle korunumu ve stokiyometri ile denkleştirilir."
+    },
+    {
+      "from_id": "TYT-KIM-016",
+      "to_id": "AYT-KIM-006",
+      "relation_type": "on_kosul",
+      "aciklama": "İdeal gaz denklemi mol sayısı kavramı olmadan kullanılamaz."
+    },
+    {
+      "from_id": "AYT-KIM-024",
+      "to_id": "AYT-BIY-027",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Nükleotitlerdeki karbon iskeleti ve bağ geometrisi hibritleşme ile açıklanır."
+    },
+    {
+      "from_id": "AYT-KIM-028",
+      "to_id": "AYT-BIY-033",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Calvin döngüsündeki karbon fiksasyonu organik kimya bilgisiyle anlaşılır."
+    },
+    {
+      "from_id": "AYT-KIM-012",
+      "to_id": "AYT-BIY-033",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Fotosentez endotermik, solunum ekzotermik süreçlerdir."
+    },
+    {
+      "from_id": "AYT-KIM-020",
+      "to_id": "AYT-BIY-021",
+      "relation_type": "kavramsal_destek",
+      "aciklama": "Kan pH'ının düzenlenmesi tampon sistemler ve asit-baz dengesiyle açıklanır."
+    }
+  ]
+}

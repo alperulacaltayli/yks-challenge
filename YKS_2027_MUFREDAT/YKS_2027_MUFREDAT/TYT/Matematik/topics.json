@@ -1,0 +1,1701 @@
+[
+  {
+    "id": "TYT-MAT-001",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Temel Kavramlar",
+    "topic": "Temel Kavramlar",
+    "subtopic": "Sayı kümeleri ve temel kavramlar",
+    "learning_order": 1,
+    "prerequisites": [],
+    "next_topics": [
+      "TYT-MAT-002",
+      "TYT-MAT-004"
+    ],
+    "learning_objectives": [
+      "verilen bir sayının hangi sayı kümesine ait olduğunu belirler",
+      "işlem önceliğine uygun aritmetik hesap yapar"
+    ],
+    "required_skills": [
+      "sayı kümelerini birbirinden ayırma",
+      "işlem önceliğini uygulama"
+    ],
+    "formulas": [
+      "N ⊂ Z ⊂ Q ⊂ R"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Sayı kümeleri ve temel kavramlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen bir sayının hangi sayı kümesine ait olduğunu belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-002",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Temel Kavramlar",
+    "topic": "Temel Kavramlar",
+    "subtopic": "Sayı basamakları ve çözümleme",
+    "learning_order": 2,
+    "prerequisites": [
+      "TYT-MAT-001"
+    ],
+    "next_topics": [
+      "TYT-MAT-003",
+      "TYT-MAT-004"
+    ],
+    "learning_objectives": [
+      "iki basamaklı bir sayıyı 10a+b biçiminde yazar",
+      "basamak değiştirme sorularında denklem kurar"
+    ],
+    "required_skills": [
+      "sayıyı basamaklarına göre çözümleme",
+      "basamaklı sayılarla denklem kurma"
+    ],
+    "formulas": [
+      "ab = 10a + b",
+      "abc = 100a + 10b + c"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Sayı basamakları ve çözümleme konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki basamaklı bir sayıyı 10a+b biçiminde yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-003",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Temel Kavramlar",
+    "topic": "Temel Kavramlar",
+    "subtopic": "Bölme ve bölünebilme kuralları",
+    "learning_order": 3,
+    "prerequisites": [
+      "TYT-MAT-002"
+    ],
+    "next_topics": [
+      "TYT-MAT-004"
+    ],
+    "learning_objectives": [
+      "bir sayının verilen bölenlerle bölümünden kalanı bulur",
+      "bölünebilme kurallarıyla bilinmeyen rakamı belirler"
+    ],
+    "required_skills": [
+      "kalanlı bölme bağıntısını kullanma",
+      "2, 3, 4, 5, 6, 8, 9, 10, 11 ile bölünebilmeyi uygulama"
+    ],
+    "formulas": [
+      "Bölünen = Bölen × Bölüm + Kalan",
+      "0 ≤ Kalan < Bölen"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Bölme ve bölünebilme kuralları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir sayının verilen bölenlerle bölümünden kalanı bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-004",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Temel Kavramlar",
+    "topic": "Temel Kavramlar",
+    "subtopic": "EBOB ve EKOK",
+    "learning_order": 4,
+    "prerequisites": [
+      "TYT-MAT-001",
+      "TYT-MAT-002",
+      "TYT-MAT-003"
+    ],
+    "next_topics": [
+      "TYT-MAT-005"
+    ],
+    "learning_objectives": [
+      "iki sayının EBOB ve EKOK değerlerini hesaplar",
+      "paylaştırma ve birleştirme problemlerini çözer"
+    ],
+    "required_skills": [
+      "asal çarpanlara ayırma",
+      "EBOB-EKOK problemlerini modelleme"
+    ],
+    "formulas": [
+      "EBOB(a,b) × EKOK(a,b) = a × b"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "EBOB ve EKOK konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki sayının EBOB ve EKOK değerlerini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-005",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Temel Kavramlar",
+    "topic": "Temel Kavramlar",
+    "subtopic": "Rasyonel sayılar ve ondalık gösterim",
+    "learning_order": 5,
+    "prerequisites": [
+      "TYT-MAT-004"
+    ],
+    "next_topics": [
+      "TYT-MAT-006",
+      "TYT-MAT-021",
+      "TYT-MAT-023"
+    ],
+    "learning_objectives": [
+      "rasyonel sayılarla işlem yapar",
+      "devirli ondalık sayıyı kesir olarak yazar"
+    ],
+    "required_skills": [
+      "kesirlerle dört işlem",
+      "devirli ondalığı kesre çevirme"
+    ],
+    "formulas": [
+      "a/b + c/d = (ad+bc)/bd"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Rasyonel sayılar ve ondalık gösterim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Rasyonel sayılarla işlem yapar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-006",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Üslü ve Köklü Sayılar",
+    "topic": "Üslü ve Köklü Sayılar",
+    "subtopic": "Üslü sayılar ve özellikleri",
+    "learning_order": 6,
+    "prerequisites": [
+      "TYT-MAT-005"
+    ],
+    "next_topics": [
+      "TYT-MAT-007"
+    ],
+    "learning_objectives": [
+      "üslü ifadelerle işlem yapar",
+      "üslü denklemlerde tabanı eşitleyerek çözer"
+    ],
+    "required_skills": [
+      "üs kurallarını uygulama",
+      "üslü ifadeleri sadeleştirme"
+    ],
+    "formulas": [
+      "a^m · a^n = a^(m+n)",
+      "a^0 = 1",
+      "a^(-n) = 1/a^n"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Üslü sayılar ve özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Üslü ifadelerle işlem yapar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-007",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Üslü ve Köklü Sayılar",
+    "topic": "Üslü ve Köklü Sayılar",
+    "subtopic": "Köklü sayılar ve özellikleri",
+    "learning_order": 7,
+    "prerequisites": [
+      "TYT-MAT-006"
+    ],
+    "next_topics": [
+      "TYT-MAT-008"
+    ],
+    "learning_objectives": [
+      "köklü ifadeleri toplar ve çarpar",
+      "eşlenikle paydayı rasyonelleştirir"
+    ],
+    "required_skills": [
+      "köklü ifadeleri sadeleştirme",
+      "paydayı kökten kurtarma"
+    ],
+    "formulas": [
+      "√(a·b) = √a·√b",
+      "√(a²) = |a|",
+      "1/√a = √a/a"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Köklü sayılar ve özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Köklü ifadeleri toplar ve çarpar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-008",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Üslü ve Köklü Sayılar",
+    "topic": "Üslü ve Köklü Sayılar",
+    "subtopic": "Üslü-köklü denklemler ve sıralama",
+    "learning_order": 8,
+    "prerequisites": [
+      "TYT-MAT-007"
+    ],
+    "next_topics": [
+      "TYT-MAT-009"
+    ],
+    "learning_objectives": [
+      "köklü denklemleri çözer ve sağlamasını yapar",
+      "üslü ifadeleri karşılaştırır"
+    ],
+    "required_skills": [
+      "kök ve üs içeren denklem çözme",
+      "ifadeleri büyüklük sırasına koyma"
+    ],
+    "formulas": [
+      "x^(1/n) = ⁿ√x"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Üslü-köklü denklemler ve sıralama konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Köklü denklemleri çözer ve sağlamasını yapar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-009",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Üslü ve Köklü Sayılar",
+    "topic": "Üslü ve Köklü Sayılar",
+    "subtopic": "Bilimsel gösterim ve çok büyük/küçük sayılar",
+    "learning_order": 9,
+    "prerequisites": [
+      "TYT-MAT-008"
+    ],
+    "next_topics": [
+      "TYT-MAT-010"
+    ],
+    "learning_objectives": [
+      "çok büyük ve çok küçük sayıları bilimsel gösterimle yazar"
+    ],
+    "required_skills": [
+      "sayıyı bilimsel gösterime çevirme",
+      "büyüklük mertebesi tahmin etme"
+    ],
+    "formulas": [
+      "a × 10^n, 1 ≤ a < 10"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Bilimsel gösterim ve çok büyük/küçük sayılar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Çok büyük ve çok küçük sayıları bilimsel gösterimle yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-010",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Çarpanlara Ayırma ve Özdeşlikler",
+    "topic": "Çarpanlara Ayırma ve Özdeşlikler",
+    "subtopic": "Özdeşlikler",
+    "learning_order": 10,
+    "prerequisites": [
+      "TYT-MAT-009"
+    ],
+    "next_topics": [
+      "TYT-MAT-011"
+    ],
+    "learning_objectives": [
+      "verilen ifadeyi özdeşlik yardımıyla açıp sadeleştirir"
+    ],
+    "required_skills": [
+      "özdeşlikleri tanıma ve uygulama"
+    ],
+    "formulas": [
+      "(a+b)² = a²+2ab+b²",
+      "a²-b² = (a-b)(a+b)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Özdeşlikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen ifadeyi özdeşlik yardımıyla açıp sadeleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-011",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Çarpanlara Ayırma ve Özdeşlikler",
+    "topic": "Çarpanlara Ayırma ve Özdeşlikler",
+    "subtopic": "Çarpanlara ayırma yöntemleri",
+    "learning_order": 11,
+    "prerequisites": [
+      "TYT-MAT-010"
+    ],
+    "next_topics": [
+      "TYT-MAT-012"
+    ],
+    "learning_objectives": [
+      "polinom biçimindeki ifadeyi çarpanlarına ayırır"
+    ],
+    "required_skills": [
+      "ortak paranteze alma",
+      "gruplayarak çarpanlara ayırma"
+    ],
+    "formulas": [
+      "ax²+bx+c = a(x-r1)(x-r2)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Çarpanlara ayırma yöntemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Polinom biçimindeki ifadeyi çarpanlarına ayırır.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-012",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Çarpanlara Ayırma ve Özdeşlikler",
+    "topic": "Çarpanlara Ayırma ve Özdeşlikler",
+    "subtopic": "Sadeleştirme ve oran",
+    "learning_order": 12,
+    "prerequisites": [
+      "TYT-MAT-011"
+    ],
+    "next_topics": [
+      "TYT-MAT-013",
+      "TYT-MAT-020",
+      "TYT-MAT-022",
+      "TYT-MAT-024"
+    ],
+    "learning_objectives": [
+      "pay ve paydası çarpanlarına ayrılabilen kesirleri sadeleştirir"
+    ],
+    "required_skills": [
+      "cebirsel kesirleri sadeleştirme"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Sadeleştirme ve oran konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Pay ve paydası çarpanlarına ayrılabilen kesirleri sadeleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-013",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Birinci Dereceden Denklemler",
+    "topic": "Birinci Dereceden Denklemler",
+    "subtopic": "Bir bilinmeyenli denklemler",
+    "learning_order": 13,
+    "prerequisites": [
+      "TYT-MAT-012"
+    ],
+    "next_topics": [
+      "TYT-MAT-014",
+      "TYT-MAT-036"
+    ],
+    "learning_objectives": [
+      "birinci dereceden denklemi çözer",
+      "sözel ifadeyi denkleme dönüştürür"
+    ],
+    "required_skills": [
+      "denklem kurma ve çözme",
+      "çözümü kontrol etme"
+    ],
+    "formulas": [
+      "ax + b = 0 → x = -b/a"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Bir bilinmeyenli denklemler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Birinci dereceden denklemi çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-014",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Birinci Dereceden Denklemler",
+    "topic": "Birinci Dereceden Denklemler",
+    "subtopic": "İki bilinmeyenli denklem sistemleri",
+    "learning_order": 14,
+    "prerequisites": [
+      "TYT-MAT-013"
+    ],
+    "next_topics": [
+      "TYT-MAT-015"
+    ],
+    "learning_objectives": [
+      "iki bilinmeyenli sistemi çözer",
+      "sistemin çözümünü geometrik olarak yorumlar"
+    ],
+    "required_skills": [
+      "yok etme ve yerine koyma yöntemlerini kullanma"
+    ],
+    "formulas": [
+      "a₁x+b₁y=c₁ ; a₂x+b₂y=c₂"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "İki bilinmeyenli denklem sistemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki bilinmeyenli sistemi çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-015",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Birinci Dereceden Denklemler",
+    "topic": "Birinci Dereceden Denklemler",
+    "subtopic": "Mutlak değer",
+    "learning_order": 15,
+    "prerequisites": [
+      "TYT-MAT-014"
+    ],
+    "next_topics": [
+      "TYT-MAT-016"
+    ],
+    "learning_objectives": [
+      "mutlak değerli ifadeleri sadeleştirir",
+      "mutlak değerli denklemin çözüm kümesini bulur"
+    ],
+    "required_skills": [
+      "mutlak değerin özelliklerini kullanma",
+      "mutlak değerli denklem çözme"
+    ],
+    "formulas": [
+      "|a| = a (a≥0), |a| = -a (a<0)",
+      "|x| = a → x = a veya x = -a"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Mutlak değer konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Mutlak değerli ifadeleri sadeleştirir.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-016",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Basit Eşitsizlikler",
+    "topic": "Basit Eşitsizlikler",
+    "subtopic": "Birinci dereceden eşitsizlikler",
+    "learning_order": 16,
+    "prerequisites": [
+      "TYT-MAT-015"
+    ],
+    "next_topics": [
+      "TYT-MAT-017",
+      "TYT-MAT-019",
+      "TYT-MAT-020",
+      "TYT-MAT-021",
+      "TYT-MAT-023",
+      "TYT-MAT-024",
+      "TYT-MAT-025"
+    ],
+    "learning_objectives": [
+      "birinci dereceden eşitsizliği çözer",
+      "çözüm kümesini aralık olarak yazar"
+    ],
+    "required_skills": [
+      "eşitsizlik çözme",
+      "sayı doğrusunda gösterme"
+    ],
+    "formulas": [
+      "a < b ise a+c < b+c",
+      "a < b ve c < 0 ise ac > bc"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Birinci dereceden eşitsizlikler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Birinci dereceden eşitsizliği çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-017",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Basit Eşitsizlikler",
+    "topic": "Basit Eşitsizlikler",
+    "subtopic": "Aralık gösterimi ve sıralama",
+    "learning_order": 17,
+    "prerequisites": [
+      "TYT-MAT-016"
+    ],
+    "next_topics": [
+      "TYT-MAT-018"
+    ],
+    "learning_objectives": [
+      "eşitsizlik çözümünü [a,b) gibi aralıkla ifade eder"
+    ],
+    "required_skills": [
+      "aralıkları birleştirme",
+      "değişkenin alabileceği değerleri sınırlama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Aralık gösterimi ve sıralama konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Eşitsizlik çözümünü [a,b) gibi aralıkla ifade eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-018",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Oran-Orantı",
+    "topic": "Oran-Orantı",
+    "subtopic": "Oran ve orantı",
+    "learning_order": 18,
+    "prerequisites": [
+      "TYT-MAT-017"
+    ],
+    "next_topics": [
+      "TYT-MAT-019"
+    ],
+    "learning_objectives": [
+      "verilen nicelikler arasında oran kurar",
+      "orantı sabitini hesaplar"
+    ],
+    "required_skills": [
+      "oran kurma",
+      "orantı sabitini bulma"
+    ],
+    "formulas": [
+      "a/b = c/d → ad = bc"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Oran ve orantı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen nicelikler arasında oran kurar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-019",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Oran-Orantı",
+    "topic": "Oran-Orantı",
+    "subtopic": "Doğru ve ters orantı",
+    "learning_order": 19,
+    "prerequisites": [
+      "TYT-MAT-016",
+      "TYT-MAT-018"
+    ],
+    "next_topics": [
+      "TYT-MAT-020"
+    ],
+    "learning_objectives": [
+      "problemin doğru mu ters mi orantı olduğunu ayırt eder"
+    ],
+    "required_skills": [
+      "orantı türünü belirleme",
+      "bileşik orantı problemlerini çözme"
+    ],
+    "formulas": [
+      "doğru: y = kx",
+      "ters: y = k/x"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Doğru ve ters orantı konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Problemin doğru mu ters mi orantı olduğunu ayırt eder.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-020",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "Sayı problemleri",
+    "learning_order": 20,
+    "prerequisites": [
+      "TYT-MAT-012",
+      "TYT-MAT-016",
+      "TYT-MAT-019"
+    ],
+    "next_topics": [
+      "TYT-MAT-021"
+    ],
+    "learning_objectives": [
+      "sayı problemlerinde denklem kurup çözer"
+    ],
+    "required_skills": [
+      "sözel problemi matematik diline çevirme"
+    ],
+    "formulas": [],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Sayı problemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sayı problemlerinde denklem kurup çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-021",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "Kesir problemleri",
+    "learning_order": 21,
+    "prerequisites": [
+      "TYT-MAT-005",
+      "TYT-MAT-016",
+      "TYT-MAT-020"
+    ],
+    "next_topics": [
+      "TYT-MAT-022"
+    ],
+    "learning_objectives": [
+      "bir bütünün kesirlerini adım adım hesaplar"
+    ],
+    "required_skills": [
+      "kesirli ifadelerle model kurma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Kesir problemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir bütünün kesirlerini adım adım hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-022",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "Yaş problemleri",
+    "learning_order": 22,
+    "prerequisites": [
+      "TYT-MAT-012",
+      "TYT-MAT-021"
+    ],
+    "next_topics": [
+      "TYT-MAT-023"
+    ],
+    "learning_objectives": [
+      "geçmiş ve gelecek yaş problemlerini çözer"
+    ],
+    "required_skills": [
+      "zaman değişimini denkleme yansıtma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Yaş problemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Geçmiş ve gelecek yaş problemlerini çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-023",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "İşçi ve havuz problemleri",
+    "learning_order": 23,
+    "prerequisites": [
+      "TYT-MAT-005",
+      "TYT-MAT-016",
+      "TYT-MAT-022"
+    ],
+    "next_topics": [
+      "TYT-MAT-024"
+    ],
+    "learning_objectives": [
+      "birlikte çalışan işçilerin bitirme süresini hesaplar"
+    ],
+    "required_skills": [
+      "iş oranı kurma"
+    ],
+    "formulas": [
+      "1/t = 1/t₁ + 1/t₂"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "İşçi ve havuz problemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Birlikte çalışan işçilerin bitirme süresini hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-024",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "Hareket problemleri",
+    "learning_order": 24,
+    "prerequisites": [
+      "TYT-MAT-012",
+      "TYT-MAT-016",
+      "TYT-MAT-023"
+    ],
+    "next_topics": [
+      "TYT-MAT-025"
+    ],
+    "learning_objectives": [
+      "iki hareketlinin karşılaşma ve yetişme problemlerini çözer"
+    ],
+    "required_skills": [
+      "hareket denklemi kurma",
+      "karşılaşma ve yetişme çözümlemesi"
+    ],
+    "formulas": [
+      "yol = hız × zaman"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Hareket problemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki hareketlinin karşılaşma ve yetişme problemlerini çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-025",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "Yüzde, kâr-zarar problemleri",
+    "learning_order": 25,
+    "prerequisites": [
+      "TYT-MAT-016",
+      "TYT-MAT-024"
+    ],
+    "next_topics": [
+      "TYT-MAT-026"
+    ],
+    "learning_objectives": [
+      "indirim, zam ve kâr-zarar hesaplarını yapar"
+    ],
+    "required_skills": [
+      "yüzde hesabı",
+      "kâr-zarar oranı kurma"
+    ],
+    "formulas": [
+      "kâr = satış - maliyet",
+      "%kâr = (kâr/maliyet)×100"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Yüzde, kâr-zarar problemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İndirim, zam ve kâr-zarar hesaplarını yapar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-026",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "Grafik ve tablo problemleri",
+    "learning_order": 26,
+    "prerequisites": [
+      "TYT-MAT-025"
+    ],
+    "next_topics": [
+      "TYT-MAT-027"
+    ],
+    "learning_objectives": [
+      "grafik ve tablodaki verileri kullanarak problem çözer"
+    ],
+    "required_skills": [
+      "grafikten veri okuma",
+      "tabloyu yorumlama"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Grafik ve tablo problemleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Grafik ve tablodaki verileri kullanarak problem çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-027",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Problemler",
+    "topic": "Problemler",
+    "subtopic": "Rutin olmayan problemler",
+    "learning_order": 27,
+    "prerequisites": [
+      "TYT-MAT-026"
+    ],
+    "next_topics": [
+      "TYT-MAT-028"
+    ],
+    "learning_objectives": [
+      "daha önce görmediği bir problemi mantıksal adımlarla çözer"
+    ],
+    "required_skills": [
+      "alışılmadık problemi parçalara ayırma"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "5 saat",
+    "completion_criteria": [
+      "Rutin olmayan problemler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Daha önce görmediği bir problemi mantıksal adımlarla çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-028",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Kümeler",
+    "topic": "Kümeler",
+    "subtopic": "Kümelerde temel kavramlar",
+    "learning_order": 28,
+    "prerequisites": [
+      "TYT-MAT-027"
+    ],
+    "next_topics": [
+      "TYT-MAT-029"
+    ],
+    "learning_objectives": [
+      "bir kümenin alt küme sayısını hesaplar"
+    ],
+    "required_skills": [
+      "kümeyi liste ve ortak özellik yöntemiyle yazma",
+      "alt küme sayısını bulma"
+    ],
+    "formulas": [
+      "n elemanlı kümenin alt küme sayısı = 2^n"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Kümelerde temel kavramlar konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir kümenin alt küme sayısını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-029",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Kümeler",
+    "topic": "Kümeler",
+    "subtopic": "Kümelerde işlemler",
+    "learning_order": 29,
+    "prerequisites": [
+      "TYT-MAT-028"
+    ],
+    "next_topics": [
+      "TYT-MAT-030"
+    ],
+    "learning_objectives": [
+      "kümelerde birleşim, kesişim ve fark işlemlerini yapar"
+    ],
+    "required_skills": [
+      "Venn şeması üzerinde işlem yapma"
+    ],
+    "formulas": [
+      "s(A∪B) = s(A)+s(B)-s(A∩B)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kümelerde işlemler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Kümelerde birleşim, kesişim ve fark işlemlerini yapar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-030",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Kümeler",
+    "topic": "Kümeler",
+    "subtopic": "Kümelerle problemler",
+    "learning_order": 30,
+    "prerequisites": [
+      "TYT-MAT-029"
+    ],
+    "next_topics": [
+      "TYT-MAT-031"
+    ],
+    "learning_objectives": [
+      "iki veya üç küme içeren sözel problemleri çözer"
+    ],
+    "required_skills": [
+      "küme problemlerini Venn şemasıyla modelleme"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kümelerle problemler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İki veya üç küme içeren sözel problemleri çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-031",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Fonksiyonlar",
+    "topic": "Fonksiyonlar",
+    "subtopic": "Fonksiyon kavramı ve gösterim",
+    "learning_order": 31,
+    "prerequisites": [
+      "TYT-MAT-030"
+    ],
+    "next_topics": [
+      "TYT-MAT-032",
+      "TYT-MAT-036"
+    ],
+    "learning_objectives": [
+      "bir bağıntının fonksiyon olup olmadığını belirler",
+      "f(a) değerini hesaplar"
+    ],
+    "required_skills": [
+      "fonksiyonun tanım kümesini belirleme",
+      "fonksiyon değeri hesaplama"
+    ],
+    "formulas": [
+      "f: A → B, x ↦ f(x)"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Fonksiyon kavramı ve gösterim konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bir bağıntının fonksiyon olup olmadığını belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-032",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Fonksiyonlar",
+    "topic": "Fonksiyonlar",
+    "subtopic": "Fonksiyon çeşitleri ve grafikleri",
+    "learning_order": 32,
+    "prerequisites": [
+      "TYT-MAT-031"
+    ],
+    "next_topics": [
+      "TYT-MAT-033",
+      "TYT-MAT-035"
+    ],
+    "learning_objectives": [
+      "doğrusal fonksiyonun grafiğini çizer"
+    ],
+    "required_skills": [
+      "fonksiyon grafiği çizme",
+      "grafikten özellik okuma"
+    ],
+    "formulas": [
+      "f(x) = ax + b"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Fonksiyon çeşitleri ve grafikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Doğrusal fonksiyonun grafiğini çizer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-033",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Fonksiyonlar",
+    "topic": "Fonksiyonlar",
+    "subtopic": "Bileşke ve ters fonksiyon",
+    "learning_order": 33,
+    "prerequisites": [
+      "TYT-MAT-032"
+    ],
+    "next_topics": [
+      "TYT-MAT-034"
+    ],
+    "learning_objectives": [
+      "bileşke fonksiyonun kuralını yazar",
+      "bire bir örten fonksiyonun tersini bulur"
+    ],
+    "required_skills": [
+      "bileşke hesaplama",
+      "ters fonksiyon bulma"
+    ],
+    "formulas": [
+      "(f∘g)(x) = f(g(x))",
+      "(f⁻¹)⁻¹ = f"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Bileşke ve ters fonksiyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bileşke fonksiyonun kuralını yazar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-034",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Polinomlar",
+    "topic": "Polinomlar",
+    "subtopic": "Polinom tanımı ve işlemler",
+    "learning_order": 34,
+    "prerequisites": [
+      "TYT-MAT-033"
+    ],
+    "next_topics": [
+      "TYT-MAT-035"
+    ],
+    "learning_objectives": [
+      "polinomun derecesini ve katsayılarını belirler"
+    ],
+    "required_skills": [
+      "polinomlarda toplama, çıkarma, çarpma"
+    ],
+    "formulas": [
+      "P(x) = aₙxⁿ + ... + a₀"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Polinom tanımı ve işlemler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Polinomun derecesini ve katsayılarını belirler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-035",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Polinomlar",
+    "topic": "Polinomlar",
+    "subtopic": "Polinomlarda bölme ve kalan",
+    "learning_order": 35,
+    "prerequisites": [
+      "TYT-MAT-032",
+      "TYT-MAT-034"
+    ],
+    "next_topics": [
+      "TYT-MAT-036"
+    ],
+    "learning_objectives": [
+      "polinomu bir polinoma böler",
+      "kalanı kalan teoremiyle bulur"
+    ],
+    "required_skills": [
+      "polinom bölmesi yapma",
+      "kalan teoremini uygulama"
+    ],
+    "formulas": [
+      "P(x) = B(x)·Q(x) + K(x)",
+      "P(a) = kalan (x-a ile bölümde)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "zor",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Polinomlarda bölme ve kalan konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Polinomu bir polinoma böler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-036",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "İkinci Dereceden Denklemler",
+    "topic": "İkinci Dereceden Denklemler",
+    "subtopic": "İkinci dereceden denklemler",
+    "learning_order": 36,
+    "prerequisites": [
+      "TYT-MAT-013",
+      "TYT-MAT-031",
+      "TYT-MAT-035"
+    ],
+    "next_topics": [
+      "TYT-MAT-037"
+    ],
+    "learning_objectives": [
+      "ikinci dereceden denklemi çözer",
+      "köklerin varlığını diskriminantla belirler"
+    ],
+    "required_skills": [
+      "çarpanlara ayırarak çözme",
+      "formülle çözme"
+    ],
+    "formulas": [
+      "ax²+bx+c=0",
+      "x = (-b ± √(b²-4ac)) / 2a"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "İkinci dereceden denklemler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "İkinci dereceden denklemi çözer.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-037",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "İkinci Dereceden Denklemler",
+    "topic": "İkinci Dereceden Denklemler",
+    "subtopic": "Diskriminant ve kökler",
+    "learning_order": 37,
+    "prerequisites": [
+      "TYT-MAT-036"
+    ],
+    "next_topics": [
+      "TYT-MAT-038"
+    ],
+    "learning_objectives": [
+      "diskriminantın işaretine göre kök sayısını söyler"
+    ],
+    "required_skills": [
+      "diskriminant yorumlama",
+      "kök-katsayı ilişkisi kurma"
+    ],
+    "formulas": [
+      "Δ = b²-4ac",
+      "x₁+x₂ = -b/a",
+      "x₁·x₂ = c/a"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Diskriminant ve kökler konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Diskriminantın işaretine göre kök sayısını söyler.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-038",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "İkinci Dereceden Denklemler",
+    "topic": "İkinci Dereceden Denklemler",
+    "subtopic": "Parabolün temel özellikleri",
+    "learning_order": 38,
+    "prerequisites": [
+      "TYT-MAT-037"
+    ],
+    "next_topics": [
+      "TYT-MAT-039"
+    ],
+    "learning_objectives": [
+      "parabolün tepe noktasını ve eksenini bulur"
+    ],
+    "required_skills": [
+      "parabol grafiğini çizme"
+    ],
+    "formulas": [
+      "tepe noktası x = -b/2a"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Parabolün temel özellikleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Parabolün tepe noktasını ve eksenini bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-039",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Permütasyon-Kombinasyon-Olasılık",
+    "topic": "Permütasyon-Kombinasyon-Olasılık",
+    "subtopic": "Saymanın temel ilkeleri",
+    "learning_order": 39,
+    "prerequisites": [
+      "TYT-MAT-038"
+    ],
+    "next_topics": [
+      "TYT-MAT-040"
+    ],
+    "learning_objectives": [
+      "bağımsız seçimlerde çarpma kuralını uygular"
+    ],
+    "required_skills": [
+      "sayma problemlerini modelleme"
+    ],
+    "formulas": [],
+    "importance": "yuksek",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Saymanın temel ilkeleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Bağımsız seçimlerde çarpma kuralını uygular.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-040",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Permütasyon-Kombinasyon-Olasılık",
+    "topic": "Permütasyon-Kombinasyon-Olasılık",
+    "subtopic": "Permütasyon",
+    "learning_order": 40,
+    "prerequisites": [
+      "TYT-MAT-039"
+    ],
+    "next_topics": [
+      "TYT-MAT-041"
+    ],
+    "learning_objectives": [
+      "verilen nesnelerin farklı sıralanış sayısını hesaplar"
+    ],
+    "required_skills": [
+      "sıralama sayısını hesaplama"
+    ],
+    "formulas": [
+      "P(n,r) = n!/(n-r)!"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Permütasyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Verilen nesnelerin farklı sıralanış sayısını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-041",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Permütasyon-Kombinasyon-Olasılık",
+    "topic": "Permütasyon-Kombinasyon-Olasılık",
+    "subtopic": "Kombinasyon",
+    "learning_order": 41,
+    "prerequisites": [
+      "TYT-MAT-040"
+    ],
+    "next_topics": [
+      "TYT-MAT-042"
+    ],
+    "learning_objectives": [
+      "sırasız seçim sayısını hesaplar"
+    ],
+    "required_skills": [
+      "seçme sayısını hesaplama",
+      "permütasyon ile kombinasyonu ayırma"
+    ],
+    "formulas": [
+      "C(n,r) = n!/(r!(n-r)!)"
+    ],
+    "importance": "yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "3 saat",
+    "completion_criteria": [
+      "Kombinasyon konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Sırasız seçim sayısını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-042",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Permütasyon-Kombinasyon-Olasılık",
+    "topic": "Permütasyon-Kombinasyon-Olasılık",
+    "subtopic": "Olasılık temel kavramları",
+    "learning_order": 42,
+    "prerequisites": [
+      "TYT-MAT-041"
+    ],
+    "next_topics": [
+      "TYT-MAT-043"
+    ],
+    "learning_objectives": [
+      "basit olayların olasılığını hesaplar"
+    ],
+    "required_skills": [
+      "olasılık hesaplama",
+      "birbirini dışlayan olayları ayırma"
+    ],
+    "formulas": [
+      "P(A) = istenen durum / tüm durumlar"
+    ],
+    "importance": "cok_yuksek",
+    "estimated_difficulty": "orta",
+    "estimated_learning_time": "4 saat",
+    "completion_criteria": [
+      "Olasılık temel kavramları konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Basit olayların olasılığını hesaplar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-043",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Veri ve İstatistik",
+    "topic": "Veri ve İstatistik",
+    "subtopic": "Merkezi eğilim ölçüleri",
+    "learning_order": 43,
+    "prerequisites": [
+      "TYT-MAT-042"
+    ],
+    "next_topics": [
+      "TYT-MAT-044"
+    ],
+    "learning_objectives": [
+      "veri grubunun ortalama, medyan ve modunu bulur"
+    ],
+    "required_skills": [
+      "merkezi eğilim ölçülerini hesaplama"
+    ],
+    "formulas": [
+      "ortalama = toplam / veri sayısı"
+    ],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Merkezi eğilim ölçüleri konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Veri grubunun ortalama, medyan ve modunu bulur.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  },
+  {
+    "id": "TYT-MAT-044",
+    "course": "Matematik",
+    "exam_type": "TYT",
+    "category": "Veri ve İstatistik",
+    "topic": "Veri ve İstatistik",
+    "subtopic": "Veri grafikleri ve yorumlama",
+    "learning_order": 44,
+    "prerequisites": [
+      "TYT-MAT-043"
+    ],
+    "next_topics": [
+      "AYT-MAT-001"
+    ],
+    "learning_objectives": [
+      "veriyi uygun grafikle gösterir ve yorumlar"
+    ],
+    "required_skills": [
+      "grafikten dağılım okuma"
+    ],
+    "formulas": [],
+    "importance": "orta",
+    "estimated_difficulty": "kolay",
+    "estimated_learning_time": "2 saat",
+    "completion_criteria": [
+      "Veri grafikleri ve yorumlama konusunun temel kavramlarını kendi cümleleriyle tanımlayabilmeli.",
+      "Veriyi uygun grafikle gösterir ve yorumlar.",
+      "Konuyla ilgili karışık bir testte en az %70 doğruya ulaşabilmeli (bu eşik pedagojik bir ölçüttür, resmî istatistik değildir)."
+    ],
+    "sources": [
+      "MEB-OGM-TYT-MAT",
+      "OSYM-CIKMIS-SORULAR",
+      "MEB-TTKB-OGRETIM-PROGRAMI"
+    ]
+  }
+]

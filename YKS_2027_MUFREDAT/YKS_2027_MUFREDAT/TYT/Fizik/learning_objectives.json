@@ -1,0 +1,556 @@
+{
+  "TYT-FIZ-001": {
+    "kavramlar": [
+      "fizik",
+      "alt dallar",
+      "bilimsel yöntem",
+      "model"
+    ],
+    "beceriler": [
+      "fiziğin alt dallarını ayırt etme",
+      "bilimsel süreci açıklama"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "bir olayın hangi fizik dalıyla ilgili olduğunu söyler"
+    ]
+  },
+  "TYT-FIZ-002": {
+    "kavramlar": [
+      "temel büyüklük",
+      "türetilmiş büyüklük",
+      "SI birim sistemi",
+      "skaler-vektörel"
+    ],
+    "beceriler": [
+      "birim dönüşümü yapma",
+      "büyüklükleri sınıflandırma"
+    ],
+    "formuller_kurallar": [
+      "1 km = 1000 m",
+      "1 kg = 1000 g"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "fiziksel büyüklükleri SI birimleriyle ifade eder"
+    ]
+  },
+  "TYT-FIZ-003": {
+    "kavramlar": [
+      "kütle",
+      "hacim",
+      "eylemsizlik",
+      "esneklik",
+      "özkütle"
+    ],
+    "beceriler": [
+      "ortak ve ayırt edici özellikleri ayırma"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "maddeleri ayırt edici özelliklerine göre karşılaştırır"
+    ]
+  },
+  "TYT-FIZ-004": {
+    "kavramlar": [
+      "özkütle",
+      "düzgün-düzgünsüz cisim hacmi",
+      "karışım özkütlesi"
+    ],
+    "beceriler": [
+      "hacim hesaplama",
+      "özkütle problemi çözme"
+    ],
+    "formuller_kurallar": [
+      "d = m/V",
+      "d_karışım = (m₁+m₂)/(V₁+V₂)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "düzgün ve düzgünsüz cisimlerin özkütlesini hesaplar"
+    ]
+  },
+  "TYT-FIZ-005": {
+    "kavramlar": [
+      "dayanıklılık",
+      "yüzey gerilimi",
+      "kılcallık",
+      "adezyon-kohezyon"
+    ],
+    "beceriler": [
+      "yüzey gerilimini gözlemle açıklama"
+    ],
+    "formuller_kurallar": [
+      "dayanıklılık ∝ 1/kesit alanı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "su damlası ve kılcallık olaylarını fiziksel olarak açıklar"
+    ]
+  },
+  "TYT-FIZ-006": {
+    "kavramlar": [
+      "basınç",
+      "basınç kuvveti",
+      "katı basıncı"
+    ],
+    "beceriler": [
+      "katı basıncı hesaplama"
+    ],
+    "formuller_kurallar": [
+      "P = F/A"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "katı bir cismin zemine uyguladığı basıncı hesaplar"
+    ]
+  },
+  "TYT-FIZ-007": {
+    "kavramlar": [
+      "sıvı basıncı",
+      "Pascal ilkesi",
+      "bileşik kap",
+      "hidrolik sistem"
+    ],
+    "beceriler": [
+      "sıvı basıncını derinliğe göre hesaplama",
+      "hidrolik sistem problemi çözme"
+    ],
+    "formuller_kurallar": [
+      "P = h·d·g",
+      "F₁/A₁ = F₂/A₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sıvı basıncını ve hidrolik kaldırma kuvvetini hesaplar"
+    ]
+  },
+  "TYT-FIZ-008": {
+    "kavramlar": [
+      "kaldırma kuvveti",
+      "batan hacim",
+      "yüzme koşulu"
+    ],
+    "beceriler": [
+      "kaldırma kuvveti problemi çözme",
+      "yüzme-batma-askıda kalma durumlarını ayırma"
+    ],
+    "formuller_kurallar": [
+      "F_k = V_batan·d_sıvı·g"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "cismin yüzüp batacağını kaldırma kuvvetiyle açıklar"
+    ]
+  },
+  "TYT-FIZ-009": {
+    "kavramlar": [
+      "ısı",
+      "sıcaklık",
+      "iç enerji",
+      "termometre"
+    ],
+    "beceriler": [
+      "ısı ile sıcaklığı ayırt etme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "ısı alışverişi ile sıcaklık değişimini ayırt eder"
+    ]
+  },
+  "TYT-FIZ-010": {
+    "kavramlar": [
+      "öz ısı",
+      "ısı sığası",
+      "denge sıcaklığı"
+    ],
+    "beceriler": [
+      "ısı alışverişi denklemi kurma"
+    ],
+    "formuller_kurallar": [
+      "Q = m·c·ΔT",
+      "Q_verilen = Q_alinan"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "karışımın denge sıcaklığını hesaplar"
+    ]
+  },
+  "TYT-FIZ-011": {
+    "kavramlar": [
+      "erime",
+      "buharlaşma",
+      "gizli ısı",
+      "ısınma eğrisi"
+    ],
+    "beceriler": [
+      "hal değişimi grafiği yorumlama"
+    ],
+    "formuller_kurallar": [
+      "Q = m·L"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "hal değişimi sırasında alınan ısıyı hesaplar"
+    ]
+  },
+  "TYT-FIZ-012": {
+    "kavramlar": [
+      "iletim",
+      "konveksiyon",
+      "ışıma",
+      "boyca genleşme"
+    ],
+    "beceriler": [
+      "genleşme miktarını hesaplama"
+    ],
+    "formuller_kurallar": [
+      "ΔL = L₀·α·ΔT"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "katılarda boyca genleşmeyi hesaplar"
+    ]
+  },
+  "TYT-FIZ-013": {
+    "kavramlar": [
+      "konum",
+      "yol",
+      "yer değiştirme",
+      "sürat",
+      "hız"
+    ],
+    "beceriler": [
+      "yol ve yer değiştirmeyi ayırma"
+    ],
+    "formuller_kurallar": [
+      "yer değiştirme = son konum - ilk konum"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "bir hareketlinin yer değiştirmesini bulur"
+    ]
+  },
+  "TYT-FIZ-014": {
+    "kavramlar": [
+      "sabit hız",
+      "ortalama hız",
+      "konum-zaman grafiği"
+    ],
+    "beceriler": [
+      "sabit hızlı hareket denklemi kurma",
+      "grafik çizme"
+    ],
+    "formuller_kurallar": [
+      "x = v·t",
+      "v_ort = toplam yol / toplam zaman"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sabit hızlı hareketin konum-zaman grafiğini çizer"
+    ]
+  },
+  "TYT-FIZ-015": {
+    "kavramlar": [
+      "ivme",
+      "düzgün hızlanan-yavaşlayan",
+      "hız-zaman grafiği",
+      "serbest düşme"
+    ],
+    "beceriler": [
+      "ivmeli hareket denklemlerini kullanma",
+      "grafikten ivme ve yol bulma"
+    ],
+    "formuller_kurallar": [
+      "v = v₀ + a·t",
+      "x = v₀t + ½at²",
+      "v² = v₀² + 2ax"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "ivmeli hareketin hız ve konumunu hesaplar"
+    ]
+  },
+  "TYT-FIZ-016": {
+    "kavramlar": [
+      "kuvvet",
+      "bileşke kuvvet",
+      "dengelenmiş kuvvet"
+    ],
+    "beceriler": [
+      "kuvvetleri bileşenlerine ayırma",
+      "bileşke kuvvet bulma"
+    ],
+    "formuller_kurallar": [
+      "R = √(F₁²+F₂²+2F₁F₂cosθ)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "aynı noktaya etki eden kuvvetlerin bileşkesini bulur"
+    ]
+  },
+  "TYT-FIZ-017": {
+    "kavramlar": [
+      "eylemsizlik",
+      "F=ma",
+      "etki-tepki"
+    ],
+    "beceriler": [
+      "serbest cisim diyagramı çizme",
+      "Newton denklemi kurma"
+    ],
+    "formuller_kurallar": [
+      "F_net = m·a"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "cisimlerin ivmesini Newton yasalarıyla hesaplar"
+    ]
+  },
+  "TYT-FIZ-018": {
+    "kavramlar": [
+      "statik sürtünme",
+      "kinetik sürtünme",
+      "sürtünme katsayısı"
+    ],
+    "beceriler": [
+      "sürtünme kuvvetini hesaplama"
+    ],
+    "formuller_kurallar": [
+      "f_s ≤ k_s·N",
+      "f_k = k_k·N"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sürtünmeli yüzeyde cismin hareketini analiz eder"
+    ]
+  },
+  "TYT-FIZ-019": {
+    "kavramlar": [
+      "iş",
+      "güç",
+      "verim"
+    ],
+    "beceriler": [
+      "iş ve güç hesaplama"
+    ],
+    "formuller_kurallar": [
+      "W = F·x·cosθ",
+      "P = W/t"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "kuvvetin yaptığı işi ve gücü hesaplar"
+    ]
+  },
+  "TYT-FIZ-020": {
+    "kavramlar": [
+      "kinetik enerji",
+      "yer çekimi potansiyel enerjisi",
+      "yay potansiyel enerjisi"
+    ],
+    "beceriler": [
+      "enerji çeşitlerini hesaplama"
+    ],
+    "formuller_kurallar": [
+      "E_k = ½mv²",
+      "E_p = mgh",
+      "E_yay = ½kx²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "cismin kinetik ve potansiyel enerjisini hesaplar"
+    ]
+  },
+  "TYT-FIZ-021": {
+    "kavramlar": [
+      "enerji korunumu",
+      "mekanik enerji",
+      "enerji dönüşümü"
+    ],
+    "beceriler": [
+      "enerji korunumu denklemi kurma"
+    ],
+    "formuller_kurallar": [
+      "E_ilk = E_son",
+      "verim = yararlı enerji / toplam enerji"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sürtünmesiz sistemde enerji korunumunu uygular"
+    ]
+  },
+  "TYT-FIZ-022": {
+    "kavramlar": [
+      "momentum",
+      "itme",
+      "momentum değişimi"
+    ],
+    "beceriler": [
+      "momentum ve itme hesaplama"
+    ],
+    "formuller_kurallar": [
+      "p = m·v",
+      "İtme = F·Δt = Δp"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "cismin momentumunu ve momentum değişimini hesaplar"
+    ]
+  },
+  "TYT-FIZ-023": {
+    "kavramlar": [
+      "esnek çarpışma",
+      "esnek olmayan çarpışma",
+      "momentum korunumu"
+    ],
+    "beceriler": [
+      "çarpışma öncesi-sonrası momentum yazma"
+    ],
+    "formuller_kurallar": [
+      "m₁v₁ + m₂v₂ = m₁v₁' + m₂v₂'"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "çarpışma sonrası hızları momentum korunumuyla bulur"
+    ]
+  },
+  "TYT-FIZ-024": {
+    "kavramlar": [
+      "yük",
+      "elektriklenme",
+      "Coulomb kuvveti",
+      "iletken-yalıtkan"
+    ],
+    "beceriler": [
+      "yük korunumunu uygulama",
+      "Coulomb kuvveti hesaplama"
+    ],
+    "formuller_kurallar": [
+      "F = k·q₁q₂/r²"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "iki yük arasındaki elektriksel kuvveti hesaplar"
+    ]
+  },
+  "TYT-FIZ-025": {
+    "kavramlar": [
+      "elektrik alan",
+      "elektrik potansiyeli",
+      "alan çizgileri"
+    ],
+    "beceriler": [
+      "alan ve potansiyel hesaplama"
+    ],
+    "formuller_kurallar": [
+      "E = k·q/r²",
+      "V = k·q/r"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "noktasal yükün oluşturduğu alanı ve potansiyeli bulur"
+    ]
+  },
+  "TYT-FIZ-026": {
+    "kavramlar": [
+      "akım",
+      "gerilim",
+      "direnç",
+      "Ohm yasası"
+    ],
+    "beceriler": [
+      "akım-gerilim-direnç ilişkisini kullanma"
+    ],
+    "formuller_kurallar": [
+      "V = I·R",
+      "R = ρ·L/A"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "basit bir devrede akımı ve gerilimi hesaplar"
+    ]
+  },
+  "TYT-FIZ-027": {
+    "kavramlar": [
+      "mıknatıs kutbu",
+      "manyetik alan",
+      "manyetik alan çizgileri"
+    ],
+    "beceriler": [
+      "manyetik alan çizgilerini çizme"
+    ],
+    "formuller_kurallar": [],
+    "konu_sonunda_yapabilmeli": [
+      "mıknatısların birbirine uyguladığı kuvveti açıklar"
+    ]
+  },
+  "TYT-FIZ-028": {
+    "kavramlar": [
+      "dalga",
+      "dalga boyu",
+      "frekans",
+      "periyot",
+      "genlik"
+    ],
+    "beceriler": [
+      "dalga büyüklükleri arası ilişki kurma"
+    ],
+    "formuller_kurallar": [
+      "v = λ·f",
+      "T = 1/f"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "dalganın hızını, frekansını ve dalga boyunu hesaplar"
+    ]
+  },
+  "TYT-FIZ-029": {
+    "kavramlar": [
+      "ses",
+      "ses hızı",
+      "tını",
+      "rezonans"
+    ],
+    "beceriler": [
+      "ses olaylarını açıklama"
+    ],
+    "formuller_kurallar": [
+      "v_ses ≈ 340 m/s (havada)"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "sesin yayılması ve duyulmasını açıklar"
+    ]
+  },
+  "TYT-FIZ-030": {
+    "kavramlar": [
+      "yansıma",
+      "kırılma",
+      "odak",
+      "girişim"
+    ],
+    "beceriler": [
+      "su dalgası deneylerini yorumlama"
+    ],
+    "formuller_kurallar": [
+      "kırılma: sinθ₁/sinθ₂ = v₁/v₂"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "su dalgalarının yansıma ve kırılma davranışını açıklar"
+    ]
+  },
+  "TYT-FIZ-031": {
+    "kavramlar": [
+      "ışık",
+      "gölge",
+      "yansıma yasası",
+      "düzlem ayna",
+      "görüntü"
+    ],
+    "beceriler": [
+      "gölge ve ayna görüntüsü çizme"
+    ],
+    "formuller_kurallar": [
+      "gelme açısı = yansıma açısı"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "düzlem aynada görüntünün yerini çizer"
+    ]
+  },
+  "TYT-FIZ-032": {
+    "kavramlar": [
+      "kırılma",
+      "mercek",
+      "odak uzaklığı",
+      "renk",
+      "tam yansıma"
+    ],
+    "beceriler": [
+      "mercek görüntüsü çizme",
+      "kırılma problemi çözme"
+    ],
+    "formuller_kurallar": [
+      "n₁sinθ₁ = n₂sinθ₂",
+      "1/f = 1/a + 1/b"
+    ],
+    "konu_sonunda_yapabilmeli": [
+      "ince kenarlı ve kalın kenarlı mercekte görüntüyü bulur"
+    ]
+  }
+}
