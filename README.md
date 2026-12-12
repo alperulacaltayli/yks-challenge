@@ -1,21 +1,33 @@
-# YKS Challenge
-İki kişilik YKS 2028 konu tamamlama mücadelesi.
+# YKS Challenge — Rekabet Merkezi
 
-## İlk sürüm
-- Askerî görsel kimlik: koyu zeytin, kömür ve açık gri.
-- Notion'daki Gerçek Türk Gerçek Hedef sayfasından alınan 305 konuluk, tarihli ve ön koşullu sıra.
-- TYT / AYT, ders, durum ve metin filtreleri.
-- Konu detayları, öğrenme hedefleri, Notion kayıtları ve AYT kaynak durum dosyaları.
-- Yerel prototipte rapor kaydetme ve konu başına 1 puan.
+Çok katılımcılı YKS konu tamamlama odası.
 
-## Takvim kaynağı
-https://app.notion.com/p/432c0bac95d381b2889ad5afc8e51d69
-Başlangıç: 10 Aralık 2026. 305. konu: 10 Ekim 2027.
-Sıra, Notion kayıtlarındaki Sıra alanından alınmıştır. Tarihli konu satırı olmayan örnek görev kayıtları dışarıda bırakılmıştır.
+## Özellikler
+- Kullanıcı adı, profil rengi ve isteğe bağlı profil fotoğrafı.
+- Oda oluşturma ve davet koduyla katılma; oda başına en fazla 50 katılımcı.
+- Zoom benzeri katılımcı kartları; aktif konu, rapor bildirimi, profil ve rapor geçmişi.
+- Ana puan: her konu raporu +1. İkincil puan: her farklı PDF testi +1.
+- Sunucu tarafında konu sırası kontrolü; herkes kendi ilerlemesinden sorumlu.
+- Grup puan tablosu, ortalama ilerleme ve raporlanan çalışma süresi analizi.
+- Site içi PDF görüntüleme ve indirme.
 
-## Yayınlama
-GitHub deposunda Settings → Pages → Build and deployment → GitHub Actions seçin.
-Adres: https://alperulacaltayli.github.io/yks-challenge/
+## Supabase kurulumu
+1. Supabase projesi oluştur.
+2. SQL Editor'de önce `supabase/schema.sql`, ardından `supabase/topic_catalog.sql` dosyasını çalıştır.
+3. Authentication → Providers → Anonymous Sign-Ins özelliğini etkinleştir.
+4. Project Settings → API içinden Project URL ve anon/public key değerlerini al.
+5. `config.js` içindeki iki placeholder'ı doldur.
+6. GitHub Pages yeni commit'i otomatik yayınlar.
 
-## Senkronizasyon
-Şu an ilerleme ve raporlar yalnızca bu tarayıcıdaki localStorage alanında tutulur; iki kullanıcı arasında henüz senkronize edilmez. supabase/schema.sql iki üyeli challenge, davet kodu ve ortak rapor görünürlüğü için başlangıç şemasıdır. Supabase projesi ve istemci bağlantısı sonraki adımdır. İstemciye yalnızca anon key konur; service_role key asla eklenmez.
+Yalnızca anon/public key kullanılır. `service_role` anahtarı tarayıcıya konmaz.
+
+## PDF arşivine test ekleme
+PDF'leri `assets/pdfs/` içine koy. `data/tests.json` içindeki `tests` dizisine şu biçimde kayıt ekle:
+`{"id":"TYT-MAT-001","topic_id":"TYT-MAT-001","title":"Konu kazanım testi","pdf":"assets/pdfs/TYT-MAT-001.pdf","answer_key":"assets/pdfs/TYT-MAT-001-cevap.pdf","provider":"MEB"}`
+Cevap anahtarı yoksa `answer_key` alanını çıkar. Her test kimliği, her kullanıcıya bir kez puan kazandırır.
+
+## Yayın
+https://alperulacaltayli.github.io/yks-challenge/
+
+## Sınırlar
+Bu depo statik GitHub Pages üzerinde çalışır; çok kullanıcılı veriler Supabase'te tutulur. Supabase projesi ve anahtarları tanımlanmadan oda/hesap sistemi çalışmaz. Anonim profiller tarayıcı oturumuna bağlıdır; oturum silinirse hesap kurtarma yoktur. Bu sürüm profil kartı/rapor ekranıdır, canlı kamera veya sesli Zoom görüşmesi değildir.
