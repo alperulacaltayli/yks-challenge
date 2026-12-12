@@ -19,7 +19,7 @@ create table if not exists public.challenges(
 );
 create table if not exists public.challenge_members(
  challenge_id uuid not null references public.challenges(id) on delete cascade,
- user_id uuid not null unique references auth.users(id) on delete cascade,
+ user_id uuid not null unique references public.profiles(id) on delete cascade,
  role text not null default 'member' check(role in ('owner','member')),
  joined_at timestamptz not null default now(),
  primary key(challenge_id,user_id)
