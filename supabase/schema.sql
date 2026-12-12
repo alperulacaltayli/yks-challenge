@@ -111,7 +111,7 @@ end; $$;
 
 create or replace function public.record_test_attempt(p_challenge uuid,p_topic text,p_test_id text)
 returns boolean language plpgsql security definer set search_path=public
-as $
+as $$
 declare v_order integer; v_first integer; v_rows integer;
 begin
  if auth.uid() is null or not public.is_challenge_member(p_challenge) then raise exception 'Odaya erişim yok'; end if;
@@ -125,7 +125,7 @@ begin
  on conflict(challenge_id,user_id,test_id) do nothing;
  get diagnostics v_rows = row_count;
  return v_rows=1;
-end; $;
+end; $$;
 
 alter table public.profiles enable row level security;
 alter table public.challenges enable row level security;
