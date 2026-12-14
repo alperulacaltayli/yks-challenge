@@ -73,7 +73,7 @@ function renderQuiz(){
  const game=quizGames[0],activeGame=game||null,history=quizGames.filter(g=>g.status==="finished");
  let html='<div class="eyebrow">— ODA İÇİ AKRAN ÖĞRENMESİ</div><h1>BİLGİ <em>PASLAŞMASI</em></h1><p class="muted">Herkes bir soru hazırlar; sistem soruları iki farklı arkadaşına dağıtır. Cevaplar gizli kalır ve tüm cevaplar gönderildiğinde birlikte açıklanır.</p>';
  if(!activeGame){
-  html+='<section class="panel quiz-start"><div><small>— YENİ OYUN</small><h2>YENİ BİR BİLGİ TURU BAŞLAT</h2><p class="muted">En az 3 katılımcı gerekir. Herkes bir soru hazırlar ve bir arkadaşının gelişim ihtiyacına göre hedef belirler.</p></div><button class="btn" id="create-quiz">OYUN OLUŞTUR →</button></section>';
+  html+=members.length<3?'<section class="panel quiz-start"><div><small>— KATILIMCI GEREKLİ</small><h2>OYUNU BAŞLATMAK İÇİN EN AZ 3 KİŞİ</h2><p class="muted">Bu odada şu anda '+members.length+' kişi var. Bir kişi daha katıldığında Bilgi Paslaşması açılacak.</p></div></section>':'<section class="panel quiz-start"><div><small>— YENİ OYUN</small><h2>YENİ BİR BİLGİ TURU BAŞLAT</h2><p class="muted">En az 3 katılımcı gerekir. Herkes bir soru hazırlar ve bir arkadaşının gelişim ihtiyacına göre hedef belirler.</p></div><button class="btn" id="create-quiz">OYUN OLUŞTUR →</button></section>';
  }else{
   const roster=quizGameMembers.filter(x=>x.game_id===activeGame.id),questions=quizQuestions.filter(x=>x.game_id===activeGame.id),mine=questions.find(x=>x.author_id===me.id);
   const ownAssignments=quizAssignments.filter(x=>x.game_id===activeGame.id&&x.answerer_id===me.id),reveals=quizReveals.filter(x=>x.game_id===activeGame.id),ownReport=quizReports.find(x=>x.game_id===activeGame.id&&x.user_id===me.id);
