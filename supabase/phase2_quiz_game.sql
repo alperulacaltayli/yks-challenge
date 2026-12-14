@@ -104,7 +104,7 @@ returns uuid language plpgsql security definer set search_path=public
 as $$
 declare v_game uuid; v_count integer;
 begin
- if auth.uid() is null or not public.is_challenge_member(p_challenge) then raise exception 'Odaya erişim yok'; end if;
+ if auth.uid() is null or not exists(select 1 from public.challenge_members where challenge_id=p_challenge and user_id=auth.uid()) then raise exception 'Odaya erişim yok'; end if;
  select count(*) into v_count from public.challenge_members where challenge_id=p_challenge;
  if v_count<3 then raise exception 'Bilgi Paslaşması için en az 3 katılımcı gerekli'; end if;
  if exists(select 1 from public.quiz_games where challenge_id=p_challenge and status in ('collecting','answering','review')) then
@@ -188,6 +188,10 @@ declare v_game uuid; v_question uuid; v_topic text; v_challenge uuid; v_key text
 begin
  if auth.uid() is null then raise exception 'Oturum gerekli'; end if;
  if char_length(trim(p_answer)) not between 1 and 1000 then raise exception 'Cevap 1-1000 karakter olmalı'; end if;
+ select game_id into v_game from public.quiz_assignments
+ where id=p_assignment and answerer_id=auth.uid();
+ if v_game is null then raise exception 'Bu soruya cevap gönderemezsin'; end if;
+ perform 1 from public.quiz_games where id=v_game and status='answering' for update;
  select a.game_id,a.question_id,q.topic_id,g.challenge_id,k.correct_answer
  into v_game,v_question,v_topic,v_challenge,v_key
  from public.quiz_assignments a
@@ -196,7 +200,7 @@ begin
  join public.quiz_answer_keys k on k.question_id=q.id
  where a.id=p_assignment and a.answerer_id=auth.uid() and a.submitted_at is null and g.status='answering'
  for update of a;
- if v_game is null then raise exception 'Bu soruya cevap gönderemezsin'; end if;
+ if v_question is null then raise exception 'Bu soruya cevap gönderemezsin'; end if;
  v_ok:=regexp_replace(lower(trim(p_answer)),'[[:space:][:punct:]]','','g') =
        regexp_replace(lower(trim(v_key)),'[[:space:][:punct:]]','','g');
  update public.quiz_assignments set answer_text=trim(p_answer),is_correct=v_ok,
@@ -253,7 +257,7 @@ alter table public.quiz_reveals enable row level security;
 alter table public.quiz_learning_reports enable row level security;
 alter table public.quiz_topic_mastery enable row level security;
 
-create policy "quiz games visible to room members" on public.quiz_games for select to authenticated using(public.is_challenge_member(challenge_id));
+create policy "quiz games visible to room members" on public.quiz_games for select to authenticated using(exists(select 1 from public.challenge_members cm where cm.challenge_id=quiz_games.challenge_id and cm.user_id=(select auth.uid())));
 create policy "quiz game roster visible" on public.quiz_game_members for select to authenticated using(public.is_quiz_game_member(game_id));
 create policy "quiz questions visible to game members" on public.quiz_questions for select to authenticated using(public.is_quiz_game_member(game_id));
 create policy "quiz answer keys author only" on public.quiz_answer_keys for select to authenticated using(author_id=(select auth.uid()));
