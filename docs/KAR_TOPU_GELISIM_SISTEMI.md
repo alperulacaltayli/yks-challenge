@@ -559,3 +559,6 @@ Bu döngünün her adımı güvenilir veriyle desteklenmeli; öğrencinin özerk
 - Öğrenme raporları kişiye özeldir; arkadaşların görebildiği şey konu bazlı performans ve açıklanmış cevap sonuçlarıdır.
 - Otomatik cevap kontrolü büyük/küçük harf ve boşluk farkını yok sayar; matematiksel eşdeğerlikleri yorumlamaz. Eksi, artı, kesir ve noktalama işaretleri korunur. Bu nedenle soru sahibi tek ve açık bir cevap gösterimi belirlemelidir.
 - İlk sürümde soru kalitesi otomatik puanlanmaz; oyun puanı yalnızca cevap doğruluğundan gelir.
+
+
+Uygulama güvenliği notu: Quiz işlemlerinin ayrıcalıklı veritabanı mantığı private şemasında tutulur. İstemcinin çağırdığı public RPC uçları SECURITY INVOKER sarmalayıcılarıdır; private fonksiyonlarda oturum ve oyun üyeliği doğrulanır. Cevap anahtarı tablosu doğrudan istemciye açık değildir.
