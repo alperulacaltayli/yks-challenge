@@ -71,7 +71,8 @@ function pickQuote(items){
 function renderQuoteCard(){
  const q=activeQuote;
  if(!q)return '<section class="quote-archive"><div class="quote-kicker">— TARİHÎ HAFIZA / DİSİPLİN</div><p>Bilgi, emek ve tarihî kaynakları dikkatle okumak.</p></section>';
- const attribution=q.kind==="quotation"?esc(q.author)+' · '+esc(q.work||""):'<span>'+esc(q.author)+'</span>'+(q.related_figure?' · '+esc(q.related_figure)+' üzerine':'');
+ const speaker=esc(q.author||"Söyleyeni doğrulanamadı");
+ const attribution='<span class="quote-speaker-label">SÖYLEYEN</span> <strong>'+speaker+'</strong>'+(q.kind==="quotation"&&q.work?' <span class="quote-work">· '+esc(q.work)+'</span>':'');
  return '<section class="quote-archive"><div class="quote-kicker">— ARŞİVDEN BİR NOT / '+esc(q.theme||"")+'</div><blockquote>“'+esc(q.quote)+'”</blockquote><div class="quote-attribution">'+attribution+'</div><p class="quote-context">'+esc(q.context||"")+'</p>'+(q.source_url?'<a class="quote-source" href="'+esc(q.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(q.source_label||"Kaynağı incele")+' ↗</a>':'')+'</section>';
 }
 
