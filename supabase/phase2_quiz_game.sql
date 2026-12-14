@@ -201,8 +201,8 @@ begin
  where a.id=p_assignment and a.answerer_id=auth.uid() and a.submitted_at is null and g.status='answering'
  for update of a;
  if v_question is null then raise exception 'Bu soruya cevap gönderemezsin'; end if;
- v_ok:=regexp_replace(lower(trim(p_answer)),'[[:space:][:punct:]]','','g') =
-       regexp_replace(lower(trim(v_key)),'[[:space:][:punct:]]','','g');
+ v_ok:=regexp_replace(lower(trim(p_answer)),'[[:space:]]','','g') =
+       regexp_replace(lower(trim(v_key)),'[[:space:]]','','g');
  update public.quiz_assignments set answer_text=trim(p_answer),is_correct=v_ok,
  points_awarded=case when v_ok then 10 else 0 end,submitted_at=now()
  where id=p_assignment;
