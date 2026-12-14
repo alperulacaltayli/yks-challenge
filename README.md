@@ -39,3 +39,9 @@ Bu depo statik GitHub Pages üzerinde çalışır; çok kullanıcılı veriler S
 
 
 Güncel sürüm: çok katılımcılı profil/oda arayüzü, Supabase senkronizasyonu, ayrı konu-test puanları ve grup analiz ekranı.
+
+
+## Tarihî sözler ve disiplin arşivi
+- `data/historical_quotes.json` dosyası, kaynak bilgisi bulunan kamu malı alıntıları ve YKS Challenge tarafından yazılmış editoryal hatırlatmaları içerir.
+- Ana sayfada her yeni sayfa yüklemesinde arşivden rastgele bir kayıt gösterilir; tarayıcıda son gösterilen kayıt tutulduğu için arka arkaya aynı kayıt seçilmez.
+- `kind: quotation` doğrudan alıntıyı, `kind: editorial` ise tarihî şahsiyetlere atfedilmeyen özgün editoryal metni belirtir. Editoryal notlar tarihî kişilerin sözü gibi sunulmaz.
