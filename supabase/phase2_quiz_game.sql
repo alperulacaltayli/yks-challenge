@@ -266,7 +266,7 @@ create policy "quiz assignments visible after reveal" on public.quiz_assignments
 );
 create policy "quiz reveals visible to game members" on public.quiz_reveals for select to authenticated using(public.is_quiz_game_member(game_id));
 create policy "quiz learning reports owner only" on public.quiz_learning_reports for select to authenticated using(user_id=(select auth.uid()));
-create policy "quiz mastery visible to room members" on public.quiz_topic_mastery for select to authenticated using(public.is_challenge_member(challenge_id));
+create policy "quiz mastery visible to room members" on public.quiz_topic_mastery for select to authenticated using(exists(select 1 from public.challenge_members cm where cm.challenge_id=quiz_topic_mastery.challenge_id and cm.user_id=(select auth.uid())));
 
 revoke all on public.quiz_games,public.quiz_game_members,public.quiz_questions,public.quiz_answer_keys,public.quiz_assignments,public.quiz_reveals,public.quiz_learning_reports,public.quiz_topic_mastery from anon,authenticated;
 grant select on public.quiz_games,public.quiz_game_members,public.quiz_questions,public.quiz_assignments,public.quiz_reveals,public.quiz_topic_mastery to authenticated;
