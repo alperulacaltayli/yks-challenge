@@ -526,3 +526,36 @@ Başarı döngüsü:
 **Öğren → Hatırla → Değerlendir → Geliştir → Paylaş → Birlikte ilerle → Yeniden öğren.**
 
 Bu döngünün her adımı güvenilir veriyle desteklenmeli; öğrencinin özerkliği, mahremiyeti ve sağlıklı çalışma dengesi korunmalıdır.
+
+
+## 16. Uygulanan özellik: Bilgi Paslaşması
+
+2026-12-14 itibarıyla ilk çalışan sürüm GitHub deposuna ve bağlı Supabase projesine uygulandı.
+
+### Oyun akışı
+1. Oda üyesi yeni oyun açar. Oyun açıldığı anda o anki oda üyeleri katılımcı listesine sabitlenir.
+2. Her katılımcı bir soru, doğru cevap, açıklama, konu ve zorluk seviyesi gönderir; ayrıca soruyu özellikle ölçmek istediği bir arkadaşına yöneltir.
+3. Oyun en az üç katılımcıyla ve herkes sorusunu gönderdiğinde başlatılabilir.
+4. Her soru hedeflenen arkadaşına ve hedef dışında ikinci bir katılımcıya atanır. Soru sahibi kendi sorusunu cevaplayamaz.
+5. Her katılımcı kendi cevaplarını gönderir. Cevaplar tamamlanana kadar diğer oyuncuların cevapları görünmez.
+6. Tüm cevaplar gönderilince cevap anahtarları ve açıklamalar açılır; oda üyeleri kimin hangi soruda doğru/yanlış yaptığını görebilir.
+7. Her katılımcı “Bu oyunda ne öğrendin?” raporunu gönderir. Bu serbest metinli rapor yalnızca sahibine görünür.
+8. Herkes rapor gönderince oyun tamamlanır ve oyun puanları gösterilir.
+
+### Puan ve gelişim
+- Doğru cevap +10 oyun puanı, yanlış cevap 0 puan. Hız puanı yok.
+- Oyun puanı ile konu bazlı öğrenme ölçümü ayrı tutulur.
+- Konu bazlı ölçüm, her kullanıcının doğru/yanlış cevap geçmişinden beslenir.
+- Yanlış cevaplanan konu tekrar önerisi olarak profilinde görünür.
+- Aynı konuda art arda iki doğru ölçümden sonra tekrar önerisi kaldırılır.
+- Soru hazırlama ekranı, seçilen arkadaşın tekrar önerilerini konu butonlarıyla gösterir. Öğrenci bu önerilerden birini seçerek yeni soru hazırlayabilir.
+- Profil kartında ilk tekrar konusu kısa bir işaretle gösterilir; profil ayrıntısında tüm konu göstergeleri ve açıklanmış cevap geçmişi görünür.
+
+### Güvenlik ve ilk sürüm sınırları
+- Doğru cevaplar quiz_answer_keys tablosunda ayrı tutulur ve yalnızca soru yazarına açıktır.
+- Katılımcıların cevapları oyun açıklama aşamasına geçmeden oda üyelerine açılmaz.
+- Yazma ve oyun aşaması geçişleri doğrulama yapan RPC fonksiyonlarıyla yürütülür.
+- Tablolarda RLS etkin; oyun, soru, atama ve tekrar verileri oda üyeliğiyle sınırlandırılmıştır.
+- Öğrenme raporları kişiye özeldir; arkadaşların görebildiği şey konu bazlı performans ve açıklanmış cevap sonuçlarıdır.
+- Otomatik cevap kontrolü büyük/küçük harf ve boşluk farkını yok sayar; matematiksel eşdeğerlikleri yorumlamaz. Eksi, artı, kesir ve noktalama işaretleri korunur. Bu nedenle soru sahibi tek ve açık bir cevap gösterimi belirlemelidir.
+- İlk sürümde soru kalitesi otomatik puanlanmaz; oyun puanı yalnızca cevap doğruluğundan gelir.
