@@ -9,6 +9,7 @@
 - Ana puan: her konu raporu +1. İkincil puan: her farklı PDF testi +1.
 - Sunucu tarafında konu sırası kontrolü; herkes kendi ilerlemesinden sorumlu.
 - Grup puan tablosu, ortalama ilerleme ve raporlanan çalışma süresi analizi.
+- Kişisel gelişim sayfası ve kullanıcıya özel haftalık konu hedefi.
 - Site içi PDF görüntüleme ve indirme.
 
 ## Supabase kurulumu
