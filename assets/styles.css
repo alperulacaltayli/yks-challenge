@@ -71,3 +71,19 @@
 .chat-compose textarea{resize:vertical;min-height:48px;max-height:160px;font:12px Inter}
 .chat-compose .btn{height:44px;white-space:nowrap}
 @media(max-width:680px){.chat-panel{padding:10px}.chat-messages{height:58vh;min-height:250px}.chat-message{max-width:94%}.chat-compose{grid-template-columns:1fr}.chat-compose .btn{width:100%}}
+
+/* Merkezî site yönetimi */
+.site-admin-groups{display:grid;gap:18px;margin-top:20px}
+.site-admin-group{padding:20px}
+.site-admin-group-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.site-admin-group-head h2{margin:6px 0;font:700 25px var(--display)}
+.site-admin-group-head .muted{margin:0;font-size:11px}
+.site-admin-tools{display:grid;grid-template-columns:1fr;gap:8px;padding:16px 0;border-bottom:1px solid var(--line)}
+.site-admin-inline{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.site-admin-inline .field{min-width:0;margin:0}
+.site-admin-members,.site-admin-requests{padding-top:16px}
+.site-admin-members .sectionhead,.site-admin-requests .sectionhead{margin-bottom:10px}
+.site-admin-members .admin-member{padding:10px 0}
+.site-admin-danger{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);color:var(--dim);font-size:10px}
+.site-admin-requests .request-card{margin-top:10px}
+@media(max-width:680px){.site-admin-group{padding:14px}.site-admin-group-head{flex-direction:column}.site-admin-inline{grid-template-columns:1fr}.site-admin-inline .btn{width:100%}.site-admin-danger{align-items:flex-start;flex-direction:column}.site-admin-danger .btn{width:100%}}
