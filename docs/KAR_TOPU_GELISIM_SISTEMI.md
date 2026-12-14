@@ -404,7 +404,7 @@ Metrikler kullanıcıları cezalandırmak için değil, ürünün hangi bölüml
 - [ ] Yeni tabloların mevcut tablolarla çakışmadığını kontrol et.
 
 ### Aşama 1 — Kişisel gelişim temeli
-- [ ] Kişisel hedefler.
+- [x] Haftalık kişisel konu hedefi (ilk sürüm).
 - [ ] Haftalık özet.
 - [ ] Konu bazlı değerlendirme kaydı.
 - [ ] Kişisel gelişim görünümü.
@@ -470,6 +470,13 @@ Metrikler kullanıcıları cezalandırmak için değil, ürünün hangi bölüml
 - Gelişmiş yapay zekâ önerileri,
 - Gerçek zamanlı sohbet,
 - Birbirine bağlı çok sayıda liderlik tablosu.
+
+## Uygulama durumu — 14 Aralık 2026
+
+- [x] Aşama 0 için güncel GitHub istemcisi ve Supabase tabloları/RLS/RPC yapısı yeniden incelendi.
+- [x] Haftalık kişisel hedef tablosu Supabase'e eklendi; kullanıcı yalnızca kendi hedefini okuyup değiştirebilir.
+- [x] Ana arayüze "Kişisel Gelişim" sayfası, haftalık hedef düzenleme ve 7 günlük hafta başlangıcına göre ilerleme özeti eklendi.
+- [ ] Değerlendirme sonuçları ve aralıklı tekrar kuyruğu henüz uygulanmadı.
 
 ## 13. İlk teknik görev listesi
 
