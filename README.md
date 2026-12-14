@@ -10,6 +10,10 @@
 - Sunucu tarafında konu sırası kontrolü; herkes kendi ilerlemesinden sorumlu.
 - Grup puan tablosu, ortalama ilerleme ve raporlanan çalışma süresi analizi.
 - Kişisel gelişim sayfası ve kullanıcıya özel haftalık konu hedefi.
+- Bilgi Paslaşması: oda üyelerinin soru hazırladığı, soruların iki farklı kişiye dağıtıldığı adaptif grup oyunu.
+- Soru yazarı hedef arkadaş seçebilir; arkadaşın önceki yanlışlarından gelen konu tekrar önerileri profilinde ve soru hazırlama ekranında görünür.
+- Tüm cevaplar gönderilince doğru cevaplar, açıklamalar ve kimin neyi yanlış yaptığı oda üyelerine açılır.
+- Oyun puanı ve konu bazlı öğrenme performansı ayrı tutulur; kişisel “Ne öğrendim?” raporları özel arşivde saklanır.
 - Site içi PDF görüntüleme ve indirme.
 
 ## Supabase kurulumu
