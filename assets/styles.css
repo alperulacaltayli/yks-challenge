@@ -53,3 +53,21 @@
 /* Katılım başvurusu ve oda yönetimi */
 .join-dialog{width:min(760px,calc(100vw - 28px));max-height:90vh;overflow:auto}.join-textarea{min-height:88px;resize:vertical;padding:12px}.oath-box{margin-top:18px;padding:18px;border:1px solid #806c43;background:#211f17}.oath-box>strong{font:700 12px var(--mono);letter-spacing:1px;color:var(--gold)}.oath-box p{font-size:12px;line-height:1.7;color:var(--muted)}.oath-check{display:flex;gap:10px;align-items:flex-start;color:var(--text);font-size:12px}.oath-check input{accent-color:var(--gold);margin-top:2px}.join-status{margin-top:20px;padding:22px}.management-panel{margin-top:22px;padding:22px}.request-card{margin:16px 0;padding:20px;border:1px solid var(--line);background:#171d16}.request-head{display:flex;justify-content:space-between;gap:16px;align-items:center}.request-head strong{display:block;font:700 18px var(--display)}.request-head small,.admin-member small{display:block;margin-top:5px;color:var(--muted);font:9px var(--mono)}.request-status,.owner-lock{color:var(--gold);font:9px var(--mono);letter-spacing:1px}.request-answer{margin-top:16px}.request-answer b{color:var(--gold);font:9px var(--mono);letter-spacing:1px}.request-answer p{margin:6px 0 0;white-space:pre-wrap;line-height:1.6;font-size:13px}.request-oath{margin-top:16px;color:#9fb78c;font:10px var(--mono)}.request-actions{display:flex;gap:10px;margin-top:18px}.btn.danger{background:#512e2a;border-color:#8d4a40;color:#fff}.btn.small{padding:8px 11px;font-size:9px}.admin-member-list{display:grid;gap:10px}.admin-member{display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid var(--line)}.admin-member>div:nth-child(2){flex:1}.admin-member strong{font-size:13px}.admin-member .avatar{flex:0 0 auto}.request-actions .btn{min-width:120px}
 @media(max-width:680px){.request-head{align-items:flex-start;flex-direction:column}.request-actions{flex-wrap:wrap}.request-actions .btn{flex:1}.management-panel{padding:15px}.request-card{padding:14px}.admin-member{flex-wrap:wrap}}
+
+
+/* Oda içi canlı sohbet */
+.chat-panel{margin-top:18px;padding:18px;background:var(--panel);border:1px solid var(--line)}
+.chat-messages{height:min(58vh,620px);min-height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:5px 4px 16px;scroll-behavior:smooth}
+.chat-message{display:flex;align-items:flex-start;gap:10px;max-width:min(82%,760px)}
+.chat-message.own{align-self:flex-end;flex-direction:row-reverse}
+.chat-message .avatar{width:34px;height:34px;flex:0 0 34px;font-size:11px}
+.chat-bubble{min-width:0;padding:11px 14px;background:#20291e;border:1px solid var(--line);border-radius:3px 12px 12px 12px}
+.chat-message.own .chat-bubble{background:#303b29;border-color:#657653;border-radius:12px 3px 12px 12px}
+.chat-meta{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.chat-meta strong{font-size:11px;color:var(--light)}
+.chat-meta time{font:9px var(--mono);color:var(--dim)}
+.chat-bubble p{margin:0;color:var(--text);font-size:12px;line-height:1.65;overflow-wrap:anywhere;white-space:normal}
+.chat-compose{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end;border-top:1px solid var(--line);padding-top:14px}
+.chat-compose textarea{resize:vertical;min-height:48px;max-height:160px;font:12px Inter}
+.chat-compose .btn{height:44px;white-space:nowrap}
+@media(max-width:680px){.chat-panel{padding:10px}.chat-messages{height:58vh;min-height:250px}.chat-message{max-width:94%}.chat-compose{grid-template-columns:1fr}.chat-compose .btn{width:100%}}
