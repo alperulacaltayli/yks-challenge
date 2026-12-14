@@ -45,3 +45,6 @@
 .quote-source{display:inline-block;margin-top:10px;color:var(--gold);font:9px var(--mono);text-decoration:none}
 .quote-source:hover{text-decoration:underline}
 @media(max-width:680px){.quote-archive{padding:18px 16px}.quote-archive blockquote{font-size:22px}}
+
+.quote-speaker-label{margin-right:7px;color:var(--muted);font:9px var(--mono);letter-spacing:1px}
+.quote-work{color:var(--muted);font:11px var(--mono)}
