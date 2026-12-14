@@ -1,7 +1,95 @@
 {
-  "version": 1,
-  "description": "Kaynak gösterilen kısa kamu malı alıntılar ve YKS Challenge tarafından yazılmış editoryal hatırlatmalar. Editoryal metinler tarihî şahıslara ait sözler değildir.",
+  "version": 2,
+  "description": "Yalnızca gerçek kişilere veya tarihî yazıtlara dayandırılmış, kaynağı belirtilen kısa alıntılar. Her kayıtta söyleyen, eser/yazıt ve kaynak bağlantısı bulunur.",
   "items": [
+    {
+      "id": "atsiz-turkculuk-01",
+      "kind": "quotation",
+      "quote": "Türkçülük bir ülküdür. Ülküler, milletlerin manevi gıdasıdır.",
+      "author": "Hüseyin Nihal Atsız",
+      "work": "Türkçülük, Orhun, 1 Aralık 1943",
+      "theme": "ülkü ve fikir",
+      "context": "Atsız'ın 1943 tarihli Türkçülük makalesinden kısa alıntı.",
+      "source_url": "https://huseyinnihalatsiz.com/makale/turkculuk/",
+      "source_label": "Hüseyin Nihal Atsız — Türkçülük (Orhun, 1943)"
+    },
+    {
+      "id": "atsiz-gorev-01",
+      "kind": "quotation",
+      "quote": "Her Türkçü, bulunduğu yerin görevini inançla yaparsa, Türkçülük ülküsü sağlamlaşır.",
+      "author": "Hüseyin Nihal Atsız",
+      "work": "Türkçülük, Orhun, 1 Aralık 1943",
+      "theme": "görev ve sorumluluk",
+      "context": "Aynı makalede görev ahlakı ve gündelik sorumluluklar üzerine.",
+      "source_url": "https://huseyinnihalatsiz.com/makale/turkculuk/",
+      "source_label": "Hüseyin Nihal Atsız — Türkçülük (Orhun, 1943)"
+    },
+    {
+      "id": "atsiz-ulkuler-01",
+      "kind": "quotation",
+      "quote": "Büyük millî ülkülerin hiçbirisi, gerçekleşmesi kolay işlerden değildir.",
+      "author": "Hüseyin Nihal Atsız",
+      "work": "Dışarıdan Gelmemiş Olan Tek Düşünce, Orkun, 13 Ekim 1950",
+      "theme": "azim ve ülkü",
+      "context": "Atsız'ın 1950 tarihli makalesinden kısa alıntı.",
+      "source_url": "https://huseyinnihalatsiz.com/makale/disaridan-gelmemis-olan-tek-dusunce/",
+      "source_label": "Hüseyin Nihal Atsız — Dışarıdan Gelmemiş Olan Tek Düşünce"
+    },
+    {
+      "id": "bilge-kagan-millet-01",
+      "kind": "quotation",
+      "quote": "Türk milleti yok olmasın, millet olsun.",
+      "author": "Bilge Kağan",
+      "work": "Bilge Kağan Yazıtı; Ankara Üniversitesi Açık Ders, Orhun Yazıtlarında Üslup",
+      "theme": "millet ve devlet",
+      "context": "Yazıttaki ifadenin modern Türkçe aktarımı; satır göndermesi kaynakta belirtilmiştir.",
+      "source_url": "https://acikders.ankara.edu.tr/mod/page/view.php?id=18806",
+      "source_label": "Ankara Üniversitesi Açık Ders — Köktürkçe Yazıtlar"
+    },
+    {
+      "id": "bilge-kagan-uyari-01",
+      "kind": "quotation",
+      "quote": "Türk, Oğuz beyleri, milleti işit!",
+      "author": "Bilge Kağan",
+      "work": "Bilge Kağan Yazıtı, Doğu yüzü",
+      "theme": "öğüt ve hafıza",
+      "context": "Yazıtın halka ve beylere seslenen bölümünün başlangıcı.",
+      "source_url": "https://kulturportali.gov.tr/Common/DownloadFile.aspx?f=1.6.Metinler_20150708113739672.pdf#page=4",
+      "source_label": "T.C. Kültür ve Turizm Bakanlığı — Orhun Bengütaşları"
+    },
+    {
+      "id": "bilge-kagan-emek-01",
+      "kind": "quotation",
+      "quote": "Yoksul halkı zengin ettim, az halkı çok ettim.",
+      "author": "Bilge Kağan",
+      "work": "Bilge Kağan Yazıtı, Kuzey yüzü 7–8",
+      "theme": "yönetim ve refah",
+      "context": "Yazıtın Türk Atlası tarafından verilen satır çevirisi.",
+      "source_url": "https://www.turkicatlas.org/tr/sources/bilge-khan-inscription/",
+      "source_label": "Türk Atlası — Bilge Kağan Yazıtı"
+    },
+    {
+      "id": "bilge-kagan-otuken-01",
+      "kind": "quotation",
+      "quote": "Ötüken dağlarında oturursan sonsuza kadar devlet sahibi olup hükmedersin.",
+      "author": "Bilge Kağan",
+      "work": "Bilge Kağan Yazıtı, Doğu yüzü 8; Kül Tigin Yazıtı ile koşut",
+      "theme": "yurt ve devlet",
+      "context": "Yazıttaki Ötüken öğüdünün modern Türkçe çevirisi.",
+      "source_url": "https://www.turkicatlas.org/tr/sources/bilge-khan-inscription/",
+      "source_label": "Türk Atlası — Bilge Kağan Yazıtı"
+    },
+    {
+      "id": "kul-tigin-bengutas-01",
+      "kind": "quotation",
+      "quote": "Türk beyleri ve halkı, bunu işitin!",
+      "author": "Kül Tigin Yazıtı'ndaki Bilge Kağan hitabı",
+      "work": "Kül Tigin Yazıtı, Doğu yüzü 8",
+      "theme": "tarih ve öğüt",
+      "context": "Yazıtın gelecek kuşaklara seslenen bölümünün açılışı.",
+      "source_url": "https://www.turkicatlas.org/tr/sources/bilge-khan-inscription/",
+      "source_label": "Türk Atlası — Bilge Kağan Yazıtı ve koşut metin"
+    },
     {
       "id": "akif-ilim-01",
       "kind": "quotation",
@@ -9,9 +97,9 @@
       "author": "Mehmed Âkif Ersoy",
       "work": "Safahat, Birinci Kitap — Köse İmam",
       "theme": "ilim ve eğitim",
-      "context": "Âkif burada çağın bilgi ve eğitim ihtiyacını vurgular. Alıntı, akademik çalışmada Safahat metnine dayandırılmıştır.",
+      "context": "Âkif'in çağın bilgi ve eğitim ihtiyacına ilişkin dizesi.",
       "source_url": "https://isamveri.org/pdfdrg/D02696/1986_1/1986_1_AKGULA.pdf#page=2",
-      "source_label": "İSAM — Mehmed Âkif’in İlim Anlayışı"
+      "source_label": "İSAM — Mehmed Âkif'in İlim Anlayışı"
     },
     {
       "id": "akif-calisma-01",
@@ -20,109 +108,9 @@
       "author": "Mehmed Âkif Ersoy",
       "work": "Safahat, Birinci Kitap — Hasbihâl",
       "theme": "çalışma ve sebat",
-      "context": "Çalışmayı ve öğrenme çabasını öne çıkaran dize. Akademik makalede Safahat'ın 1944 baskısına atıfla aktarılmıştır.",
+      "context": "Safahat'ın 1944 baskısına atıfla akademik çalışmada aktarılan dize.",
       "source_url": "https://isamveri.org/pdfdrg/D02696/1986_1/1986_1_AKGULA.pdf#page=2",
-      "source_label": "İSAM — Mehmed Âkif’in İlim Anlayışı"
-    },
-    {
-      "id": "atsiz-tarih-notu",
-      "kind": "editorial",
-      "quote": "Geçmişi anlamak için yalnızca anlatılanı değil, kullanılan kaynağı da incele.",
-      "author": "YKS Challenge — editoryal not",
-      "related_figure": "Hüseyin Nihal Atsız",
-      "theme": "tarih ve kaynak okuryazarlığı",
-      "context": "Atsız'ın tarihçilik ve edebiyat çalışmaları üzerine hazırlanmış editoryal hatırlatma; Atsız'a ait bir alıntı değildir. Tarihî iddiaları farklı kaynaklarla karşılaştırarak okumayı önerir.",
-      "source_url": "https://islamansiklopedisi.org.tr/atsiz-huseyin-nihal",
-      "source_label": "TDV İslâm Ansiklopedisi — Hüseyin Nihal Atsız"
-    },
-    {
-      "id": "gokalp-kultur-notu",
-      "kind": "editorial",
-      "quote": "Bir kültürü tanımak, onu ezberlemekten önce dilini, tarihini ve gündelik hayatını araştırmayı gerektirir.",
-      "author": "YKS Challenge — editoryal not",
-      "related_figure": "Ziya Gökalp",
-      "theme": "kültür ve araştırma",
-      "context": "Ziya Gökalp'in Türkçülüğün Esasları eserinde kültür, dil, tarih ve toplumsal dayanışma başlıkları ele alınır. Bu metin Gökalp'in sözü değildir.",
-      "source_url": "https://kutuphane.ttk.gov.tr/search?field=author&isOriginal=false&query=G%C3%B6kalp%2C+Ziya%2C+1876-1924.",
-      "source_label": "Türk Tarih Kurumu Kütüphanesi — Ziya Gökalp eser kayıtları"
-    },
-    {
-      "id": "namik-vatan-notu",
-      "kind": "editorial",
-      "quote": "Tarihî bir fikri değerlendirirken, onu doğduğu dönemin şartları içinde okumayı unutma.",
-      "author": "YKS Challenge — editoryal not",
-      "related_figure": "Namık Kemal",
-      "theme": "tarihsel bağlam",
-      "context": "Namık Kemal'in vatan ve hürriyet düşüncesini incelerken dönemin siyasî ve toplumsal şartlarını da hesaba katmaya yönelik editoryal not; Namık Kemal'e ait bir alıntı değildir.",
-      "source_url": "https://islamansiklopedisi.org.tr/namik-kemal",
-      "source_label": "TDV İslâm Ansiklopedisi — Namık Kemal"
-    },
-    {
-      "id": "yunus-ilim-notu",
-      "kind": "editorial",
-      "quote": "Öğrenmek, yalnızca bilgi toplamak değil; bildiğini davranışına ve kararlarına yansıtabilmektir.",
-      "author": "YKS Challenge — editoryal not",
-      "related_figure": "Yunus Emre",
-      "theme": "bilgi ve davranış",
-      "context": "Yunus Emre'nin düşünce dünyasıyla ilişkilendirilen bilgi ve insanın kendini tanıması temalarına dair editoryal yorum; doğrudan alıntı değildir.",
-      "source_url": "https://islamansiklopedisi.org.tr/yunus-emre",
-      "source_label": "TDV İslâm Ansiklopedisi — Yunus Emre"
-    },
-    {
-      "id": "discipline-01",
-      "kind": "editorial",
-      "quote": "Disiplin, isteğin azaldığı günlerde de verilen küçük sözü tutabilmektir.",
-      "author": "YKS Challenge",
-      "theme": "disiplin",
-      "context": "YKS Challenge tarafından yazılmış özgün disiplin notu; tarihî bir alıntı değildir."
-    },
-    {
-      "id": "discipline-02",
-      "kind": "editorial",
-      "quote": "Bugün tamamladığın küçük görev, yarın daha zor bir konuyu karşılayacak zemindir.",
-      "author": "YKS Challenge",
-      "theme": "istikrar",
-      "context": "YKS Challenge tarafından yazılmış özgün disiplin notu; tarihî bir alıntı değildir."
-    },
-    {
-      "id": "history-01",
-      "kind": "editorial",
-      "quote": "Tarih, hazır cevaplar sunmaz; daha iyi sorular sormayı öğretir.",
-      "author": "YKS Challenge",
-      "theme": "tarih bilinci",
-      "context": "YKS Challenge tarafından yazılmış özgün disiplin notu; tarihî bir alıntı değildir."
-    },
-    {
-      "id": "culture-01",
-      "kind": "editorial",
-      "quote": "Kültürel miras, yalnızca övünülecek bir geçmiş değil; öğrenilecek, korunacak ve eleştirel biçimde anlaşılacak bir birikimdir.",
-      "author": "YKS Challenge",
-      "theme": "kültürel miras",
-      "context": "YKS Challenge tarafından yazılmış özgün disiplin notu; tarihî bir alıntı değildir."
-    },
-    {
-      "id": "learning-01",
-      "kind": "editorial",
-      "quote": "Bilmediğini kabul etmek eksiklik değil; öğrenmenin başladığı noktadır.",
-      "author": "YKS Challenge",
-      "theme": "öğrenme",
-      "context": "YKS Challenge tarafından yazılmış özgün disiplin notu; tarihî bir alıntı değildir."
-    },
-    {
-      "id": "responsibility-01",
-      "kind": "editorial",
-      "quote": "Sorumluluk, yalnızca kendin için değil; birlikte yaşadığın insanların hakkını gözeterek çalışmaktır.",
-      "author": "YKS Challenge",
-      "theme": "sorumluluk",
-      "context": "YKS Challenge tarafından yazılmış özgün disiplin notu; tarihî bir alıntı değildir."
-    },
-    {
-      "id": "consistency-01",
-      "kind": "editorial",
-      "quote": "Bir günün verimi değil, tekrar edilebilen çalışma düzeni uzun vadeli ilerlemeyi belirler.",
-      "author": "YKS Challenge",
-      "theme": "istikrar",
-      "context": "YKS Challenge tarafından yazılmış özgün disiplin notu; tarihî bir alıntı değildir."
+      "source_label": "İSAM — Mehmed Âkif'in İlim Anlayışı"
     }
   ]
 }
