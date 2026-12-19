@@ -121,3 +121,5 @@ body{background:radial-gradient(ellipse at 70% -20%,hsl(var(--theme-h,95) 18% 18
 .theme-preview i{height:5px;min-width:45px;flex:1;background:var(--olive)}
 .profile-settings-dialog{width:min(650px,100%)}
 @media(max-width:760px){.personal-grid{grid-template-columns:1fr}.theme-presets{grid-template-columns:1fr}.theme-preset{display:grid;grid-template-columns:58px 1fr;align-items:center}.theme-preset i{grid-row:span 2;height:38px}.theme-custom{grid-template-columns:44px minmax(0,1fr)}.theme-custom .btn{grid-column:1/-1;width:100%}}
+
+.member-nickname{text-align:center;margin-top:3px;color:var(--light);font:9px var(--mono);letter-spacing:.3px}
