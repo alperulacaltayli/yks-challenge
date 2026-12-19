@@ -111,6 +111,339 @@
       "context": "Gökalp'in Türkçülük tanımı; eser metni ve Türk Ocakları'nın kaynaklı aktarımıyla karşılaştırıldı.",
       "source_url": "https://www.turkocaklari.org.tr/mustafa-yildiz/1842",
       "source_label": "Türk Ocakları — Ziya Gökalp'ın Türkçülük tanımı"
+    },
+    {
+      "id": "yc-editorial-01",
+      "kind": "editorial",
+      "quote": "Sen Türksün, unuttun mu?",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-02",
+      "kind": "editorial",
+      "quote": "Sen kimsin, hatırla!",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-03",
+      "kind": "editorial",
+      "quote": "Başını kaldır, sen Türk evladısın.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-04",
+      "kind": "editorial",
+      "quote": "Sana yakışan, vazgeçmek değil mücadele etmektir.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-05",
+      "kind": "editorial",
+      "quote": "Sen sıradan bir mirasın taşıyıcısı değilsin; bir tarihin devamısın.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-06",
+      "kind": "editorial",
+      "quote": "Türk olduğunu hatırla, sorumluluğunu unutma.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-07",
+      "kind": "editorial",
+      "quote": "Kendine gel! Senin önünde aşılmamış dağlar yok.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-08",
+      "kind": "editorial",
+      "quote": "Senin hikâyen senden önce başladı, senden sonra da devam edecek.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-09",
+      "kind": "editorial",
+      "quote": "Türk evladı, kendine inanmayı ne zaman bıraktı?",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-10",
+      "kind": "editorial",
+      "quote": "Unutma, taşıdığın isim bir sorumluluktur.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "kimlik ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-11",
+      "kind": "editorial",
+      "quote": "Arkanda bir tarih, önünde bir gelecek var.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "tarih ve miras",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-12",
+      "kind": "editorial",
+      "quote": "Ecdadının bıraktığı mirası tanı, geleceğini kendin inşa et.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "tarih ve miras",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-13",
+      "kind": "editorial",
+      "quote": "Sen, nice zorluğun içinden geçmiş bir milletin evladısın.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "tarih ve miras",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-14",
+      "kind": "editorial",
+      "quote": "Tarihini bilmeyen, yarınını inşa edemez.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "tarih ve miras",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-15",
+      "kind": "editorial",
+      "quote": "Geçmişinle övünmek yetmez; geleceğine layık ol.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "tarih ve miras",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-16",
+      "kind": "editorial",
+      "quote": "Sana bırakılan miras, yalnızca hatırlanmak için değil, yaşatılmak içindir.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "tarih ve miras",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-17",
+      "kind": "editorial",
+      "quote": "Atalarının cesaretini an, kendi sorumluluğundan kaçma.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "tarih ve miras",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-18",
+      "kind": "editorial",
+      "quote": "Sen Türksün; kendini yetiştirmekten vazgeçme.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-19",
+      "kind": "editorial",
+      "quote": "Bir Türk gencine yakışan, bilgisizlik değil öğrenmektir.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-20",
+      "kind": "editorial",
+      "quote": "Gücünü öfkenden değil, iradenden al.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-21",
+      "kind": "editorial",
+      "quote": "Kendini aşmadan dünyayı değiştiremezsin.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-22",
+      "kind": "editorial",
+      "quote": "Çalış! Çünkü senden sonraki nesiller bugünkü emeğinin üzerine inşa edecek.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-23",
+      "kind": "editorial",
+      "quote": "Sözün ağırlığını taşıyacak karaktere sahip ol.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-24",
+      "kind": "editorial",
+      "quote": "Korkularının değil, ilkelerinin esiri ol.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-25",
+      "kind": "editorial",
+      "quote": "Kendine verdiğin sözü tut; önce kendi iradene hükmet.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "disiplin ve irade",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-26",
+      "kind": "editorial",
+      "quote": "Sen Türksün, kendini küçümsemeyi ne zaman bırakacaksın?",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "sorgulama ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-27",
+      "kind": "editorial",
+      "quote": "Sana kim olduğunu hatırlatacak bir başkasını mı bekliyorsun?",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "sorgulama ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-28",
+      "kind": "editorial",
+      "quote": "Tarihini öğrenmek için daha neyi bekliyorsun?",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "sorgulama ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-29",
+      "kind": "editorial",
+      "quote": "Potansiyelini unutmuş olabilirsin, fakat sorumluluğunu unutma.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "sorgulama ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-30",
+      "kind": "editorial",
+      "quote": "Bir milletin geleceği, gençlerinin kendilerine biçtiği değerle de şekillenir.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "sorgulama ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-31",
+      "kind": "editorial",
+      "quote": "Bugün ne yaptın? Yarınını hak etmek için ne yaptın?",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "sorgulama ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-32",
+      "kind": "editorial",
+      "quote": "Kendine sor: Taşıdığın mirasa ne katıyorsun?",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "sorgulama ve sorumluluk",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-33",
+      "kind": "editorial",
+      "quote": "Türk, çalışarak yükselir.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "bilim ve yurttaşlık",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-34",
+      "kind": "editorial",
+      "quote": "Aklını kullan, ilmini geliştir, milletine faydalı ol.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "bilim ve yurttaşlık",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-35",
+      "kind": "editorial",
+      "quote": "Cumhuriyetin ve bağımsızlığın değerini bil.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "bilim ve yurttaşlık",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-36",
+      "kind": "editorial",
+      "quote": "Vatan sevgisi, yalnızca sözle değil, sorumlulukla gösterilir.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "bilim ve yurttaşlık",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
+    },
+    {
+      "id": "yc-editorial-37",
+      "kind": "editorial",
+      "quote": "Türk gençliği, geleceğin seyircisi değil, kurucusudur.",
+      "author": "YKS Challenge",
+      "work": "Disiplin Arşivi",
+      "theme": "bilim ve yurttaşlık",
+      "context": "YKS Challenge için hazırlanmış özgün editoryal hatırlatma. Tarihî bir şahsiyete ait alıntı değildir."
     }
   ]
 }
