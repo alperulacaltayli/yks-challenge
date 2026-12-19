@@ -211,7 +211,70 @@ async function renderChat(){
  $("#chat-send").onclick=send;
  $("#chat-input").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();send()}});
 }
-function renderApp(){ $("#app").innerHTML=appShell();renderDashboard();renderGrowth();renderPersonalSettings();renderQuiz();renderCalendar();renderReports();renderLeaderboard();renderAnalytics();renderPool();renderManagement();if(active==="site-admin")renderSiteAdmin();if(active==="chat")renderChat();$("#copy-code").onclick=()=>{navigator.clipboard.writeText(challenge.invite_code).then(()=>toast("Oda kodu kopyalandı: "+challenge.invite_code)).catch(()=>toast("Oda kodu: "+challenge.invite_code))};$("#edit-profile").onclick=()=>showEditProfile()}
+
+function teamPostCard(p){
+ const author=members.find(x=>x.id===p.author_id)||{username:"Katılımcı"};
+ const topic=getTopic(p.topic_id),replies=teamReplies.filter(r=>r.post_id===p.id);
+ const replyHtml=replies.map(r=>{const person=members.find(x=>x.id===r.author_id)||{username:"Katılımcı"};return '<div class="team-reply">'+avatar(person,"small")+'<div><strong>'+esc(person.username)+(r.author_id===me.id?' · SEN':'')+'</strong><small>'+fmt(r.created_at)+'</small><p>'+esc(r.body).replace(/\n/g,"<br>")+'</p></div></div>'}).join("");
+ const typeLabel=p.post_type==="teach"?"KONU ANLATIMI":p.status==="resolved"?"ÇÖZÜLDÜ":"YARDIM TALEBİ";
+ return '<article class="panel team-post"><div class="team-post-head"><div class="team-post-author">'+avatar(author)+'<div><strong>'+esc(author.username)+'</strong><small>'+fmt(p.created_at)+' · '+esc(topic?.subject||"")+'</small></div></div><span class="team-type '+(p.post_type==="teach"?"teach":"help")+'">'+typeLabel+'</span></div><div class="eyebrow team-topic-label">'+esc(topic?.exam||"")+' / '+esc(topic?.title||p.topic_id)+'</div><h3>'+esc(p.title)+'</h3><p class="team-post-body">'+esc(p.body).replace(/\n/g,"<br>")+'</p><div class="team-post-footer"><span>'+replies.length+' yanıt</span>'+(p.post_type==="help"&&p.status==="open"&&p.author_id===me.id?'<button class="btn small secondary" data-team-resolve="'+p.id+'">TALEBİ ÇÖZÜLDÜ OLARAK İŞARETLE</button>':"")+'</div>'+(replies.length?'<div class="team-replies">'+replyHtml+'</div>':'<div class="team-no-replies">Henüz yanıt yok. İlk katkıyı sen yapabilirsin.</div>')+(p.status==="open"?'<div class="team-reply-compose"><textarea class="field" id="team-reply-'+p.id+'" rows="2" maxlength="2000" placeholder="Yanıtını, çözüm yolunu veya açıklamanı yaz…"></textarea><button class="btn small" data-team-reply="'+p.id+'">YANITLA →</button></div>':"")+'</article>';
+}
+function renderTeamwork(){
+ const currentWeek=weekStart();
+ const mine=teamCommitments.find(x=>x.user_id===me.id);
+ const openCount=teamPosts.filter(x=>x.post_type==="help"&&x.status==="open").length;
+ const teachCount=teamPosts.filter(x=>x.post_type==="teach").length;
+ const visible=teamPosts.filter(p=>teamPostFilter==="all"||(teamPostFilter==="help"&&p.post_type==="help")||(teamPostFilter==="teach"&&p.post_type==="teach")||(teamPostFilter==="open"&&p.post_type==="help"&&p.status==="open")).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
+ const weeklyRows=members.map(p=>{
+  const c=teamCommitments.find(x=>x.user_id===p.id);
+  const done=progress.filter(x=>x.user_id===p.id&&x.is_completed&&x.completed_at&&x.completed_at.slice(0,10)>=currentWeek).length;
+  const days=new Set(reports.filter(r=>r.user_id===p.id&&r.created_at&&r.created_at.slice(0,10)>=currentWeek).map(r=>r.created_at.slice(0,10))).size;
+  return {p,c,done,days};
+ });
+ let html='<div class="eyebrow">— BİRLİKTE ÖĞRENME / KARŞILIKLI GELİŞİM</div><h1>EKİP <em>ÇALIŞMASI</em></h1><p class="muted">Bu alanın amacı yalnızca kendi hedefini tamamlamak değil; bildiğini paylaşmak, bilmediğini sormak ve odadaki herkesin ilerlemesine katkı vermektir.</p>';
+ html+='<div class="stats team-stats"><article class="stat"><small>AÇIK YARDIM TALEBİ</small><strong>'+openCount+'</strong><span>Yanıt bekleyen konu</span></article><article class="stat"><small>KONU ANLATIMI</small><strong>'+teachCount+'</strong><span>Paylaşılan öğretici içerik</span></article><article class="stat"><small>HAFTALIK TAAHHÜT</small><strong>'+teamCommitments.length+' / '+members.length+'</strong><span>Hedefini paylaşan üye</span></article><article class="stat"><small>ODA KATKISI</small><strong>'+teamReplies.length+'</strong><span>Verilen akran yanıtı</span></article></div>';
+ html+='<div class="team-layout"><section class="panel team-commitment"><div class="eyebrow">— HAFTALIK SORUMLULUK / '+currentWeek+'</div><h2>BU HAFTAKİ TAAHHÜDÜM</h2><p class="muted">Hedefini odayla paylaş. Diğer üyeler gelişimini takip edebilsin; sen de onların hedeflerine destek ol.</p><label class="field-label" for="team-goal">BU HAFTA NEYİ TAMAMLAYACAKSIN?</label><textarea id="team-goal" class="field" rows="3" maxlength="240" placeholder="Örn. Trigonometri temel oranlarını bitireceğim ve 3 test çözeceğim.">'+esc(mine?.goal_text||"")+'</textarea><div class="team-target-grid"><div><label class="field-label" for="team-target-topics">KONU HEDEFİ (1–15)</label><input id="team-target-topics" class="field" type="number" min="1" max="15" value="'+(mine?.target_topics||3)+'"></div><div><label class="field-label" for="team-target-days">ÇALIŞMA GÜNÜ (1–7)</label><input id="team-target-days" class="field" type="number" min="1" max="7" value="'+(mine?.target_days||4)+'"></div></div><button id="save-team-commitment" class="btn">HAFTALIK TAAHHÜDÜMÜ KAYDET →</button><p class="chart-note">İlerleme, konu programındaki gerçek tamamlanma kayıtları ve rapor günleri üzerinden gösterilir. Hedefi kaçırmak puan düşürmez.</p></section>';
+ html+='<section class="panel team-roster"><div class="eyebrow">— EKİBİN HAFTALIK İLERLEMESİ</div><h2>BİRBİRİMİZİ TAKİP EDELİM</h2><div class="team-roster-list">'+weeklyRows.map(({p,c,done,days})=>{
+  const target=c?.target_topics||0,percent=target?Math.min(100,Math.round(done/target*100)):0;
+  return '<article class="team-roster-item">'+avatar(p)+'<div class="team-roster-info"><strong>'+esc(p.username)+(p.id===me.id?' · SEN':'')+'</strong><span>'+(c?esc(c.goal_text):'Bu hafta henüz hedef paylaşmadı.')+'</span>'+(c?'<div class="progressline"><i style="width:'+percent+'%"></i></div><small>'+done+'/'+target+' konu · '+days+'/'+c.target_days+' rapor günü</small>':'')+'</div><b class="team-commit-status '+(c?(percent>=100?'good':'pending'):'')+'">'+(c?(percent>=100?'HEDEF TAMAM':'TAKİPTE'):'BEKLENİYOR')+'</b></article>';
+ }).join('')+'</div></section></div>';
+ html+='<section class="panel team-composer"><div class="eyebrow">— BİLGİ PAYLAŞIMI / YARDIM MASASI</div><h2>BİR KATKI BIRAK</h2><p class="muted">Takıldığın konuyu sor veya öğrendiğin bir konuyu arkadaşlarına anlat. Açık taleplere verilen yanıtlar bütün oda üyeleri tarafından görülebilir.</p><div class="team-compose-grid"><div><label class="field-label" for="team-post-type">PAYLAŞIM TÜRÜ</label><select id="team-post-type" class="field"><option value="help">YARDIM İSTİYORUM</option><option value="teach">KONU ANLATMAK İSTİYORUM</option></select></div><div><label class="field-label" for="team-topic">DERS / KONU</label><select id="team-topic" class="field">'+topics.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.exam+' · '+t.subject+' · '+t.title)+'</option>').join('')+'</select></div></div><label class="field-label" for="team-post-title">BAŞLIK (5–120 KARAKTER)</label><input id="team-post-title" class="field" maxlength="120" placeholder="Örn. Trigonometride birim çemberi anlamadım"><label class="field-label" for="team-post-body">AÇIKLAMA (15–3000 KARAKTER)</label><textarea id="team-post-body" class="field" rows="4" maxlength="3000" placeholder="Nerede zorlandığını veya arkadaşlarına hangi yöntemi anlatacağını açıkla."></textarea><button id="submit-team-post" class="btn">PAYLAŞIMI YAYINLA →</button></section>';
+ html+='<section class="team-posts-section"><div class="sectionhead"><div><div class="eyebrow">— ODANIN ORTAK ÖĞRENME ALANI</div><h2>YARDIM VE KONU ANLATIMLARI</h2></div><select id="team-post-filter" class="field team-filter"><option value="all" '+(teamPostFilter==="all"?'selected':'')+'>TÜM PAYLAŞIMLAR</option><option value="help" '+(teamPostFilter==="help"?'selected':'')+'>YARDIM TALEPLERİ</option><option value="teach" '+(teamPostFilter==="teach"?'selected':'')+'>KONU ANLATIMLARI</option><option value="open" '+(teamPostFilter==="open"?'selected':'')+'>AÇIK TALEPLER</option></select></div>';
+ html+=visible.length?'<div class="team-post-list">'+visible.map(teamPostCard).join('')+'</div>':'<div class="panel empty">Bu filtrede henüz paylaşım yok. İlk yardım talebini veya konu anlatımını sen oluşturabilirsin.</div>';
+ html+='</section>';
+ $("#teamwork").innerHTML=html;
+ $("#save-team-commitment")?.addEventListener("click",async()=>{
+  const goal=$("#team-goal").value.trim(),targetTopics=Number($("#team-target-topics").value),targetDays=Number($("#team-target-days").value);
+  if(goal.length<10||goal.length>240){toast("Haftalık hedefini 10–240 karakter arasında açıkla.");return}
+  if(!Number.isInteger(targetTopics)||targetTopics<1||targetTopics>15||!Number.isInteger(targetDays)||targetDays<1||targetDays>7){toast("Konu hedefi 1–15, çalışma günü 1–7 arasında olmalı.");return}
+  const {error}=await sb.from("room_weekly_commitments").upsert({challenge_id:challenge.id,user_id:me.id,week_start:currentWeek,goal_text:goal,target_topics:targetTopics,target_days:targetDays,updated_at:new Date().toISOString()},{onConflict:"challenge_id,user_id,week_start"});
+  if(error){toast("Taahhüt kaydedilemedi: "+error.message);return}
+  await refreshAndRender();toast("Haftalık taahhüdün odayla paylaşıldı.");
+ });
+ $("#submit-team-post")?.addEventListener("click",async()=>{
+  const postType=$("#team-post-type").value,topicId=$("#team-topic").value,title=$("#team-post-title").value.trim(),body=$("#team-post-body").value.trim();
+  if(title.length<5||body.length<15){toast("Başlık ve açıklamayı yeterli ayrıntıyla doldur.");return}
+  const {error}=await sb.from("room_learning_posts").insert({challenge_id:challenge.id,author_id:me.id,post_type:postType,topic_id:topicId,title,body});
+  if(error){toast("Paylaşım gönderilemedi: "+error.message);return}
+  await refreshAndRender();toast(postType==="help"?"Yardım talebin odaya açıldı.":"Konu anlatımın odayla paylaşıldı.");
+ });
+ $("#team-post-filter")?.addEventListener("change",e=>{teamPostFilter=e.target.value;renderTeamwork()});
+ document.querySelectorAll("[data-team-reply]").forEach(button=>button.addEventListener("click",async()=>{
+  const postId=button.dataset.teamReply,body=$("#team-reply-"+postId)?.value.trim()||"";
+  if(!body){toast("Yanıt alanı boş olamaz.");return}
+  const {error}=await sb.from("room_learning_replies").insert({post_id:postId,challenge_id:challenge.id,author_id:me.id,body});
+  if(error){toast("Yanıt gönderilemedi: "+error.message);return}
+  await refreshAndRender();toast("Yanıtın kaydedildi.");
+ }));
+ document.querySelectorAll("[data-team-resolve]").forEach(button=>button.addEventListener("click",async()=>{
+  const {data,error}=await sb.from("room_learning_posts").update({status:"resolved",resolved_at:new Date().toISOString(),updated_at:new Date().toISOString()}).eq("id",button.dataset.teamResolve).eq("author_id",me.id).eq("status","open").select("id");
+  if(error){toast("Talep güncellenemedi: "+error.message);return}
+  if(!data?.length){toast("Talep artık açık değil veya işlem yetkin yok.");return}
+  await refreshAndRender();toast("Yardım talebi çözüldü olarak işaretlendi.");
+ }));
+}
+
+function renderApp(){ $("#app").innerHTML=appShell();renderDashboard();renderGrowth();renderPersonalSettings();renderQuiz();renderTeamwork();renderCalendar();renderReports();renderLeaderboard();renderAnalytics();renderPool();renderManagement();if(active==="site-admin")renderSiteAdmin();if(active==="chat")renderChat();$("#copy-code").onclick=()=>{navigator.clipboard.writeText(challenge.invite_code).then(()=>toast("Oda kodu kopyalandı: "+challenge.invite_code)).catch(()=>toast("Oda kodu: "+challenge.invite_code))};$("#edit-profile").onclick=()=>showEditProfile()}
 
 function profileMetrics(id){
  const ps=memberProgress(id),rs=memberReports(id),ts=attempts.filter(x=>x.user_id===id),qs=quizQuestions.filter(x=>x.author_id===id),answers=quizAssignments.filter(x=>x.answerer_id===id),correct=answers.filter(x=>x.is_correct).length,mins=rs.reduce((n,x)=>n+(Number(x.duration_minutes)||0),0);
