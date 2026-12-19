@@ -8,6 +8,7 @@ create table if not exists public.profiles(
  avatar_url text,
  created_at timestamptz not null default now()
 );
+alter table public.profiles add column if not exists nickname text not null default '' check(char_length(nickname)<=28);
 create unique index if not exists profiles_username_lower_uidx on public.profiles(lower(username));
 
 create table if not exists public.challenges(
