@@ -341,6 +341,7 @@ function profileTitles(id){
  if(m.helpful>=1)out.push({name:"İlk Faydalı Yanıt",desc:"Bir yanıtı oda arkadaşlarınca faydalı bulundu."});
  if(m.accepted>=1)out.push({name:"Çözüm Ortağı",desc:"Bir yardım talebinde çözümü kabul edildi."});
  if(m.learned>=3)out.push({name:"İyi Anlatıcı",desc:"Üç öğrenci anlatımından yararlandığını bildirdi."});
+ if(m.learned>=10)out.push({name:"Öğrenme Destekçisi",desc:"On öğrenci konu anlatımından yararlandığını bildirdi."});
  if(m.score>=25)out.push({name:"Ekip Rehberi",desc:"25 katkı puanına ulaştı."});
  return out;
 }
