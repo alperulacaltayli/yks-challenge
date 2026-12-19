@@ -132,7 +132,7 @@ Bu kontrol listesi “kusursuzluk” şartı değildir. Eksik kalan madde, sonra
 
 - Dunlosky ve arkadaşları (2013), öğrenme tekniklerini değerlendiren kapsamlı incelemelerinde uygulama testleri ve dağıtılmış çalışmayı geniş kullanım alanına sahip, yüksek faydalı teknikler arasında ele alır. DOI: https://doi.org/10.1111/j.1539-6053.2013.01014.x
 - Donoghue & Hattie (2021), 242 çalışma, 1.619 etki ve 169.179 katılımcıyı kapsayan meta-analizlerinde dağıtılmış çalışma ve uygulama testlerini öne çıkarır. Yazarlar, çalışmaların çoğunun yüzeysel/olgusal öğrenme sonuçlarına dayandığını ve daha derin aktarım için dikkatli yorum gerektiğini belirtir. https://doi.org/10.3389/feduc.2021.581216
-- Weinstein, Madan & Sumeracki (2018), aralıklı çalışma, aktif hatırlama, karma çalışma, açıklama, somut örnekler ve çift kodlama stratejilerini öğrenme bilimi açısından ele alır. https://doi.org/10.3389/fpsyg.2018.015		
+- Weinstein, Madan & Sumeracki (2018), aralıklı çalışma, aktif hatırlama, karma çalışma, açıklama, somut örnekler ve çift kodlama stratejilerini öğrenme bilimi açısından ele alır. https://doi.org/10.3389/fpsyg.2018.01453
 		
 		
 - The Learning Scientists — stratejileri birleştirme: https://www.learningscientists.org/blog/2017/9/14-1
