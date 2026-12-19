@@ -1281,3 +1281,51 @@ begin
     end if;
   end if;
 end $$;
+
+
+-- ==============================
+-- KATKI ÖLÇÜMÜ / GÜVENLİ TOPLAM GÖRÜNÜMÜ
+-- ==============================
+
+create index if not exists room_learning_acceptances_accepted_by_idx
+  on public.room_learning_acceptances (accepted_by);
+create index if not exists room_learning_acceptances_post_challenge_idx
+  on public.room_learning_acceptances (post_id, challenge_id);
+create index if not exists room_learning_acceptances_reply_post_challenge_idx
+  on public.room_learning_acceptances (reply_id, post_id, challenge_id);
+
+create or replace view public.room_learning_contribution_totals
+with (security_invoker = true)
+as
+  select r.challenge_id, r.author_id as user_id,
+    count(f.id)::bigint as helpful_answers,
+    0::bigint as accepted_answers,
+    0::bigint as teaching_thanks
+  from public.room_learning_replies r
+  left join public.room_learning_feedback f
+    on f.challenge_id = r.challenge_id and f.target_type = 'reply'
+   and f.target_id = r.id and f.feedback_type = 'helpful'
+  group by r.challenge_id, r.author_id
+union all
+  select r.challenge_id, r.author_id as user_id,
+    0::bigint as helpful_answers,
+    count(a.reply_id)::bigint as accepted_answers,
+    0::bigint as teaching_thanks
+  from public.room_learning_acceptances a
+  join public.room_learning_replies r
+    on r.id = a.reply_id and r.post_id = a.post_id and r.challenge_id = a.challenge_id
+  group by r.challenge_id, r.author_id
+union all
+  select p.challenge_id, p.author_id as user_id,
+    0::bigint as helpful_answers,
+    0::bigint as accepted_answers,
+    count(f.id)::bigint as teaching_thanks
+  from public.room_learning_posts p
+  left join public.room_learning_feedback f
+    on f.challenge_id = p.challenge_id and f.target_type = 'post'
+   and f.target_id = p.id and f.feedback_type = 'learned'
+  where p.post_type = 'teach'
+  group by p.challenge_id, p.author_id;
+
+revoke all on public.room_learning_contribution_totals from anon;
+grant select on public.room_learning_contribution_totals to authenticated;
