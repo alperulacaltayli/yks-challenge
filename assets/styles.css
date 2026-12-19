@@ -123,3 +123,10 @@ body{background:radial-gradient(ellipse at 70% -20%,hsl(var(--theme-h,95) 18% 18
 @media(max-width:760px){.personal-grid{grid-template-columns:1fr}.theme-presets{grid-template-columns:1fr}.theme-preset{display:grid;grid-template-columns:58px 1fr;align-items:center}.theme-preset i{grid-row:span 2;height:38px}.theme-custom{grid-template-columns:44px minmax(0,1fr)}.theme-custom .btn{grid-column:1/-1;width:100%}}
 
 .member-nickname{text-align:center;margin-top:3px;color:var(--light);font:9px var(--mono);letter-spacing:.3px}
+
+/* Apply selected palette to remaining interface surfaces */
+.quiz-waiting,.quiz-answer-key,.quiz-hints,.chat-bubble,.request-card,.gate-card,.oath-box,.test-card{background:var(--panel2);border-color:var(--line)}
+.quiz-answer-key{border-left-color:var(--olive)}
+.weak-bubble,.quiz-waiting,.report-bubble.pending{border-color:var(--line)}
+.chat-message.own .chat-bubble{background:var(--panel2);border-color:var(--olive)}
+.topic-row,.admin-member,.quiz-roster-row{border-color:var(--line)}
