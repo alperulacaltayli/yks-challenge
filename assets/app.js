@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])), fmt=d=>d?new Date(d).toLocaleDateString("tr-TR",{day:"2-digit",month:"short",year:"numeric"}):"—";
-const cfg=window.YKS_CONFIG||{},KEY="yks-challenge-profile-v2";let sb,topics=[],tests=[],me=null,challenge=null,members=[],progress=[],reports=[],attempts=[],weeklyGoal=null,joinRequests=[],myJoinRequests=[],quizGames=[],quizGameMembers=[],quizQuestions=[],quizAssignments=[],quizReveals=[],quizMastery=[],quizReports=[],adminGroups=[],teamPosts=[],teamReplies=[],teamCommitments=[],teamPostFilter="all",active="dashboard",selected=null,channel=null,chatLoadToken=0,chatSending=false;
+const cfg=window.YKS_CONFIG||{},KEY="yks-challenge-profile-v2";let sb,topics=[],tests=[],me=null,challenge=null,members=[],progress=[],reports=[],attempts=[],weeklyGoal=null,joinRequests=[],myJoinRequests=[],quizGames=[],quizGameMembers=[],quizQuestions=[],quizAssignments=[],quizReveals=[],quizMastery=[],quizReports=[],adminGroups=[],teamPosts=[],teamReplies=[],teamCommitments=[],teamFeedback=[],teamAcceptances=[],teamPostFilter="all",active="dashboard",selected=null,channel=null,chatLoadToken=0,chatSending=false;
 const THEME_KEY="yks-challenge-theme-v1";
 const THEME_PRESETS={military:{label:"Askerî Gri",color:"#9AA6B2"},classic:{label:"Klasik Kahverengi",color:"#B58A62"},gold:{label:"Değerli Sarı",color:"#D4AF37"}};
 function hexToHsl(hex){const v=String(hex||"").replace("#","");if(!/^[0-9a-fA-F]{6}$/.test(v))return null;let r=parseInt(v.slice(0,2),16)/255,g=parseInt(v.slice(2,4),16)/255,b=parseInt(v.slice(4,6),16)/255;const max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min;let h=0,s=0,l=(max+min)/2;if(d){s=d/(1-Math.abs(2*l-1));if(max===r)h=((g-b)/d)%6;else if(max===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;if(h<0)h+=360}return {h:Math.round(h),s:Math.round(s*100),l:Math.round(l*100)}}
@@ -73,7 +73,7 @@ async function renderSiteAdminMessages(groupId=null){
 }
 async function loadRoomChoice(){const {data:ms,error}=await sb.from("challenge_members").select("challenge_id,role").eq("user_id",me.id).maybeSingle();if(error){$("#app").innerHTML='<div class="room-gate"><h2>ODA BİLGİSİ ALINAMADI</h2><p>'+esc(error.message)+'</p></div>';return}if(!ms){if(me.id==="837e9326-6414-45df-82b2-66278935413b"){members=[me];active="site-admin";showSiteAdminWorkspace();return}const {data:req,error:re}=await sb.from("challenge_join_requests").select("id,status,created_at").eq("user_id",me.id).order("created_at",{ascending:false}).limit(5);if(re){$("#app").innerHTML='<div class="room-gate"><h2>BAŞVURU DURUMU ALINAMADI</h2><p>'+esc(re.message)+'</p></div>';return}myJoinRequests=req||[];showRoomGate();return}const {data:c,error:ce}=await sb.from("challenges").select("*").eq("id",ms.challenge_id).single();if(ce){toast(ce.message);return}challenge=c;await refreshRoom();renderApp();subscribe()}
 async function refreshRoom(){
- const [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc]=await Promise.all([
+ const [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc,tf,tac]=await Promise.all([
   sb.from("challenge_members").select("user_id,role,profiles(id,username,nickname,avatar_color,avatar_url)").eq("challenge_id",challenge.id),
   sb.from("topic_progress").select("*").eq("challenge_id",challenge.id),
   sb.from("reports").select("*").eq("challenge_id",challenge.id).order("created_at",{ascending:false}),
@@ -89,13 +89,15 @@ async function refreshRoom(){
   sb.from("challenge_join_requests").select("*,profiles(username,avatar_color)").eq("challenge_id",challenge.id).order("created_at",{ascending:false}),
   sb.from("room_learning_posts").select("*").eq("challenge_id",challenge.id).order("created_at",{ascending:false}).limit(80),
   sb.from("room_learning_replies").select("*").eq("challenge_id",challenge.id).order("created_at",{ascending:true}).limit(250),
-  sb.from("room_weekly_commitments").select("*").eq("challenge_id",challenge.id).eq("week_start",weekStart())
+  sb.from("room_weekly_commitments").select("*").eq("challenge_id",challenge.id).eq("week_start",weekStart()),
+  sb.from("room_learning_feedback").select("*").eq("challenge_id",challenge.id),
+  sb.from("room_learning_acceptances").select("*").eq("challenge_id",challenge.id)
  ]);
- for(const x of [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc])if(x.error)throw x.error;
+ for(const x of [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc,tf,tac])if(x.error)throw x.error;
  members=(m.data||[]).map(x=>({...x.profiles,id:x.user_id,role:x.role}));
  progress=p.data||[];reports=r.data||[];attempts=a.data||[];weeklyGoal=g.data||null;
  quizGames=qg.data||[];quizGameMembers=qm.data||[];quizQuestions=qq.data||[];
- quizAssignments=qa.data||[];quizReveals=qr.data||[];quizMastery=qmstr.data||[];quizReports=qlr.data||[];joinRequests=jr.data||[];teamPosts=tp.data||[];teamReplies=tr.data||[];teamCommitments=tc.data||[];
+ quizAssignments=qa.data||[];quizReveals=qr.data||[];quizMastery=qmstr.data||[];quizReports=qlr.data||[];joinRequests=jr.data||[];teamPosts=tp.data||[];teamReplies=tr.data||[];teamCommitments=tc.data||[];teamFeedback=tf.data||[];teamAcceptances=tac.data||[];
  me=members.find(x=>x.id===me.id)||me
 }
 function subscribe(){
@@ -117,6 +119,8 @@ function subscribe(){
  .on("postgres_changes",{event:"*",schema:"public",table:"room_learning_posts",filter:"challenge_id=eq."+challenge.id},refreshAndRender)
  .on("postgres_changes",{event:"*",schema:"public",table:"room_learning_replies",filter:"challenge_id=eq."+challenge.id},refreshAndRender)
  .on("postgres_changes",{event:"*",schema:"public",table:"room_weekly_commitments",filter:"challenge_id=eq."+challenge.id},refreshAndRender)
+ .on("postgres_changes",{event:"*",schema:"public",table:"room_learning_feedback",filter:"challenge_id=eq."+challenge.id},refreshAndRender)
+ .on("postgres_changes",{event:"*",schema:"public",table:"room_learning_acceptances",filter:"challenge_id=eq."+challenge.id},refreshAndRender)
  .on("postgres_changes",{event:"*",schema:"public",table:"profiles"},refreshAndRender).subscribe()
 }
 async function refreshAndRender(){try{await refreshRoom();if(!members.some(x=>x.id===me.id)){await loadRoomChoice();return}renderApp()}catch(e){console.error(e)}}
@@ -215,28 +219,41 @@ async function renderChat(){
 function teamPostCard(p){
  const author=members.find(x=>x.id===p.author_id)||{username:"Katılımcı"};
  const topic=getTopic(p.topic_id),replies=teamReplies.filter(r=>r.post_id===p.id);
- const replyHtml=replies.map(r=>{const person=members.find(x=>x.id===r.author_id)||{username:"Katılımcı"};return '<div class="team-reply">'+avatar(person,"small")+'<div><strong>'+esc(person.username)+(r.author_id===me.id?' · SEN':'')+'</strong><small>'+fmt(r.created_at)+'</small><p>'+esc(r.body).replace(/\n/g,"<br>")+'</p></div></div>'}).join("");
- const typeLabel=p.post_type==="teach"?"KONU ANLATIMI":p.status==="resolved"?"ÇÖZÜLDÜ":"YARDIM TALEBİ";
- return '<article class="panel team-post"><div class="team-post-head"><div class="team-post-author">'+avatar(author)+'<div><strong>'+esc(author.username)+'</strong><small>'+fmt(p.created_at)+' · '+esc(topic?.subject||"")+'</small></div></div><span class="team-type '+(p.post_type==="teach"?"teach":"help")+'">'+typeLabel+'</span></div><div class="eyebrow team-topic-label">'+esc(topic?.exam||"")+' / '+esc(topic?.title||p.topic_id)+'</div><h3>'+esc(p.title)+'</h3><p class="team-post-body">'+esc(p.body).replace(/\n/g,"<br>")+'</p><div class="team-post-footer"><span>'+replies.length+' yanıt</span>'+(p.post_type==="help"&&p.status==="open"&&p.author_id===me.id?'<button class="btn small secondary" data-team-resolve="'+p.id+'">TALEBİ ÇÖZÜLDÜ OLARAK İŞARETLE</button>':"")+'</div>'+(replies.length?'<div class="team-replies">'+replyHtml+'</div>':'<div class="team-no-replies">Henüz yanıt yok. İlk katkıyı sen yapabilirsin.</div>')+(p.status==="open"?'<div class="team-reply-compose"><textarea class="field" id="team-reply-'+p.id+'" rows="2" maxlength="2000" placeholder="Yanıtını, çözüm yolunu veya açıklamanı yaz…"></textarea><button class="btn small" data-team-reply="'+p.id+'">YANITLA →</button></div>':"")+'</article>';
+ const acceptance=teamAcceptances.find(x=>x.post_id===p.id);
+ const postThanks=teamFeedback.filter(x=>x.target_type==="post"&&x.target_id===p.id&&x.feedback_type==="learned").length;
+ const myPostThanks=teamFeedback.some(x=>x.target_type==="post"&&x.target_id===p.id&&x.feedback_type==="learned"&&x.user_id===me.id);
+ const replyHtml=replies.map(r=>{
+  const person=members.find(x=>x.id===r.author_id)||{username:"Katılımcı"};
+  const helpful=teamFeedback.filter(x=>x.target_type==="reply"&&x.target_id===r.id&&x.feedback_type==="helpful").length;
+  const voted=teamFeedback.some(x=>x.target_type==="reply"&&x.target_id===r.id&&x.feedback_type==="helpful"&&x.user_id===me.id);
+  const isAccepted=acceptance?.reply_id===r.id;
+  return '<div class="team-reply '+(isAccepted?"team-reply-accepted":"")+'">'+avatar(person,"small")+'<div class="team-reply-content"><div class="team-reply-byline"><strong>'+esc(person.username)+(r.author_id===me.id?' · SEN':'')+'</strong><small>'+fmt(r.created_at)+'</small>'+(isAccepted?'<span class="team-accepted-label">KABUL EDİLEN ÇÖZÜM</span>':"")+'</div><p>'+esc(r.body).replace(/\n/g,"<br>")+'</p><div class="team-feedback-actions"><span>'+helpful+' faydalı onayı</span>'+(r.author_id!==me.id?'<button class="btn small '+(voted?"secondary":"ghost")+'" data-team-feedback="reply" data-target-id="'+r.id+'" data-feedback-type="helpful">'+(voted?"ONAYI GERİ AL":"FAYDALI BUL")+'</button>':"")+(p.author_id===me.id&&p.post_type==="help"&&!acceptance?'<button class="btn small" data-team-accept="'+r.id+'" data-post-id="'+p.id+'">ÇÖZÜM OLARAK SEÇ</button>':"")+'</div></div></div>';
+ }).join("");
+ const typeLabel=p.post_type==="teach"?"KONU ANLATIMI":acceptance?"ÇÖZÜLDÜ · ÇÖZÜM KABUL EDİLDİ":p.status==="resolved"?"ÇÖZÜLDÜ":"YARDIM TALEBİ";
+ return '<article class="panel team-post"><div class="team-post-head"><div class="team-post-author">'+avatar(author)+'<div><strong>'+esc(author.username)+'</strong><small>'+fmt(p.created_at)+' · '+esc(topic?.subject||"")+'</small></div></div><span class="team-type '+(p.post_type==="teach"?"teach":"help")+'">'+typeLabel+'</span></div><div class="eyebrow team-topic-label">'+esc(topic?.exam||"")+' / '+esc(topic?.title||p.topic_id)+'</div><h3>'+esc(p.title)+'</h3><p class="team-post-body">'+esc(p.body).replace(/\n/g,"<br>")+'</p>'+(p.post_type==="teach"?'<div class="team-post-learning"><strong>'+postThanks+'</strong><span>öğrenci bu anlatımın kendisine yardımcı olduğunu bildirdi.</span>'+(p.author_id!==me.id?'<button class="btn small '+(myPostThanks?"secondary":"ghost")+'" data-team-feedback="post" data-target-id="'+p.id+'" data-feedback-type="learned">'+(myPostThanks?"ÖĞRENME ONAYINI GERİ AL":"BU ANLATIMDAN YARARLANDIM")+'</button>':"")+'</div>':"")+'<div class="team-post-footer"><span>'+replies.length+' yanıt</span>'+(p.post_type==="help"&&p.status==="open"&&p.author_id===me.id&&!acceptance?'<button class="btn small secondary" data-team-resolve="'+p.id+'">ÇÖZÜLDÜ OLARAK KAPAT</button>':"")+'</div>'+(replies.length?'<div class="team-replies">'+replyHtml+'</div>':'<div class="team-no-replies">Henüz yanıt yok. İlk katkıyı sen yapabilirsin.</div>')+(p.status==="open"?'<div class="team-reply-compose"><textarea class="field" id="team-reply-'+p.id+'" rows="2" maxlength="2000" placeholder="Yanıtını, çözüm yolunu veya açıklamanı yaz…"></textarea><button class="btn small" data-team-reply="'+p.id+'">YANITLA →</button></div>':"")+'</article>';
 }
 function renderTeamwork(){
  const currentWeek=weekStart();
  const mine=teamCommitments.find(x=>x.user_id===me.id);
  const openCount=teamPosts.filter(x=>x.post_type==="help"&&x.status==="open").length;
  const teachCount=teamPosts.filter(x=>x.post_type==="teach").length;
+ const helpfulCount=teamFeedback.filter(x=>x.target_type==="reply"&&x.feedback_type==="helpful").length;
+ const learnedCount=teamFeedback.filter(x=>x.target_type==="post"&&x.feedback_type==="learned").length;
+ const acceptedCount=teamAcceptances.length;
  const visible=teamPosts.filter(p=>teamPostFilter==="all"||(teamPostFilter==="help"&&p.post_type==="help")||(teamPostFilter==="teach"&&p.post_type==="teach")||(teamPostFilter==="open"&&p.post_type==="help"&&p.status==="open")).sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
  const weeklyRows=members.map(p=>{
   const c=teamCommitments.find(x=>x.user_id===p.id);
   const done=progress.filter(x=>x.user_id===p.id&&x.is_completed&&x.completed_at&&x.completed_at.slice(0,10)>=currentWeek).length;
   const days=new Set(reports.filter(r=>r.user_id===p.id&&r.created_at&&r.created_at.slice(0,10)>=currentWeek).map(r=>r.created_at.slice(0,10))).size;
-  return {p,c,done,days};
+  const contribution=teamContributionMetrics(p.id);
+  return {p,c,done,days,contribution};
  });
  let html='<div class="eyebrow">— BİRLİKTE ÖĞRENME / KARŞILIKLI GELİŞİM</div><h1>EKİP <em>ÇALIŞMASI</em></h1><p class="muted">Bu alanın amacı yalnızca kendi hedefini tamamlamak değil; bildiğini paylaşmak, bilmediğini sormak ve odadaki herkesin ilerlemesine katkı vermektir.</p>';
- html+='<div class="stats team-stats"><article class="stat"><small>AÇIK YARDIM TALEBİ</small><strong>'+openCount+'</strong><span>Yanıt bekleyen konu</span></article><article class="stat"><small>KONU ANLATIMI</small><strong>'+teachCount+'</strong><span>Paylaşılan öğretici içerik</span></article><article class="stat"><small>HAFTALIK TAAHHÜT</small><strong>'+teamCommitments.length+' / '+members.length+'</strong><span>Hedefini paylaşan üye</span></article><article class="stat"><small>ODA KATKISI</small><strong>'+teamReplies.length+'</strong><span>Verilen akran yanıtı</span></article></div>';
+ html+='<div class="stats team-stats"><article class="stat"><small>AÇIK YARDIM TALEBİ</small><strong>'+openCount+'</strong><span>Yanıt bekleyen konu</span></article><article class="stat"><small>KONU ANLATIMI</small><strong>'+teachCount+'</strong><span>Paylaşılan öğretici içerik</span></article><article class="stat"><small>KABUL EDİLEN ÇÖZÜM</small><strong>'+acceptedCount+'</strong><span>Talep sahibi tarafından seçildi</span></article><article class="stat"><small>FAYDA ONAYI</small><strong>'+(helpfulCount+learnedCount)+'</strong><span>'+helpfulCount+' yanıt · '+learnedCount+' anlatım</span></article></div>';
  html+='<div class="team-layout"><section class="panel team-commitment"><div class="eyebrow">— HAFTALIK SORUMLULUK / '+currentWeek+'</div><h2>BU HAFTAKİ TAAHHÜDÜM</h2><p class="muted">Hedefini odayla paylaş. Diğer üyeler gelişimini takip edebilsin; sen de onların hedeflerine destek ol.</p><label class="field-label" for="team-goal">BU HAFTA NEYİ TAMAMLAYACAKSIN?</label><textarea id="team-goal" class="field" rows="3" maxlength="240" placeholder="Örn. Trigonometri temel oranlarını bitireceğim ve 3 test çözeceğim.">'+esc(mine?.goal_text||"")+'</textarea><div class="team-target-grid"><div><label class="field-label" for="team-target-topics">KONU HEDEFİ (1–15)</label><input id="team-target-topics" class="field" type="number" min="1" max="15" value="'+(mine?.target_topics||3)+'"></div><div><label class="field-label" for="team-target-days">ÇALIŞMA GÜNÜ (1–7)</label><input id="team-target-days" class="field" type="number" min="1" max="7" value="'+(mine?.target_days||4)+'"></div></div><button id="save-team-commitment" class="btn">HAFTALIK TAAHHÜDÜMÜ KAYDET →</button><p class="chart-note">İlerleme, konu programındaki gerçek tamamlanma kayıtları ve rapor günleri üzerinden gösterilir. Hedefi kaçırmak puan düşürmez.</p></section>';
- html+='<section class="panel team-roster"><div class="eyebrow">— EKİBİN HAFTALIK İLERLEMESİ</div><h2>BİRBİRİMİZİ TAKİP EDELİM</h2><div class="team-roster-list">'+weeklyRows.map(({p,c,done,days})=>{
+ html+='<section class="panel team-roster"><div class="eyebrow">— EKİBİN HAFTALIK İLERLEMESİ</div><h2>BİRBİRİMİZİ TAKİP EDELİM</h2><div class="team-roster-list">'+weeklyRows.map(({p,c,done,days,contribution})=>{
   const target=c?.target_topics||0,percent=target?Math.min(100,Math.round(done/target*100)):0;
-  return '<article class="team-roster-item">'+avatar(p)+'<div class="team-roster-info"><strong>'+esc(p.username)+(p.id===me.id?' · SEN':'')+'</strong><span>'+(c?esc(c.goal_text):'Bu hafta henüz hedef paylaşmadı.')+'</span>'+(c?'<div class="progressline"><i style="width:'+percent+'%"></i></div><small>'+done+'/'+target+' konu · '+days+'/'+c.target_days+' rapor günü</small>':'')+'</div><b class="team-commit-status '+(c?(percent>=100?'good':'pending'):'')+'">'+(c?(percent>=100?'HEDEF TAMAM':'TAKİPTE'):'BEKLENİYOR')+'</b></article>';
+  return '<article class="team-roster-item">'+avatar(p)+'<div class="team-roster-info"><strong>'+esc(p.username)+(p.id===me.id?' · SEN':'')+'</strong><span>'+(c?esc(c.goal_text):'Bu hafta henüz hedef paylaşmadı.')+'</span>'+(c?'<div class="progressline"><i style="width:'+percent+'%"></i></div><small>'+done+'/'+target+' konu · '+days+'/'+c.target_days+' rapor günü</small>':'')+'<small class="team-contribution-line">'+contribution.score+' katkı puanı · '+contribution.accepted+' kabul · '+contribution.helpful+' faydalı yanıt · '+contribution.learned+' öğretme onayı</small></div><b class="team-commit-status '+(c?(percent>=100?'good':'pending'):'')+'">'+(c?(percent>=100?'HEDEF TAMAM':'TAKİPTE'):'BEKLENİYOR')+'</b></article>';
  }).join('')+'</div></section></div>';
  html+='<section class="panel team-composer"><div class="eyebrow">— BİLGİ PAYLAŞIMI / YARDIM MASASI</div><h2>BİR KATKI BIRAK</h2><p class="muted">Takıldığın konuyu sor veya öğrendiğin bir konuyu arkadaşlarına anlat. Açık taleplere verilen yanıtlar bütün oda üyeleri tarafından görülebilir.</p><div class="team-compose-grid"><div><label class="field-label" for="team-post-type">PAYLAŞIM TÜRÜ</label><select id="team-post-type" class="field"><option value="help">YARDIM İSTİYORUM</option><option value="teach">KONU ANLATMAK İSTİYORUM</option></select></div><div><label class="field-label" for="team-topic">DERS / KONU</label><select id="team-topic" class="field">'+topics.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.exam+' · '+t.subject+' · '+t.title)+'</option>').join('')+'</select></div></div><label class="field-label" for="team-post-title">BAŞLIK (5–120 KARAKTER)</label><input id="team-post-title" class="field" maxlength="120" placeholder="Örn. Trigonometride birim çemberi anlamadım"><label class="field-label" for="team-post-body">AÇIKLAMA (15–3000 KARAKTER)</label><textarea id="team-post-body" class="field" rows="4" maxlength="3000" placeholder="Nerede zorlandığını veya arkadaşlarına hangi yöntemi anlatacağını açıkla."></textarea><button id="submit-team-post" class="btn">PAYLAŞIMI YAYINLA →</button></section>';
  html+='<section class="team-posts-section"><div class="sectionhead"><div><div class="eyebrow">— ODANIN ORTAK ÖĞRENME ALANI</div><h2>YARDIM VE KONU ANLATIMLARI</h2></div><select id="team-post-filter" class="field team-filter"><option value="all" '+(teamPostFilter==="all"?'selected':'')+'>TÜM PAYLAŞIMLAR</option><option value="help" '+(teamPostFilter==="help"?'selected':'')+'>YARDIM TALEPLERİ</option><option value="teach" '+(teamPostFilter==="teach"?'selected':'')+'>KONU ANLATIMLARI</option><option value="open" '+(teamPostFilter==="open"?'selected':'')+'>AÇIK TALEPLER</option></select></div>';
@@ -259,6 +276,24 @@ function renderTeamwork(){
   await refreshAndRender();toast(postType==="help"?"Yardım talebin odaya açıldı.":"Konu anlatımın odayla paylaşıldı.");
  });
  $("#team-post-filter")?.addEventListener("change",e=>{teamPostFilter=e.target.value;renderTeamwork()});
+ document.querySelectorAll("[data-team-feedback]").forEach(button=>button.addEventListener("click",async()=>{
+  const targetType=button.dataset.teamFeedback,targetId=button.dataset.targetId,feedbackType=button.dataset.feedbackType;
+  const existing=teamFeedback.find(x=>x.target_type===targetType&&x.target_id===targetId&&x.feedback_type===feedbackType&&x.user_id===me.id);
+  if(existing){
+   const {error}=await sb.from("room_learning_feedback").delete().eq("id",existing.id).eq("user_id",me.id);
+   if(error){toast("Onay geri alınamadı: "+error.message);return}
+  }else{
+   const {error}=await sb.from("room_learning_feedback").insert({challenge_id:challenge.id,target_type:targetType,target_id:targetId,feedback_type:feedbackType,user_id:me.id});
+   if(error){toast("Katkı onayı kaydedilemedi: "+error.message);return}
+  }
+  await refreshAndRender();
+ }));
+ document.querySelectorAll("[data-team-accept]").forEach(button=>button.addEventListener("click",async()=>{
+  const {error}=await sb.rpc("accept_room_learning_answer",{p_challenge_id:challenge.id,p_post_id:button.dataset.postId,p_reply_id:button.dataset.teamAccept});
+  if(error){toast("Çözüm seçilemedi: "+error.message);return}
+  await refreshAndRender();toast("Yanıtı çözüm olarak kabul ettin. Katkı kaydedildi.");
+ }));
+
  document.querySelectorAll("[data-team-reply]").forEach(button=>button.addEventListener("click",async()=>{
   const postId=button.dataset.teamReply,body=$("#team-reply-"+postId)?.value.trim()||"";
   if(!body){toast("Yanıt alanı boş olamaz.");return}
@@ -276,11 +311,19 @@ function renderTeamwork(){
 
 function renderApp(){ $("#app").innerHTML=appShell();renderDashboard();renderGrowth();renderPersonalSettings();renderQuiz();renderTeamwork();renderCalendar();renderReports();renderLeaderboard();renderAnalytics();renderPool();renderManagement();if(active==="site-admin")renderSiteAdmin();if(active==="chat")renderChat();$("#copy-code").onclick=()=>{navigator.clipboard.writeText(challenge.invite_code).then(()=>toast("Oda kodu kopyalandı: "+challenge.invite_code)).catch(()=>toast("Oda kodu: "+challenge.invite_code))};$("#edit-profile").onclick=()=>showEditProfile()}
 
+function teamContributionMetrics(id){
+ const helpful=teamFeedback.filter(x=>x.target_type==="reply"&&x.feedback_type==="helpful"&&teamReplies.some(r=>r.id===x.target_id&&r.author_id===id)).length;
+ const learned=teamFeedback.filter(x=>x.target_type==="post"&&x.feedback_type==="learned"&&teamPosts.some(p=>p.id===x.target_id&&p.author_id===id)).length;
+ const accepted=teamAcceptances.filter(a=>teamReplies.some(r=>r.id===a.reply_id&&r.author_id===id)).length;
+ return {helpful,learned,accepted,score:helpful*2+learned*3+accepted*5};
+}
+
 function profileMetrics(id){
  const ps=memberProgress(id),rs=memberReports(id),ts=attempts.filter(x=>x.user_id===id),qs=quizQuestions.filter(x=>x.author_id===id),answers=quizAssignments.filter(x=>x.answerer_id===id),correct=answers.filter(x=>x.is_correct).length,mins=rs.reduce((n,x)=>n+(Number(x.duration_minutes)||0),0);
  const now=Date.now(),week=now-7*86400000,month=now-30*86400000;
  const recent=(rows,key)=>rows.filter(x=>x[key]&&new Date(x[key]).getTime()>=week).length;
- return {topics:ps.length,reports:rs.length,tests:ts.length,questions:qs.length,answers:answers.length,correct,minutes:mins,weekTopics:recent(ps,"completed_at"),monthTopics:ps.filter(x=>x.completed_at&&new Date(x.completed_at).getTime()>=month).length,weekReports:recent(rs,"created_at")};
+ const contribution=teamContributionMetrics(id);
+ return {topics:ps.length,reports:rs.length,tests:ts.length,questions:qs.length,answers:answers.length,correct,minutes:mins,weekTopics:recent(ps,"completed_at"),monthTopics:ps.filter(x=>x.completed_at&&new Date(x.completed_at).getTime()>=month).length,weekReports:recent(rs,"created_at"),...contribution};
 }
 function profileTitles(id){
  const m=profileMetrics(id),out=[];
@@ -295,6 +338,10 @@ function profileTitles(id){
  if(m.questions>=1)out.push({name:"Bilgi Paylaşımı",desc:"İlk sorusunu hazırladı."});
  if(m.questions>=5)out.push({name:"Soru Üreticisi",desc:"5 soru hazırladı."});
  if(m.correct>=5)out.push({name:"Doğru Cevap Serisi",desc:"5 doğru cevap verdi."});
+ if(m.helpful>=1)out.push({name:"İlk Faydalı Yanıt",desc:"Bir yanıtı oda arkadaşlarınca faydalı bulundu."});
+ if(m.accepted>=1)out.push({name:"Çözüm Ortağı",desc:"Bir yardım talebinde çözümü kabul edildi."});
+ if(m.learned>=3)out.push({name:"İyi Anlatıcı",desc:"Üç öğrenci anlatımından yararlandığını bildirdi."});
+ if(m.score>=25)out.push({name:"Ekip Rehberi",desc:"25 katkı puanına ulaştı."});
  return out;
 }
 function profileActivity(id){
@@ -309,7 +356,7 @@ function profileActivity(id){
 function profileDate(value){if(!value)return "Tarih yok";const d=new Date(value);return Number.isNaN(d.getTime())?"Tarih yok":d.toLocaleString("tr-TR",{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"})}
 function renderProfileShowcase(id,compact=false){
  const p=members.find(x=>x.id===id)||me,m=profileMetrics(id),titles=profileTitles(id),activity=profileActivity(id),pct=Math.min(100,Math.round(m.topics/305*100));
- return '<section class="profile-showcase"><div class="profile-showcase-head"><div><div class="eyebrow">— KATILIMCI KİMLİK KARTI</div><h2>'+esc(p.nickname||p.username)+'</h2><p class="muted">'+esc(p.username)+(p.role==="owner"?" · ODA SAHİBİ":" · ODA KATILIMCISI")+'</p></div>'+avatar(p,"profile-seal")+'</div><div class="profile-stat-grid"><article><small>KONU</small><b>'+m.topics+'</b></article><article><small>TEST</small><b>'+m.tests+'</b></article><article><small>RAPOR</small><b>'+m.reports+'</b></article><article><small>ÇALIŞMA SÜRESİ</small><b>'+Math.floor(m.minutes/60)+'<i>s</i> '+(m.minutes%60)+'<i>dk</i></b></article></div><div class="profile-progress"><div><span>305 KONULUK PROGRAM</span><b>%'+pct+'</b></div><div class="progressline"><i style="width:'+pct+'%"></i></div></div><div class="profile-periods"><div><b>'+m.weekTopics+'</b><span>Son 7 gün konu</span></div><div><b>'+m.monthTopics+'</b><span>Son 30 gün konu</span></div><div><b>'+m.weekReports+'</b><span>Bu hafta rapor</span></div></div><div class="profile-section-title"><small>— KAZANILAN UNVANLAR</small><span>'+titles.length+' / 11</span></div><div class="profile-titles">'+(titles.length?titles.map(x=>'<span class="profile-title" title="'+esc(x.desc)+'">◆ '+esc(x.name)+'</span>').join(""):'<p class="muted">İlk unvanın, ilk çalışma kaydınla açılacak.</p>')+'</div>'+(compact?"":'<div class="profile-section-title"><small>— SON ÇALIŞMALAR</small><span>EN SON 12 KAYIT</span></div><div class="profile-timeline">'+(activity.length?activity.map(x=>'<article class="profile-activity"><i class="activity-mark '+x.kind+'"></i><div><b>'+esc(x.label)+'</b><span>'+esc(x.detail)+'</span></div><time>'+profileDate(x.date)+'</time></article>').join(""):'<p class="muted">Henüz görüntülenecek çalışma kaydı yok.</p>')+'</div>')+'</section>';
+ return '<section class="profile-showcase"><div class="profile-showcase-head"><div><div class="eyebrow">— KATILIMCI KİMLİK KARTI</div><h2>'+esc(p.nickname||p.username)+'</h2><p class="muted">'+esc(p.username)+(p.role==="owner"?" · ODA SAHİBİ":" · ODA KATILIMCISI")+'</p></div>'+avatar(p,"profile-seal")+'</div><div class="profile-stat-grid"><article><small>KONU</small><b>'+m.topics+'</b></article><article><small>TEST</small><b>'+m.tests+'</b></article><article><small>RAPOR</small><b>'+m.reports+'</b></article><article><small>ÇALIŞMA SÜRESİ</small><b>'+Math.floor(m.minutes/60)+'<i>s</i> '+(m.minutes%60)+'<i>dk</i></b></article></div><div class="profile-progress"><div><span>305 KONULUK PROGRAM</span><b>%'+pct+'</b></div><div class="progressline"><i style="width:'+pct+'%"></i></div></div><div class="profile-periods"><div><b>'+m.weekTopics+'</b><span>Son 7 gün konu</span></div><div><b>'+m.monthTopics+'</b><span>Son 30 gün konu</span></div><div><b>'+m.weekReports+'</b><span>Bu hafta rapor</span></div></div><div class="team-profile-contribution"><div><small>— EKİBE KATKI</small><strong>'+m.score+'</strong><span>Katkı puanı</span></div><div><b>'+m.accepted+'</b><span>Kabul edilen çözüm</span></div><div><b>'+m.helpful+'</b><span>Faydalı yanıt</span></div><div><b>'+m.learned+'</b><span>Öğretme onayı</span></div></div><div class="profile-section-title"><small>— KAZANILAN UNVANLAR</small><span>'+titles.length+' / 16</span></div><div class="profile-titles">'+(titles.length?titles.map(x=>'<span class="profile-title" title="'+esc(x.desc)+'">◆ '+esc(x.name)+'</span>').join(""):'<p class="muted">İlk unvanın, ilk çalışma kaydınla açılacak.</p>')+'</div>'+(compact?"":'<div class="profile-section-title"><small>— SON ÇALIŞMALAR</small><span>EN SON 12 KAYIT</span></div><div class="profile-timeline">'+(activity.length?activity.map(x=>'<article class="profile-activity"><i class="activity-mark '+x.kind+'"></i><div><b>'+esc(x.label)+'</b><span>'+esc(x.detail)+'</span></div><time>'+profileDate(x.date)+'</time></article>').join(""):'<p class="muted">Henüz görüntülenecek çalışma kaydı yok.</p>')+'</div>')+'</section>';
 }
 
 function renderPersonalSettings(){
