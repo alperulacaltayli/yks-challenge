@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])), fmt=d=>d?new Date(d).toLocaleDateString("tr-TR",{day:"2-digit",month:"short",year:"numeric"}):"—";
-const cfg=window.YKS_CONFIG||{},KEY="yks-challenge-profile-v2";let sb,topics=[],tests=[],me=null,challenge=null,members=[],progress=[],reports=[],attempts=[],weeklyGoal=null,joinRequests=[],myJoinRequests=[],quizGames=[],quizGameMembers=[],quizQuestions=[],quizAssignments=[],quizReveals=[],quizMastery=[],quizReports=[],adminGroups=[],teamPosts=[],teamReplies=[],teamCommitments=[],teamFeedback=[],teamAcceptances=[],teamPostFilter="all",active="dashboard",selected=null,channel=null,chatLoadToken=0,chatSending=false;
+const cfg=window.YKS_CONFIG||{},KEY="yks-challenge-profile-v2";let sb,topics=[],tests=[],me=null,challenge=null,members=[],progress=[],reports=[],attempts=[],weeklyGoal=null,joinRequests=[],myJoinRequests=[],quizGames=[],quizGameMembers=[],quizQuestions=[],quizAssignments=[],quizReveals=[],quizMastery=[],quizReports=[],adminGroups=[],teamPosts=[],teamReplies=[],teamCommitments=[],teamFeedback=[],teamAcceptances=[],teamContributionTotals=[],teamPostFilter="all",active="dashboard",selected=null,channel=null,chatLoadToken=0,chatSending=false;
 const THEME_KEY="yks-challenge-theme-v1";
 const THEME_PRESETS={military:{label:"Askerî Gri",color:"#9AA6B2"},classic:{label:"Klasik Kahverengi",color:"#B58A62"},gold:{label:"Değerli Sarı",color:"#D4AF37"}};
 function hexToHsl(hex){const v=String(hex||"").replace("#","");if(!/^[0-9a-fA-F]{6}$/.test(v))return null;let r=parseInt(v.slice(0,2),16)/255,g=parseInt(v.slice(2,4),16)/255,b=parseInt(v.slice(4,6),16)/255;const max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min;let h=0,s=0,l=(max+min)/2;if(d){s=d/(1-Math.abs(2*l-1));if(max===r)h=((g-b)/d)%6;else if(max===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60;if(h<0)h+=360}return {h:Math.round(h),s:Math.round(s*100),l:Math.round(l*100)}}
@@ -73,7 +73,7 @@ async function renderSiteAdminMessages(groupId=null){
 }
 async function loadRoomChoice(){const {data:ms,error}=await sb.from("challenge_members").select("challenge_id,role").eq("user_id",me.id).maybeSingle();if(error){$("#app").innerHTML='<div class="room-gate"><h2>ODA BİLGİSİ ALINAMADI</h2><p>'+esc(error.message)+'</p></div>';return}if(!ms){if(me.id==="837e9326-6414-45df-82b2-66278935413b"){members=[me];active="site-admin";showSiteAdminWorkspace();return}const {data:req,error:re}=await sb.from("challenge_join_requests").select("id,status,created_at").eq("user_id",me.id).order("created_at",{ascending:false}).limit(5);if(re){$("#app").innerHTML='<div class="room-gate"><h2>BAŞVURU DURUMU ALINAMADI</h2><p>'+esc(re.message)+'</p></div>';return}myJoinRequests=req||[];showRoomGate();return}const {data:c,error:ce}=await sb.from("challenges").select("*").eq("id",ms.challenge_id).single();if(ce){toast(ce.message);return}challenge=c;await refreshRoom();renderApp();subscribe()}
 async function refreshRoom(){
- const [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc,tf,tac]=await Promise.all([
+ const [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc,tf,tac,tct]=await Promise.all([
   sb.from("challenge_members").select("user_id,role,profiles(id,username,nickname,avatar_color,avatar_url)").eq("challenge_id",challenge.id),
   sb.from("topic_progress").select("*").eq("challenge_id",challenge.id),
   sb.from("reports").select("*").eq("challenge_id",challenge.id).order("created_at",{ascending:false}),
@@ -91,13 +91,14 @@ async function refreshRoom(){
   sb.from("room_learning_replies").select("*").eq("challenge_id",challenge.id).order("created_at",{ascending:true}).limit(250),
   sb.from("room_weekly_commitments").select("*").eq("challenge_id",challenge.id).eq("week_start",weekStart()),
   sb.from("room_learning_feedback").select("*").eq("challenge_id",challenge.id),
-  sb.from("room_learning_acceptances").select("*").eq("challenge_id",challenge.id)
+  sb.from("room_learning_acceptances").select("*").eq("challenge_id",challenge.id),
+  sb.from("room_learning_contribution_totals").select("*").eq("challenge_id",challenge.id)
  ]);
- for(const x of [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc,tf,tac])if(x.error)throw x.error;
+ for(const x of [m,p,r,a,g,qg,qm,qq,qa,qr,qmstr,qlr,jr,tp,tr,tc,tf,tac,tct])if(x.error)throw x.error;
  members=(m.data||[]).map(x=>({...x.profiles,id:x.user_id,role:x.role}));
  progress=p.data||[];reports=r.data||[];attempts=a.data||[];weeklyGoal=g.data||null;
  quizGames=qg.data||[];quizGameMembers=qm.data||[];quizQuestions=qq.data||[];
- quizAssignments=qa.data||[];quizReveals=qr.data||[];quizMastery=qmstr.data||[];quizReports=qlr.data||[];joinRequests=jr.data||[];teamPosts=tp.data||[];teamReplies=tr.data||[];teamCommitments=tc.data||[];teamFeedback=tf.data||[];teamAcceptances=tac.data||[];
+ quizAssignments=qa.data||[];quizReveals=qr.data||[];quizMastery=qmstr.data||[];quizReports=qlr.data||[];joinRequests=jr.data||[];teamPosts=tp.data||[];teamReplies=tr.data||[];teamCommitments=tc.data||[];teamFeedback=tf.data||[];teamAcceptances=tac.data||[];teamContributionTotals=tct.data||[];
  me=members.find(x=>x.id===me.id)||me
 }
 function subscribe(){
@@ -312,9 +313,10 @@ function renderTeamwork(){
 function renderApp(){ $("#app").innerHTML=appShell();renderDashboard();renderGrowth();renderPersonalSettings();renderQuiz();renderTeamwork();renderCalendar();renderReports();renderLeaderboard();renderAnalytics();renderPool();renderManagement();if(active==="site-admin")renderSiteAdmin();if(active==="chat")renderChat();$("#copy-code").onclick=()=>{navigator.clipboard.writeText(challenge.invite_code).then(()=>toast("Oda kodu kopyalandı: "+challenge.invite_code)).catch(()=>toast("Oda kodu: "+challenge.invite_code))};$("#edit-profile").onclick=()=>showEditProfile()}
 
 function teamContributionMetrics(id){
- const helpful=teamFeedback.filter(x=>x.target_type==="reply"&&x.feedback_type==="helpful"&&teamReplies.some(r=>r.id===x.target_id&&r.author_id===id)).length;
- const learned=teamFeedback.filter(x=>x.target_type==="post"&&x.feedback_type==="learned"&&teamPosts.some(p=>p.id===x.target_id&&p.author_id===id)).length;
- const accepted=teamAcceptances.filter(a=>teamReplies.some(r=>r.id===a.reply_id&&r.author_id===id)).length;
+ const rows=teamContributionTotals.filter(x=>x.user_id===id);
+ const helpful=rows.reduce((n,x)=>n+Number(x.helpful_answers||0),0);
+ const accepted=rows.reduce((n,x)=>n+Number(x.accepted_answers||0),0);
+ const learned=rows.reduce((n,x)=>n+Number(x.teaching_thanks||0),0);
  return {helpful,learned,accepted,score:helpful*2+learned*3+accepted*5};
 }
 
