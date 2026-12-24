@@ -10,7 +10,7 @@ Millî Eğitim Bakanlığının **Millî Eğitim İstatistikleri, Örgün Eğiti
 
 Bu 9. sınıf kuşağı, olağan sınıf ilerleyişi varsayımıyla 2026/27 öğretim yılında 11. sınıfta ve 2028 YKS kuşağındadır. Sayı, 2028 YKS'ye başvuracak kesin aday sayısı değildir; lise başlangıcındaki kuşak büyüklüğünü gösteren resmî bir başlangıç verisidir.
 
-Kaynak: [MEB 2024/25 resmî istatistikleri, tablo 2.12 (PDF sayfa 189)](https://sgb.meb.gov.tr/istatistik_k/2425.pdf#page=189).
+Kaynak: [MEB 2024/25 resmî istatistikleri, tablo 2.12 (yayın sayfası 162; PDF görüntüleyicide 189. sayfa)](https://sgb.meb.gov.tr/istatistik_k/2425.pdf#page=189).
 
 ## Uygulanan oran
 
