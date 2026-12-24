@@ -22,6 +22,18 @@ Konu kataloğunda 305 konu bulunduğu için:
 
 Arayüzde konu başına **yaklaşık 3.592 kişilik kuşak payı** gösterilir.
 
+| Tamamlanan konu | Eşdeğer kuşak payı |
+|---:|---:|
+| 1 | yaklaşık 3.592 |
+| 5 | yaklaşık 17.959 |
+| 10 | yaklaşık 35.918 |
+| 20 | yaklaşık 71.835 |
+| 50 | yaklaşık 179.588 |
+| 100 | yaklaşık 359.176 |
+| 305 | 1.095.487 |
+
+Hesaplamada önce toplam konu sayısıyla orantı kurulur, ekranda en yakın tam kişiye yuvarlanır:
+
 - Günlük pay = bugün tamamlanan konu sayısı × 1.095.487 ÷ 305
 - Toplam pay = tamamlanan konu sayısı × 1.095.487 ÷ 305
 
