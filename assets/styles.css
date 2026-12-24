@@ -225,3 +225,40 @@ body{background:radial-gradient(ellipse at 70% -20%,hsl(var(--theme-h,95) 18% 18
 .study-sources a{font-size:10px;color:var(--light)}
 @media(max-width:850px){.study-principles{grid-template-columns:repeat(2,minmax(0,1fr))}.study-steps{grid-template-columns:1fr}.study-lower{grid-template-columns:1fr}.study-checklist{grid-template-columns:1fr}}
 @media(max-width:560px){.study-manifesto{padding:22px;gap:10px}.study-seal{flex-basis:78px;width:78px;height:78px}.study-seal strong{font-size:30px}.study-seal span{font-size:7px}.study-principles{grid-template-columns:1fr}.study-review-grid{grid-template-columns:1fr}.study-steps article{gap:10px}.study-steps article>span{flex-basis:88px}}
+
+/* YKS Cephesi — konu tamamlama ve kuşak payı */
+.war-intro{max-width:850px;margin:10px 0 18px}
+.war-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.war-stats .stat strong{font-size:clamp(27px,3vw,38px)}
+.war-advantage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.war-advantage{padding:16px;background:var(--panel);border:1px solid var(--line);min-width:0}
+.war-advantage small{font:9px var(--mono);letter-spacing:1px;color:var(--dim)}
+.war-advantage strong{display:block;font:800 clamp(24px,3vw,36px) var(--display);color:var(--light);margin:7px 0}
+.war-advantage p{font-size:10px;line-height:1.55;color:var(--muted);margin:0}
+.war-cohort-equation{margin:10px 0 18px;padding:11px 14px;border-left:2px solid var(--olive);background:var(--panel);font-size:11px;color:var(--muted)}
+.war-cohort-equation b{color:var(--light);font-family:var(--mono)}
+.war-cohort-equation span{margin-left:6px;color:var(--dim);font-size:10px}
+.war-fronts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.war-side{background:var(--panel);border:1px solid var(--line);min-width:0;padding:16px}
+.war-side.friendly-side{border-top:2px solid var(--olive)}
+.war-side.enemy-side{border-top:2px solid #95645a}
+.war-side-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.war-side-heading small{font:9px var(--mono);letter-spacing:1.1px;color:var(--dim)}
+.war-side-heading h2{font:700 21px var(--display);margin:5px 0}
+.war-side-heading p{font-size:10px;line-height:1.5;color:var(--muted);margin:0}
+.war-side-heading>b{font:10px var(--mono);white-space:nowrap;color:var(--light);padding:8px;background:var(--panel2);border:1px solid var(--line)}
+.war-units{display:grid;grid-template-columns:repeat(auto-fill,minmax(43px,1fr));gap:9px;min-height:48px}
+.war-unit{width:100%;max-width:54px;justify-self:center;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;padding:0;border:1px solid var(--line);font:9px var(--mono);transition:transform .14s,border-color .14s,background .14s}
+.war-unit span{font-size:9px}
+.war-unit.friendly{cursor:pointer;color:#dce9c9;background:radial-gradient(circle at 35% 30%,#536849,#273823 72%);border-color:#8da576;box-shadow:inset 0 0 0 3px #ffffff08,0 0 12px #8da57616}
+.war-unit.friendly:hover{transform:translateY(-2px) scale(1.06);border-color:#d1e2b5;box-shadow:0 0 0 3px #9db78622,0 0 18px #9db78628}
+.war-unit.enemy{color:#d6aaa1;background:radial-gradient(circle at 35% 30%,#583b37,#2b201f 72%);border-color:#86564e;opacity:.88}
+.war-unit:disabled{cursor:default}
+.war-empty{grid-column:1/-1;padding:22px 12px;text-align:center;color:var(--muted);font-size:11px;line-height:1.6;border:1px dashed var(--line)}
+.war-method-note{margin-top:12px;padding:15px 17px;background:var(--panel);border:1px solid var(--line)}
+.war-method-note>b{font:10px var(--mono);letter-spacing:.8px;color:var(--light)}
+.war-method-note p{font-size:10px;line-height:1.7;color:var(--muted);margin:7px 0 0}
+.war-method-note a{color:var(--light);white-space:nowrap}
+@media(max-width:900px){.war-fronts{grid-template-columns:1fr}}
+@media(max-width:680px){.war-stats,.war-advantage-grid{grid-template-columns:1fr 1fr}.war-advantage-grid .war-advantage:last-child{grid-column:1/-1}.war-side{padding:12px}.war-side-heading h2{font-size:18px}.war-units{grid-template-columns:repeat(auto-fill,minmax(39px,1fr));gap:7px}.war-unit{max-width:48px}}
+@media(max-width:420px){.war-stats{grid-template-columns:1fr 1fr}.war-stats .stat:last-child{grid-column:1/-1}.war-side-heading{display:block}.war-side-heading>b{display:inline-block;margin-top:9px}}
