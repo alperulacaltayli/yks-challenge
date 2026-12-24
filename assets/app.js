@@ -63,7 +63,10 @@ async function renderSiteAdminUsers(){
  const draw=()=>{
   const q=$("#admin-user-search").value.trim().toLocaleLowerCase("tr");
   const filtered=users.filter(u=>(u.username||"").toLocaleLowerCase("tr").includes(q)||(u.nickname||"").toLocaleLowerCase("tr").includes(q)||(u.groups||[]).some(g=>(g.name||"").toLocaleLowerCase("tr").includes(q)));
-  list.innerHTML=filtered.length?filtered.map(u=>'<article class="admin-member" style="padding:14px 4px;border-bottom:1px solid var(--line)">'+avatar({username:u.username||"Kullanıcı",avatar_color:u.avatar_color,avatar_url:u.avatar_url})+'<div style="flex:1;min-width:0"><strong>'+esc(u.username||"İsimsiz kullanıcı")+'</strong><small>'+esc(u.nickname||"Lakap belirtilmemiş")+' · İlk kayıt: '+fmt(u.registered_at)+'</small><small>'+(u.groups||[]).length?u.groups.map(g=>esc(g.name)+' ('+(g.role==="owner"?"Kurucu":"Üye")+')').join(" · "):"Henüz bir gruba katılmamış"+'</small></div><span class="owner-lock">'+esc(u.avatar_color||"RENK YOK")+'</span></article>').join(""):'<div class="empty">Aramayla eşleşen kayıt bulunamadı.</div>';
+  list.innerHTML=filtered.length?filtered.map(u=>{
+   const groupNames=(u.groups||[]).map(g=>esc(g.name)+" ("+(g.role==="owner"?"Kurucu":"Üye")+")").join(" · ")||"Henüz bir gruba katılmamış";
+   return '<article class="admin-member" style="padding:14px 4px;border-bottom:1px solid var(--line)">'+avatar({username:u.username||"Kullanıcı",avatar_color:u.avatar_color,avatar_url:u.avatar_url})+'<div style="flex:1;min-width:0"><strong>'+esc(u.username||"İsimsiz kullanıcı")+'</strong><small>'+esc(u.nickname||"Lakap belirtilmemiş")+' · İlk kayıt: '+fmt(u.registered_at)+'</small><small>'+groupNames+'</small></div><span class="owner-lock">'+esc(u.avatar_color||"RENK YOK")+'</span></article>';
+  }).join(""):'<div class="empty">Aramayla eşleşen kayıt bulunamadı.</div>';
  };
  $("#admin-user-search").oninput=draw;draw();
 }
