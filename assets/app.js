@@ -47,9 +47,25 @@ function showJoinApplication(code){
 function showSiteAdminWorkspace(view="groups"){
  challenge={id:null,owner_id:null,name:"Merkezî Yönetim",invite_code:"—"};
  members=[me];
- const groupsActive=view==="groups"?"active":"",messagesActive=view==="messages"?"active":"";
- $("#app").innerHTML='<div class="layout"><aside class="sidebar"><a class="brand" href="#"><b>YC</b><span>YKS CHALLENGE<small>MERKEZÎ YÖNETİM</small></span></a><div class="navlabel">YÖNETİM</div><nav><button class="nav '+groupsActive+'" data-admin-page="groups">⚑　Genel Yönetim</button><button class="nav '+messagesActive+'" data-admin-page="messages">✉　Grup Mesajları</button><button class="nav" data-admin-roomgate>＋　Oda / Grup Ekranı</button></nav><div class="sidefoot">● YÖNETİCİ OTURUMU AKTİF<small>Tüm gruplar üzerinde yetki</small></div></aside><main><header><span>YKS 2028　/　<b>'+(view==="messages"?"GRUP MESAJLARI":"GENEL YÖNETİM")+'</b></span><span>'+esc(me.username||"Yönetici")+'</span></header><section id="site-admin" class="page '+groupsActive+'"></section><section id="site-admin-messages" class="page '+messagesActive+'"></section><footer>YKS CHALLENGE / 2028 <span>MERKEZÎ YÖNETİM</span></footer></main></div>';
- if(view==="messages")renderSiteAdminMessages();else renderSiteAdmin();
+ const groupsActive=view==="groups"?"active":"",messagesActive=view==="messages"?"active":"",usersActive=view==="users"?"active":"";
+ $("#app").innerHTML='<div class="layout"><aside class="sidebar"><a class="brand" href="#"><b>YC</b><span>YKS CHALLENGE<small>MERKEZÎ YÖNETİM</small></span></a><div class="navlabel">YÖNETİM</div><nav><button class="nav '+groupsActive+'" data-admin-page="groups">⚑　Genel Yönetim</button><button class="nav '+messagesActive+'" data-admin-page="messages">✉　Grup Mesajları</button><button class="nav '+usersActive+'" data-admin-page="users">▤　Kullanıcı Kayıtları</button><button class="nav" data-admin-roomgate>＋　Oda / Grup Ekranı</button></nav><div class="sidefoot">● YÖNETİCİ OTURUMU AKTİF<small>Tüm gruplar üzerinde yetki</small></div></aside><main><header><span>YKS 2028　/　<b>'+(view==="messages"?"GRUP MESAJLARI":"GENEL YÖNETİM")+'</b></span><span>'+esc(me.username||"Yönetici")+'</span></header><section id="site-admin" class="page '+groupsActive+'"></section><section id="site-admin-messages" class="page '+messagesActive+'"></section><section id="site-admin-users" class="page '+usersActive+'"></section><footer>YKS CHALLENGE / 2028 <span>MERKEZÎ YÖNETİM</span></footer></main></div>';
+ if(view==="messages")renderSiteAdminMessages();else if(view==="users")renderSiteAdminUsers();else renderSiteAdmin();
+}
+async function renderSiteAdminUsers(){
+ const page=$("#site-admin-users");if(!page)return;
+ page.innerHTML='<div class="eyebrow">— MERKEZÎ YÖNETİM / KATILIMCI KAYITLARI</div><h1>KULLANICI <em>KAYITLARI</em></h1><p class="muted">İlk girişte doldurulan katılımcı kimliği formundaki bilgiler yalnızca merkezî yöneticiye gösterilir. Kullanıcı adı, profil rengi, varsa lakap ve bağlı olduğu gruplar burada listelenir.</p><div class="panel"><div class="stats"><article class="stat"><small>TOPLAM KAYIT</small><strong id="admin-user-count">—</strong><span>Profil oluşturmuş hesaplar</span></article><article class="stat"><small>GRUBA KATILAN</small><strong id="admin-user-grouped">—</strong><span>En az bir grupta bulunan</span></article></div><label class="field-label" for="admin-user-search">KULLANICI ARA</label><input id="admin-user-search" class="field" placeholder="Kullanıcı adı veya grup adı"><div id="admin-user-list"><div class="empty">Kayıtlar yükleniyor…</div></div></div>';
+ const {data,error}=await sb.rpc("admin_list_user_registrations");
+ const list=$("#admin-user-list");
+ if(error){list.innerHTML='<div class="empty">Kayıtlar alınamadı: '+esc(error.message)+'</div>';return}
+ const users=Array.isArray(data)?data:[];
+ $("#admin-user-count").textContent=users.length;
+ $("#admin-user-grouped").textContent=users.filter(u=>(u.groups||[]).length).length;
+ const draw=()=>{
+  const q=$("#admin-user-search").value.trim().toLocaleLowerCase("tr");
+  const filtered=users.filter(u=>(u.username||"").toLocaleLowerCase("tr").includes(q)||(u.nickname||"").toLocaleLowerCase("tr").includes(q)||(u.groups||[]).some(g=>(g.name||"").toLocaleLowerCase("tr").includes(q)));
+  list.innerHTML=filtered.length?filtered.map(u=>'<article class="admin-member" style="padding:14px 4px;border-bottom:1px solid var(--line)">'+avatar({username:u.username||"Kullanıcı",avatar_color:u.avatar_color,avatar_url:u.avatar_url})+'<div style="flex:1;min-width:0"><strong>'+esc(u.username||"İsimsiz kullanıcı")+'</strong><small>'+esc(u.nickname||"Lakap belirtilmemiş")+' · İlk kayıt: '+fmt(u.registered_at)+'</small><small>'+(u.groups||[]).length?u.groups.map(g=>esc(g.name)+' ('+(g.role==="owner"?"Kurucu":"Üye")+')').join(" · "):"Henüz bir gruba katılmamış"+'</small></div><span class="owner-lock">'+esc(u.avatar_color||"RENK YOK")+'</span></article>').join(""):'<div class="empty">Aramayla eşleşen kayıt bulunamadı.</div>';
+ };
+ $("#admin-user-search").oninput=draw;draw();
 }
 async function renderSiteAdminMessages(groupId=null){
  const page=$("#site-admin-messages");if(!page)return;
