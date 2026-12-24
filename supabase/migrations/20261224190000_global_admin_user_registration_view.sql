@@ -1,4 +1,4 @@
-create or replace function public.admin_list_user_registrations()
+create or replace function private.admin_list_user_registrations()
 returns jsonb
 language plpgsql
 security definer
@@ -39,6 +39,19 @@ begin
 
   return result;
 end;
+$$;
+
+revoke all on function private.admin_list_user_registrations() from public, anon;
+grant usage on schema private to authenticated;
+grant execute on function private.admin_list_user_registrations() to authenticated;
+
+create or replace function public.admin_list_user_registrations()
+returns jsonb
+language sql
+security invoker
+set search_path = ''
+as $$
+  select private.admin_list_user_registrations();
 $$;
 
 revoke all on function public.admin_list_user_registrations() from public, anon;
