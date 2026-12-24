@@ -1,28 +1,30 @@
 # YKS 2028 kuşak payı — hesaplama notu
 
-## Kullanılan başlangıç verisi
+## Kullanılan öğrenci grubu
 
-Millî Eğitim Bakanlığının **Millî Eğitim İstatistikleri, Örgün Eğitim 2024/25** yayınının 2.12 numaralı tablosunda Türkiye genelinde 9. sınıf öğrenci sayısı:
+Hedef grup, 2026/27 eğitim öğretim yılında 11. sınıfta bulunan ve olağan sınıf ilerleyişiyle 2028 YKS'ye girecek öğrenci kuşağıdır.
 
-- Erkek: 755.120
-- Kız: 663.940
-- Toplam: **1.419.060**
+MEB'in 30 Eylül 2026 tarihinde yayımladığı **Millî Eğitim İstatistikleri, Örgün Eğitim 2025/26** raporunun 2.12 numaralı tablosunda, 2025/26 yılında 10. sınıfta bulunan öğrenci sayısı:
 
-Bu 9. sınıf kuşağı, olağan sınıf ilerleyişi varsayımıyla 2026/27 öğretim yılında 11. sınıfta ve 2028 YKS kuşağındadır. Sayı, 2028 YKS'ye başvuracak kesin aday sayısı değildir; lise başlangıcındaki kuşak büyüklüğünü gösteren resmî bir başlangıç verisidir.
+- Erkek: 559.257
+- Kız: 536.230
+- Toplam: **1.095.487**
 
-Kaynak: [MEB 2024/25 resmî istatistikleri, tablo 2.12 (yayın sayfası 162; PDF görüntüleyicide 189. sayfa)](https://sgb.meb.gov.tr/istatistik_k/2425.pdf#page=189).
+Bu grup olağan sınıf ilerleyişiyle 2026/27'de 11. sınıfa geçmiştir. 2026/27 öğretim yılına ait güncel sınıf düzeyi sayısı henüz yayımlanmadığından, mevcut hesaplamada 2028 YKS kuşağının en güncel resmî doğrudan kohort verisi olarak bu sayı kullanılır.
+
+Kaynak: [MEB 2025/26 resmî istatistikleri, Tablo 2.12 (basılı sayfa 179; PDF sayfa 2)](https://sgb.meb.gov.tr/istatistik_2026/53.pdf#page=2).
 
 ## Uygulanan oran
 
 Konu kataloğunda 305 konu bulunduğu için:
 
-\`1.419.060 ÷ 305 = 4.652,6557...\`
+`1.095.487 ÷ 305 = 3.591,76...`
 
-Arayüzde konu başına **yaklaşık 4.653 kişilik kuşak payı** gösterilir.
+Arayüzde konu başına **yaklaşık 3.592 kişilik kuşak payı** gösterilir.
 
-- Günlük pay = bugün tamamlanan konu sayısı × 1.419.060 ÷ 305
-- Toplam pay = tamamlanan konu sayısı × 1.419.060 ÷ 305
+- Günlük pay = bugün tamamlanan konu sayısı × 1.095.487 ÷ 305
+- Toplam pay = tamamlanan konu sayısı × 1.095.487 ÷ 305
 
 ## Yorum sınırı
 
-Bu oran bir sıralama tahmini değildir. Her adayın konuları eşit biçimde öğrenmediği, konuların zorluk ve sınav ağırlıklarının farklı olduğu, bazı öğrencilerin sınava girmeyeceği ve önceki yıllardan mezun adayların da YKS'ye başvurabileceği unutulmamalıdır. Gösterge, çalışma ilerlemesini anlaşılır bir kohort ölçeğine dönüştüren motivasyon amaçlı bir ortalamadır.
+Bu oran bir sıralama tahmini değildir. Her adayın konuları eşit biçimde öğrenmediği, konuların zorluk ve sınav ağırlıklarının farklı olduğu, bazı öğrencilerin sınava girmeyeceği ve önceki yıllardan mezun adayların da YKS'ye başvurabileceği unutulmamalıdır. Gösterge, çalışma ilerlemesini anlaşılır bir kohort ölçeğine dönüştüren ortalama bir motivasyon göstergesidir. Ayrıca sayı, 2026/27 yılı içindeki sınıf tekrarları, okul değişimleri ve açık öğretime geçişler gerçekleşmeden önceki 2025/26 resmî ölçümüdür.
